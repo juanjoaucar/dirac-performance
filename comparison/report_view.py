@@ -75,7 +75,7 @@ def render_report_native(build_dir: Path):
         st.caption(row["Description"])
         input_expanders(inputs.get(position, []))
 
-        for suffixes in [["", "_efficiency"], ["_ram_vs_time", "_ram_vs_time_factor"]]:
+        for suffixes in [["", "_efficiency"], ["_ram_vs_time", "_ram_vs_time_factor"], ["_hybrid"]]:
             imgs = [build_dir / f"{position}{s}.png" for s in suffixes]
             imgs = [img for img in imgs if img.exists()]
             if not imgs:
