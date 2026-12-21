@@ -64,6 +64,27 @@ def plot_selected_rows(selected, color_by="CPU"):
     st.plotly_chart(fig_ram)
 
 
+def plot_hybrid(rows, color_by, test):
+    """ The hybrid runs of one test (all the cores, as MPI ranks x threads per rank), from the
+    hybrid_summary.csv of each compared report that has one (only MPI builds do). """
+    parts = []
+    for report, label in rows.drop_duplicates("report")[["report", color_by]].itertuples(index=False):
+        csv = report / "hybrid_summary.csv"
+        if csv.exists():
+            h = pd.read_csv(csv)
+            parts.append(h[h["Test"] == test].assign(**{color_by: str(label)}))
+    if not parts:
+        return
+    df = pd.concat(parts).sort_values(["MPI", "threads"])
+    df["run"] = df["MPI"].astype(str) + " MPI × " + df["threads"].astype(str) + " threads"
+    order = list(dict.fromkeys(df["run"]))
+    for y, title in [("time [s]", "Hybrid runs (all the cores): time"),
+                     ("peak RAM [Mb]", "Hybrid runs (all the cores): peak RAM")]:
+        fig = px.bar(df, x="run", y=y, color=color_by, barmode="group", title=title,
+                     category_orders={"run": order}, labels={"run": "MPI ranks × threads per rank"})
+        st.plotly_chart(fig)
+
+
 @st.fragment
 def quick_test_picker(df, color_by="CPU", key=None):
     """ Quick way to compare one whole test (all its cores) without manually
@@ -85,3 +106,4 @@ def quick_test_picker(df, color_by="CPU", key=None):
         input_expanders([(f"{name} ({', '.join(labels)})" if names.count(name) > 1 else name, text)
                          for (name, text), labels in files.items()])
         plot_selected_rows(rows.to_dict("records"), color_by=color_by)
+        plot_hybrid(rows, color_by, test_sel)
