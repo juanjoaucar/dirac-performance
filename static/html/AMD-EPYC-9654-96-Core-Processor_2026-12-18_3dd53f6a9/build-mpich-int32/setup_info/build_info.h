@@ -7,7 +7,7 @@
 #define CMAKE_VERSION            "4.2.1"
 #define CMAKE_GENERATOR          "Unix Makefiles"
 #define CMAKE_BUILD_TYPE         "Release"
-#define CONFIGURATION_TIME       "2026-12-22 09:10:48.320717+00:00"
+#define CONFIGURATION_TIME       "2026-12-22 15:55:26.426980+00:00"
 
 #define FORTRAN_COMPILER_ID      "GNU"
 #define FORTRAN_COMPILER         "/opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort"

@@ -1,0 +1,51 @@
+Test,Description,Property,N. of Atoms,Method,Basis Functions,Extra Information,cores,time [s],peak RAM [Mb]
+1,Energy with X2C(xamfi). Molecular calculation with 250 basis functions.,Energy,2,X2C(xamfi),250,---,1,277.1,557.8
+,,,,,,,2,160.5,684.9
+,,,,,,,4,98.4,1001.3
+,,,,,,,8,69.6,1633.0
+,,,,,,,16,45.9,2831.1
+2,Energy with X2C(xamfi)-CCSD. Molecular calculation with 252 basis functions. 184 spinors in active space.,Energy,2,X2C(xamfi)-CCSD,252,184 spinors in active space.,1,406.0,1793.3
+,,,,,,,2,304.7,2297.8
+,,,,,,,4,205.7,3586.6
+,,,,,,,8,210.0,7151.6
+,,,,,,,16,252.1,14158.6
+3,Energy with DHF. Molecular calculation with X basis functions.,Energy,2,DHF,X,---,1,387.6,257.8
+,,,,,,,2,228.8,376.5
+,,,,,,,4,151.6,634.8
+,,,,,,,8,111.2,1142.4
+,,,,,,,16,71.7,2122.1
+4,EFG with DHF. Molecular calculation with X basis functions.,EFG,5,DHF,X,---,1,223.9,312.1
+,,,,,,,2,130.8,431.6
+,,,,,,,4,80.7,664.7
+,,,,,,,8,56.0,1125.2
+,,,,,,,16,39.1,2031.3
+5,EFG with CCSD. Molecular calculation with X basis functions. 152 spinors in active space.,EFG,2,CCSD,X,152 spinors in active space.,1,585.9,1577.8
+,,,,,,,2,513.9,3083.8
+,,,,,,,4,434.0,6014.7
+,,,,,,,8,474.5,12020.0
+,,,,,,,16,626.0,23791.1
+6,Shielding with DHF. London orbitals. Molecular calculation with X basis functions.,Shielding,2,DHF,X,---,1,121.3,311.0
+,,,,,,,2,79.6,435.9
+,,,,,,,4,54.6,700.2
+,,,,,,,8,52.0,1226.0
+,,,,,,,16,33.8,2206.1
+7,PVC to EFG with DHF. Molecular calculation with X basis functions.,PVC to EFG,4,DHF,X,---,1,344.0,238.3
+,,,,,,,2,191.3,384.4
+,,,,,,,4,126.2,655.6
+,,,,,,,8,74.6,1198.3
+,,,,,,,16,43.0,2259.1
+8,Energy with DHF-MP2. Molecular calculation with 130 basis functions. 13 occupied spinors in active space.,Energy,2,DHF-MP2,130,"Frozen-core MP2: 13 active occupied spinors, 108 active virtuals, .IJTSK 2 (memory-limited task batching).",1,412.4,289.9
+,,,,,,,2,430.4,379.7
+,,,,,,,4,174.7,838.9
+,,,,,,,8,107.6,1752.0
+,,,,,,,16,87.6,3219.0
+9,Energy with X2C-DFT(PBE0). Molecular calculation with 334 basis functions.,Energy,2,X2C-DFT(PBE0),334,---,1,96.6,419.7
+,,,,,,,2,65.9,576.7
+,,,,,,,4,53.1,652.1
+,,,,,,,8,51.9,1075.7
+,,,,,,,16,26.9,1923.5
+10,"Energy with X2C, open shell. Molecular calculation with 250 basis functions. BrO radical (doublet, 1 unpaired electron).",Energy,2,X2C (open shell),250,Open-shell doublet: .CLOSED SHELL 42 / .OPEN SHELL 1 / 1/2.,1,162.7,326.2
+,,,,,,,2,74.6,442.5
+,,,,,,,4,43.2,647.0
+,,,,,,,8,46.7,1069.5
+,,,,,,,16,23.2,1846.6

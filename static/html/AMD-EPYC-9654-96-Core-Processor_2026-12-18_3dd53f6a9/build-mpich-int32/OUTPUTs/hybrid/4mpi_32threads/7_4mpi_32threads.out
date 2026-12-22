@@ -2,11 +2,11 @@
 
 DIRAC master    (nn1) starts by allocating       32000000 r*8 words (   0.238 GB) of memory
 DIRAC master    (nn1) to allocate at most      2012999936 r*8 words (  14.998 GB) of memory
-DIRAC nodes 1 to 3 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
-DIRAC nodes 1 to 3 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  
 Note: maximum allocatable memory for master+nodes can be set by -aw (MW)/-ag (GB) flags in pam
  
+DIRAC nodes 1 to 3 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
+DIRAC nodes 1 to 3 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  *******************************************************************************
  *                                                                             *
  *                                O U T P U T                                  *
@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 09:04:58 2026
+     Date and time (Linux)  : Tue Dec 22 15:47:54 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -986,7 +986,7 @@ No. of positive energy orbitals (NESH):   160
 No. of negative energy orbitals (NPSH):   160
 Total no. of orbitals           (NORB):   320
  >>> CPU  time used in PAMSET is   0.69 seconds
- >>> WALL time used in PAMSET is   0.19 seconds
+ >>> WALL time used in PAMSET is   0.20 seconds
 
 
    ****************************************************************************
@@ -1000,666 +1000,42 @@ Total no. of orbitals           (NORB):   320
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 09:04:58 2026
-
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.59339  170  -0.41423
-
-=> Calculating sum of orbital energies
-It.    1    -53.95783900130      0.00D+00  0.00D+00  0.00D+00               5.47344017s   Atom. scrpot   Tue Dec 22
-
-########## START ITERATION NO.   2 ##########   Tue Dec 22 09:04:59 2026
-
-
-* GETGAB: label "GABAO1XX" not found; calling GABGEN.
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   36.62%    0.00%    0.07%   0.37600000s
-SOfock:SL  1.00D-12    0.00%   41.81%    0.00%    0.40%   3.58600000s
- >>> CPU  time used in SO Fock is   5.78 seconds
- >>> WALL time used in SO Fock is   4.18 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.26847  170   0.09098
->>> Total wall time:  4.47800000s, and total CPU time : 11.52122641s
-
-########## END ITERATION NO.   2 ##########   Tue Dec 22 09:05:03 2026
-
-It.    2    -150.6760393292      9.67D+01  8.98D+00  1.98D+00               4.47800000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   3 ##########   Tue Dec 22 09:05:03 2026
-
-    3 *** Differential density matrix. DCOVLP     = 0.9273
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   36.82%    0.00%    0.10%   0.34700000s
-SOfock:SL  1.00D-12    0.00%   42.10%    0.00%    0.52%   3.52200000s
- >>> CPU  time used in SO Fock is   5.51 seconds
- >>> WALL time used in SO Fock is   3.88 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.51790  170   0.07331
->>> Total wall time:  4.17000000s, and total CPU time : 11.24908257s
-
-########## END ITERATION NO.   3 ##########   Tue Dec 22 09:05:07 2026
-
-It.    3    -150.8829115851      2.07D-01 -1.04D+00  6.51D-01   DIIS   2    4.17000000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   4 ##########   Tue Dec 22 09:05:07 2026
-
-    4 *** Differential density matrix. DCOVLP     = 0.9887
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   38.61%    0.00%    0.18%   0.34600000s
-SOfock:SL  1.00D-12    0.00%   44.46%    0.00%    0.95%   3.44500000s
- >>> CPU  time used in SO Fock is   5.43 seconds
- >>> WALL time used in SO Fock is   3.80 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47419  170   0.07313
->>> Total wall time:  4.08900000s, and total CPU time : 10.68423080s
-
-########## END ITERATION NO.   4 ##########   Tue Dec 22 09:05:12 2026
-
-It.    4    -150.9434022382      6.05D-02  4.08D-01  1.60D-01   DIIS   3    4.08900000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   5 ##########   Tue Dec 22 09:05:12 2026
-
-    5 *** Differential density matrix. DCOVLP     = 0.9994
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   40.97%    0.01%    0.37%   0.33500000s
-SOfock:SL  1.00D-12    0.01%   47.81%    0.00%    1.62%   3.26800000s
- >>> CPU  time used in SO Fock is   5.25 seconds
- >>> WALL time used in SO Fock is   3.61 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47508  170   0.07416
->>> Total wall time:  3.89100000s, and total CPU time : 10.45523071s
-
-########## END ITERATION NO.   5 ##########   Tue Dec 22 09:05:15 2026
-
-It.    5    -150.9474732496      4.07D-03 -8.26D-02  1.27D-02   DIIS   4    3.89100000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   6 ##########   Tue Dec 22 09:05:15 2026
-
-    6 *** Differential density matrix. DCOVLP     = 0.9993
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.03%   44.53%    0.01%    0.60%   0.33100000s
-SOfock:SL  1.00D-12    0.02%   51.27%    0.00%    2.37%   3.14600000s
- >>> CPU  time used in SO Fock is   5.12 seconds
- >>> WALL time used in SO Fock is   3.48 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47559  170   0.07415
->>> Total wall time:  3.77500000s, and total CPU time : 10.66643906s
-
-########## END ITERATION NO.   6 ##########   Tue Dec 22 09:05:19 2026
-
-It.    6    -150.9475449815      7.17D-05  1.30D-03  5.05D-03   DIIS   5    3.77500000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   7 ##########   Tue Dec 22 09:05:19 2026
-
-    7 *** Differential density matrix. DCOVLP     = 0.9997
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.04%   45.66%    0.02%    0.70%   0.31900000s
-SOfock:SL  1.00D-12    0.03%   53.13%    0.00%    2.63%   3.07600000s
- >>> CPU  time used in SO Fock is   5.04 seconds
- >>> WALL time used in SO Fock is   3.40 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47563  170   0.07419
->>> Total wall time:  3.70500000s, and total CPU time : 10.30994797s
-
-########## END ITERATION NO.   7 ##########   Tue Dec 22 09:05:23 2026
-
-It.    7    -150.9475629342      1.80D-05  7.92D-04  1.45D-03   DIIS   6    3.70500000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   8 ##########   Tue Dec 22 09:05:23 2026
-
-    8 *** Differential density matrix. DCOVLP     = 0.9999
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.14%   48.29%    0.03%    0.91%   0.31900000s
-SOfock:SL  1.00D-12    0.05%   56.15%    0.00%    3.34%   2.97000000s
- >>> CPU  time used in SO Fock is   4.93 seconds
- >>> WALL time used in SO Fock is   3.30 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47561  170   0.07420
->>> Total wall time:  3.58700000s, and total CPU time : 10.18477631s
-
-########## END ITERATION NO.   8 ##########   Tue Dec 22 09:05:26 2026
-
-It.    8    -150.9475647804      1.85D-06  2.28D-04  3.84D-04   DIIS   7    3.58700000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   9 ##########   Tue Dec 22 09:05:26 2026
-
-    9 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.26%   50.99%    0.05%    1.21%   0.29600000s
-SOfock:SL  1.00D-12    0.08%   59.51%    0.00%    4.55%   2.82700000s
- >>> CPU  time used in SO Fock is   4.77 seconds
- >>> WALL time used in SO Fock is   3.13 seconds
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47561  170   0.07419
->>> Total wall time:  3.43100000s, and total CPU time :  9.86510468s
-
-########## END ITERATION NO.   9 ##########   Tue Dec 22 09:05:30 2026
-
-It.    9    -150.9475649193      1.39D-07 -5.23D-05  9.56D-05   DIIS   8    3.43100000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  10 ##########   Tue Dec 22 09:05:30 2026
-
-   10 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.46%   55.49%    0.08%    1.59%   0.28800000s
-SOfock:SL  1.00D-12    0.16%   64.77%    0.00%    5.92%   2.59000000s
- >>> CPU  time used in SO Fock is   4.52 seconds
- >>> WALL time used in SO Fock is   2.88 seconds
-BLAS : Bad memory unallocation! :  562  0x151c38000000
-BLAS : Bad memory unallocation! :  562  0x151c20000000
-BLAS : Bad memory unallocation! :  562  0x151c18000000
-BLAS : Bad memory unallocation! :  562  0x151be0000000
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47561  170   0.07419
->>> Total wall time:  3.19100000s, and total CPU time :  9.52050018s
-
-########## END ITERATION NO.  10 ##########   Tue Dec 22 09:05:33 2026
-
-It.   10    -150.9475649273      7.97D-09  1.19D-05  3.42D-05   DIIS   9    3.19100000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  11 ##########   Tue Dec 22 09:05:33 2026
-
-   11 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.39%   59.08%    0.11%    1.71%   0.27300000s
-SOfock:SL  1.00D-12    0.19%   68.62%    0.00%    6.82%   2.41400000s
- >>> CPU  time used in SO Fock is   4.33 seconds
- >>> WALL time used in SO Fock is   2.69 seconds
-BLAS : Bad memory unallocation! :  562  0x151978000000
-BLAS : Bad memory unallocation! :  562  0x151980000000
-E_HOMO...E_LUMO, symmetry 1:                                169  -0.47561  170   0.07419
->>> Total wall time:  3.00000000s, and total CPU time :  9.35327148s
-
-########## END ITERATION NO.  11 ##########   Tue Dec 22 09:05:36 2026
-
-It.   11    -150.9475649283      9.81D-10 -1.07D-05  1.48D-05   DIIS   9    3.00000000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  12 ##########   Tue Dec 22 09:05:36 2026
-
-   12 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.47%   64.80%    0.19%    2.07%   0.25400000s
-SOfock:SL  1.00D-12    0.27%   74.56%    0.00%    8.09%   2.16600000s
- >>> CPU  time used in SO Fock is   4.07 seconds
- >>> WALL time used in SO Fock is   2.43 seconds
->>> Total wall time:  2.51500000s, and total CPU time :  4.96050262s
-
-########## END ITERATION NO.  12 ##########   Tue Dec 22 09:05:39 2026
-
-It.   12    -150.9475649284      8.10D-11  7.80D-06  5.85D-06   DIIS   9    2.51500000s   LL SL          Tue Dec 22
-
-
-                                   SCF - CYCLE
-                                   -----------
-
-* Convergence on total energy.
-  Desired convergence :5.000D-10
-  Allowed convergence:5.000D-10
-
-* ERGVAL - convergence in total energy
-* FCKVAL - convergence in maximum change in total Fock matrix
-* EVCVAL - convergence in error vector (gradient)
---------------------------------------------------------------------------------------------------------------------------------
-           Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
---------------------------------------------------------------------------------------------------------------------------------
-It.    1    -53.95783900130      0.00D+00  0.00D+00  0.00D+00               5.47344017s   Atom. scrpot   Tue Dec 22
-It.    2    -150.6760393292      9.67D+01  8.98D+00  1.98D+00               4.47800000s   LL SL          Tue Dec 22
-It.    3    -150.8829115851      2.07D-01 -1.04D+00  6.51D-01   DIIS   2    4.17000000s   LL SL          Tue Dec 22
-It.    4    -150.9434022382      6.05D-02  4.08D-01  1.60D-01   DIIS   3    4.08900000s   LL SL          Tue Dec 22
-It.    5    -150.9474732496      4.07D-03 -8.26D-02  1.27D-02   DIIS   4    3.89100000s   LL SL          Tue Dec 22
-It.    6    -150.9475449815      7.17D-05  1.30D-03  5.05D-03   DIIS   5    3.77500000s   LL SL          Tue Dec 22
-It.    7    -150.9475629342      1.80D-05  7.92D-04  1.45D-03   DIIS   6    3.70500000s   LL SL          Tue Dec 22
-It.    8    -150.9475647804      1.85D-06  2.28D-04  3.84D-04   DIIS   7    3.58700000s   LL SL          Tue Dec 22
-It.    9    -150.9475649193      1.39D-07 -5.23D-05  9.56D-05   DIIS   8    3.43100000s   LL SL          Tue Dec 22
-It.   10    -150.9475649273      7.97D-09  1.19D-05  3.42D-05   DIIS   9    3.19100000s   LL SL          Tue Dec 22
-It.   11    -150.9475649283      9.81D-10 -1.07D-05  1.48D-05   DIIS   9    3.00000000s   LL SL          Tue Dec 22
-It.   12    -150.9475649284      8.10D-11  7.80D-06  5.85D-06   DIIS   9    2.51500000s   LL SL          Tue Dec 22
---------------------------------------------------------------------------------------------------------------------------------
-* Convergence after   12 iterations.
-* Average elapsed time per iteration: 
-      No 2-ints    :    0.53800000s
-      LL SL        :    3.62109091s
-
-
-                                   TOTAL ENERGY
-                                   ------------
-
-   Charge of molecule : 0
-
-   Electronic energy                        :    -187.95326432736914
-
-   Other contributions to the total energy
-   Nuclear repulsion energy                 :      37.00569789515808
-   SS Coulombic correction                  :       0.00000150382797
-
-   Sum of all contributions to the energy
-   Total energy                             :    -150.94756492838309
-
-
-                                   Eigenvalues
-                                   -----------
-
-
-* Fermion symmetry E1 
-  * Closed shell, f = 1.0000
-    -20.6520514198  ( 2)       -20.6517655355  ( 2)        -1.4881970167  ( 2)        -1.2122009893  ( 2)        -0.7564702170  ( 2)
-     -0.6666962705  ( 2)        -0.6055737285  ( 2)        -0.5535636336  ( 2)        -0.4756056233  ( 2)
-  * Virtual eigenvalues, f = 0.0000
-      0.0741915807  ( 2)         0.1064085794  ( 2)         0.2327914727  ( 2)         0.3041630310  ( 2)         0.3460387957  ( 2)
-      0.3562639591  ( 2)         0.3620193129  ( 2)         0.4060027547  ( 2)         0.4221965511  ( 2)         0.4280865527  ( 2)
-      0.5072540507  ( 2)         0.6495442962  ( 2)         0.6880406493  ( 2)         0.7016954797  ( 2)         0.8184204299  ( 2)
-      0.8556654123  ( 2)         0.8645956383  ( 2)         0.8975275478  ( 2)         0.9400272352  ( 2)         1.0997725761  ( 2)
-      1.1210755151  ( 2)         1.4807517430  ( 2)         1.4929173132  ( 2)         1.5272622128  ( 2)         1.5522043185  ( 2)
-      1.5838939353  ( 2)         1.5916761852  ( 2)         1.6928332564  ( 2)         1.7412494178  ( 2)         1.9385424124  ( 2)
-      1.9828186036  ( 2)         2.0360293497  ( 2)         2.2457538786  ( 2)         2.2459782402  ( 2)         2.2783448510  ( 2)
-      2.2847449903  ( 2)         2.5167567759  ( 2)         2.5703760974  ( 2)         2.6768481594  ( 2)         2.7064856100  ( 2)
-      2.7714011133  ( 2)         2.8084309640  ( 2)         2.8376434814  ( 2)         2.9011974170  ( 2)         3.0863642407  ( 2)
-      3.1364753649  ( 2)         3.3307882531  ( 2)         3.3874290392  ( 2)         3.4742271881  ( 2)         3.5684399025  ( 2)
-      3.6053419327  ( 2)         3.6291901549  ( 2)         3.6803580634  ( 2)         3.7750395774  ( 2)         3.8327054902  ( 2)
-      4.3956995058  ( 2)         4.5626726874  ( 2)         4.6308701334  ( 2)         4.6682618429  ( 2)         4.7394610403  ( 2)
-      4.8776132510  ( 2)         5.0384959871  ( 2)         5.0568775773  ( 2)         5.2601755403  ( 2)         5.4291226500  ( 2)
-      5.4908124201  ( 2)         5.7121124323  ( 2)         5.7337095732  ( 2)         6.1868816386  ( 2)         6.2101618729  ( 2)
-      6.3818953028  ( 2)         6.3973593204  ( 2)         6.4644916865  ( 2)         6.4686826185  ( 2)         6.7320878945  ( 2)
-      6.8145573988  ( 2)         6.8851261004  ( 2)         6.9265411057  ( 2)         7.0004737164  ( 2)         7.0245346727  ( 2)
-      7.0643961781  ( 2)         7.2671110192  ( 2)         7.3430281761  ( 2)         7.4186230394  ( 2)         7.6687305369  ( 2)
-      7.7507595326  ( 2)         8.1556947448  ( 2)         8.2765393624  ( 2)         8.6579546072  ( 2)        10.1041110009  ( 2)
-     10.2374600784  ( 2)        13.1970654265  ( 2)        13.2818552844  ( 2)        13.3645691885  ( 2)        13.4229563555  ( 2)
-     13.5338605680  ( 2)        14.0588468541  ( 2)        22.2269286998  ( 2)        22.2740263711  ( 2)        29.2940447101  ( 2)
-     29.5668225920  ( 2)        38.8075383070  ( 2)        38.8706792612  ( 2)        38.9487694210  ( 2)        38.9807835936  ( 2)
-     39.0653661492  ( 2)        39.3192077692  ( 2)        75.4078161287  ( 2)        75.4573860237  ( 2)        81.5846397153  ( 2)
-     81.8384128041  ( 2)       106.7665313997  ( 2)       106.7769040192  ( 2)       106.7854888790  ( 2)       106.7952663640  ( 2)
-    106.8516234909  ( 2)       106.8671330361  ( 2)       106.8800099417  ( 2)       106.8831663333  ( 2)       106.9098605461  ( 2)
-    106.9149847348  ( 2)       127.0319016679  ( 2)       127.0674146628  ( 2)       127.1930202628  ( 2)       127.2446853387  ( 2)
-    127.3193621298  ( 2)       127.5095585251  ( 2)       220.3281797345  ( 2)       220.5535686648  ( 2)       306.1897268065  ( 2)
-    306.2391020559  ( 2)       520.9246894884  ( 2)       520.9527151794  ( 2)       522.7718408559  ( 2)       522.8110554017  ( 2)
-    522.8614464173  ( 2)       522.9676919135  ( 2)       594.6053115260  ( 2)       594.8066546910  ( 2)      1636.6045847861  ( 2)
-   1636.7802108429  ( 2)      1721.2623091365  ( 2)      1721.3020798533  ( 2)      4608.4497326987  ( 2)      4608.5904403347  ( 2)
-  13018.6875098851  ( 2)     13018.7813950807  ( 2)     36429.5287224099  ( 2)     36429.5764855258  ( 2)    109497.7214066598  ( 4)
-* HOMO - LUMO gap:
-
-    E(LUMO) :     0.07419158 au (symmetry E1 )
-  - E(HOMO) :    -0.47560562 au (symmetry E1 )
-  ------------------------------------------
-    gap     :     0.54979720 au
-
-
-
-       *******************************************************************
-       ************************* Property module *************************
-       *******************************************************************
-
-
-
-   This is output from the Dirac property module:
-
-   * HF & DFT first order properties
-      Trond Saue
-
-   * First-order ESR properties
-      Hans Joergen Aa. Jensen et al.
-
-   * MP2 first order properties:
-      J. N. P. van Stralen, L. Visscher, C. V. Larsen and H. J. Aa Jensen, Chem. Phys. 311 (2005) 81.
-
-   * KR-RPA second-order properties
-      Hans Joergen Aa. Jensen and Trond Saue
-
-   * KR-QR third order properties
-      Patrick Norman and Hans Joergen Aa. Jensen
-
-   * Oscillator strengths beyond the electric dipole approximation
-      N.H. List, T.R.L Melin, M. van Horn, T. Saue, J. Chem. Phys. 152 (2020) 184110
-
-   * Molecular gradient
-      Joern Thyssen
-
-   * Additional contributions from:
-      Thomas Enevoldsen, Miroslav Ilias (London orbitals)
-
-   * First-order exp. val. contribution from:
-      Chima Chibueze (KU DHF and KU CCSD)
-
-
-
-
-              ******************************************************
-              ********** Properties for DHF wave function **********
-              ******************************************************
-
-
-    * Orbital classes:
-    Fermion ircop:E1 
-    - Inactive orbitals  :      1..     9                                          
-    - Active orbitals    : No electrons
-    - Secondary orbitals :   -160..-1,    10..   160                               
-
-* REACMO: Coefficients read from CHECKPOINT  - Total energy: -150.947564928302086
-* Heading : Data read from the checkpoint file                                       
-
-
-
- <<<  SOLVING SETS OF LINEAR EQUATIONS FOR LINEAR RESPONSE PROPERTY >>>
-PVCO  01         - Symmetry: A    T+
-
-
-* GETFCK: reading old two-electron Fock matrix
-
-* REAFCK: Fock matrix read from file DFFCK2                                                      
-* Heading : PVC to EFG                                       Tue Dec 22 09:05:39 2026
-
-* GETFCK: reading old one-electron Fock matrix
-
-* REAFCK: Fock matrix read from file DFFCK1                                                      
-* Heading : PVC to EFG                                       Tue Dec 22 09:04:58 2026
-
-* XRSP INFO * Screening threshold in direct Fock matrix construction reset to:  1.67D-09
-         which is response convergence threshold divided by 10 * sqrt(N2BBAST): 5.98D+03
-* Screening threshold in LR solver scaled with norm of property vector:  1.5587D+03
-  and changed to:  2.6066D-06
-
-########## START MICROITERATION NO.   1 ##########   Tue Dec 22 09:05:39 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.70%   68.82%   19.83%    4.51%   0.26900000s
-SOfock:SL  2.61D-06    0.53%   72.50%   14.75%    0.79%   2.45800000s
- >>> CPU  time used in SO Fock is   4.79 seconds
- >>> WALL time used in SO Fock is   2.73 seconds
-* Trial vectors in this micro iteration:  E+:  0  P+:  1
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  4.50E+02  4.50E+02  6.82E-02
-
-########## START MICROITERATION NO.   2 ##########   Tue Dec 22 09:05:41 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.26%   59.23%   16.68%    3.44%   0.27200000s
-SOfock:SL  2.61D-06    0.31%   70.35%   13.39%    4.10%   2.34400000s
- >>> CPU  time used in SO Fock is   4.66 seconds
- >>> WALL time used in SO Fock is   2.62 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  6.44E+00  6.44E+00  6.16E-02
-
-########## START MICROITERATION NO.   3 ##########   Tue Dec 22 09:05:44 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.52%   72.08%   20.43%    5.14%   0.23300000s
-SOfock:SL  2.61D-06    1.96%   81.05%   13.64%    7.33%   1.70600000s
- >>> CPU  time used in SO Fock is   3.99 seconds
- >>> WALL time used in SO Fock is   1.95 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  1.72E+00  1.72E+00  6.29E-02
-
-########## START MICROITERATION NO.   4 ##########   Tue Dec 22 09:05:46 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.40%   75.17%   16.65%   11.38%   0.25800000s
-SOfock:SL  2.61D-06    2.36%   83.32%   10.72%   10.08%   1.73700000s
- >>> CPU  time used in SO Fock is   4.19 seconds
- >>> WALL time used in SO Fock is   2.01 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  1
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  5.72E-01  5.72E-01  3.16E-04
-
-########## START MICROITERATION NO.   5 ##########   Tue Dec 22 09:05:48 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.63%   80.48%    6.73%    1.96%   0.21200000s
-SOfock:SL  2.61D-06    4.12%   85.42%    3.99%    8.72%   1.40000000s
- >>> CPU  time used in SO Fock is   3.68 seconds
- >>> WALL time used in SO Fock is   1.62 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  3.70E-01  3.70E-01  3.22E-04
-
-########## START MICROITERATION NO.   6 ##########   Tue Dec 22 09:05:50 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.55%   80.56%    3.76%    1.30%   0.21200000s
-SOfock:SL  2.61D-06    2.48%   87.18%    1.75%    8.05%   1.43300000s
- >>> CPU  time used in SO Fock is   3.71 seconds
- >>> WALL time used in SO Fock is   1.65 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  1.53E-01  1.53E-01  3.32E-04
-
-########## START MICROITERATION NO.   7 ##########   Tue Dec 22 09:05:52 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.92%   83.60%    2.13%    1.05%   0.20500000s
-SOfock:SL  2.61D-06    2.37%   89.21%    0.45%    7.69%   1.36200000s
- >>> CPU  time used in SO Fock is   3.62 seconds
- >>> WALL time used in SO Fock is   1.57 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  4.37E-02  4.37E-02  3.36E-04
-
-########## START MICROITERATION NO.   8 ##########   Tue Dec 22 09:05:53 2026
-
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  2.61D-06    0.84%   85.05%    1.49%    1.57%   0.19000000s
-SOfock:SL  2.61D-06    2.67%   90.18%    0.12%    7.91%   1.33100000s
- >>> CPU  time used in SO Fock is   3.58 seconds
- >>> WALL time used in SO Fock is   1.53 seconds
-* Trial vectors in this micro iteration:  E+:  1  P+:  0
-
-* Norm of residual vectors:
-  Frequency      Threshold Total     E+ part   P+ part 
-     0.00000000  1.00E-05  1.47E-02  1.47E-02  3.36E-04
-
-
-                             Final output from XRSCTL
-                             ------------------------
-
-
-*** Microiterations converged after  8 microiterations
-
-            Freq.(au)   Total norm    E+ norm   P+ norm 
-========================================================
-* It.  1   5.09500122s  (LL SL    )     [  0]     [  1]
---------------------------------------------------------
-            0.000000 :   4.50D+02 |   4.50D+02  6.82D-02
-========================================================
-* It.  2   4.95138550s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   6.44D+00 |   6.44D+00  6.16D-02
-========================================================
-* It.  3   4.27159882s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   1.72D+00 |   1.72D+00  6.29D-02
-========================================================
-* It.  4   4.67749023s  (LL SL    )     [  1]     [  1]
---------------------------------------------------------
-            0.000000 :   5.72D-01 |   5.72D-01  3.16D-04
-========================================================
-* It.  5   3.96917725s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   3.70D-01 |   3.70D-01  3.22D-04
-========================================================
-* It.  6   3.98452759s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   1.53D-01 |   1.53D-01  3.32D-04
-========================================================
-* It.  7   3.90849304s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   4.37D-02 |   4.37D-02  3.36D-04
-========================================================
-* It.  8   3.85900879s  (LL SL    )     [  1]     [  0]
---------------------------------------------------------
-            0.000000 :   1.47D-02 |   1.47D-02  3.36D-04
-========================================================
-
-
-                          Linear response; final output
-                          -----------------------------
-
-
-<<A( 1),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: XX011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.15451867E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-
-<<A( 2),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: XY011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.23561618E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-
-<<A( 3),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: XZ011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.79742285E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-
-<<A( 4),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: YY011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.50216205E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-
-<<A( 5),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: YZ011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.23952923E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-
-<<A( 6),B( 1)>> - linear response function (real):
------------------------------------------------------------------------------------------------
-   A - EFG: ZZ011           A    T+
-   B - PVCO  01             A    T+
------------------------------------------------------------------------------------------------
- Frequency (real)     Real part                                     Convergence
------------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.34764338E-03 a.u.                       9.44E-06   (converged)
------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------
-
-
-      **********************************************************************
-      **************** PARITY-VIOLATION CONTRIBUTION TO EFG ****************
-      **********************************************************************
-
-      According to J. J. Aucar and A. F. Maldonado,
-      Parity Violation Effects on the Electric Field Gradient,
-      Phys. Chem. Chem. Phys., 27, 7594 (2025)
-      --------------------------------------------------------
- 
-@ Nuclear species:
-===============================================================
-@ name  charge  isotope   mass         abundance           Qw
----------------------------------------------------------------
-@ O          8        1    16.000000      99.760        -7.3987
--------------------------------------------------------------
-
-Some selected isotopes are below the abundances threshold.
-Dimish the abundances keyword under PROPERTIES to get proper nuclear information.
-
-@ Selected nuclear species:
-===============================================================
-@ name  charge  isotope   mass         abundance           Qw
----------------------------------------------------------------
-@ O          8        3    17.000000       0.040        -8.3987
--------------------------------------------------------------
-
-
-
-
-
-
-===========================================================================================
-  Nucleus: O   
-
-
-  Total PV contributions to EFG tensor (a.u.):
-  --------------------------------------------
-
-                   x             y             z
-   x       -0.101975E-16 -0.155496E-16  0.526262E-16
-   y       -0.155496E-16  0.331403E-16 -0.158078E-16
-   z        0.526262E-16 -0.158078E-16 -0.229428E-16
-
-
-
-  e-p and e-e response contributions (a.u.):
-  ------------------------------------------
-
-            x             y             z                 x             y             z
-  x -0.473147E-19 -0.711142E-18  0.239798E-17     -0.101502E-16 -0.148384E-16  0.502282E-16
-  y -0.711142E-18  0.100330E-17 -0.824744E-18     -0.148384E-16  0.321370E-16 -0.149831E-16
-  z  0.239798E-17 -0.824744E-18 -0.955986E-18      0.502282E-16 -0.149831E-16 -0.219868E-16
-
-===========================================================================================
-
- * Closing HDF5 checkpoint file 
-    - Checkpoint file contains all required data, can be used for restarts
-    - Checkpoint file closed
-
-*****************************************************
-********** E N D   of   D I R A C  output  **********
-*****************************************************
-
-
- 
-     Date and time (Linux)  : Tue Dec 22 09:05:55 2026
-     Host name              : nn1                                     
-
->>>> Node 0, utime: 127, stime: 26, minflt: 179164, majflt: 1, nvcsw: 2237120, nivcsw: 1017, maxrss: 1569284
->>>> Total WALL time used in DIRAC: 57s
-  
-  Dynamical Memory Usage Summary for Master
-  
-  Mean allocation size (Mb) :        49.03
-  
-  Largest          10  allocations
-  
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMPRP_1                          
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PSISCF                            
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMSET - 2                        
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in GMOTRA                            
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMSET - 1                        
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for test allocation of work array in DIRAC mai
-        2.73 Mb at subroutine __allocator_track_if_MOD_allocator_registe for buf in butobs                             
-        1.37 Mb at subroutine __allocator_track_if_MOD_allocator_registe for unnamed variable                          
-        0.76 Mb at subroutine __allocator_track_if_MOD_allocator_registe for PAMINP WORK array                         
-        0.16 Mb at subroutine __allocator_track_if_MOD_allocator_registe for QTRANS90-buffer-space                     
-  
-  Peak memory usage:       246.87 MB
-  Peak memory usage:        0.241 GB
-       reached at subroutine : __allocator_track_if_MOD_allocator_registe
-              for variable   : buf in butobs                             
-  
- MEMGET high-water mark:    0.00 MB
-
-*****************************************************
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:47:54 2026
+
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
 
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
-=   PID 3179528 RUNNING AT nn1
+=   PID 3816612 RUNNING AT nn1
 =   EXIT CODE: 139
 =   CLEANING UP REMAINING PROCESSES
 =   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
@@ -1678,7 +1054,33 @@ or set the environment variable OPENBLAS_NUM_THREADS to 8 or lower
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
-#0  0x1531defa3d95 in ???
-#1  0x1531defa2d85 in ???
-#2  0x1531dd9eccaf in ???
-#3  0x153100000000 in ???
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+#0  0x14c041e23d95 in ???
+#1  0x14c041e22d85 in ???
+#2  0x14c040871caf in ???
+#3  0x14c043938ab8 in ???
+#4  0x14c042441e90 in ???
+#5  0x14c042304239 in ???
+#6  0x172466e in apply_wy_block
+	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:494
+#7  0x172466e in __fd_herm_MOD_backtr_blocks._omp_fn.0
+	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:421
+#8  0x14c040a9e48d in ???
+#9  0x14c0408cfdf9 in ???
+#10  0x14c0409635cb in ???
+#11  0xffffffffffffffff in ???

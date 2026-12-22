@@ -3,10 +3,10 @@
 DIRAC master    (nn1) starts by allocating       32000000 r*8 words (   0.238 GB) of memory
 DIRAC nodes 1 to 63 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
 DIRAC master    (nn1) to allocate at most      2012999936 r*8 words (  14.998 GB) of memory
-DIRAC nodes 1 to 63 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  
 Note: maximum allocatable memory for master+nodes can be set by -aw (MW)/-ag (GB) flags in pam
  
+DIRAC nodes 1 to 63 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  *******************************************************************************
  *                                                                             *
  *                                O U T P U T                                  *
@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 08:40:00 2026
+     Date and time (Linux)  : Tue Dec 22 15:18:13 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -980,8 +980,8 @@ H      0.0000000000   0.0000000000   1.4000000000
 No. of positive energy orbitals (NESH):   115
 No. of negative energy orbitals (NPSH):   252
 Total no. of orbitals           (NORB):   367
- >>> CPU  time used in PAMSET is   0.42 seconds
- >>> WALL time used in PAMSET is   0.27 seconds
+ >>> CPU  time used in PAMSET is   0.41 seconds
+ >>> WALL time used in PAMSET is   0.28 seconds
 
 
    ****************************************************************************
@@ -995,8 +995,20 @@ Total no. of orbitals           (NORB):   367
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 08:40:01 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:18:13 2026
 
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
@@ -1006,7 +1018,7 @@ cpu cores than what OpenBLAS was configured to handle.
 
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
-=   PID 3039138 RUNNING AT nn1
+=   PID 3673226 RUNNING AT nn1
 =   EXIT CODE: 139
 =   CLEANING UP REMAINING PROCESSES
 =   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
@@ -1025,17 +1037,25 @@ or set the environment variable OPENBLAS_NUM_THREADS to 8 or lower
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
-#0  0x152f8b503d95 in ???
-#1  0x152f8b502d85 in ???
-#2  0x152f89f4ecaf in ???
-#3  0x152f8d018ab8 in ???
-#4  0x152f8bb21e90 in ???
-#5  0x152f8b9e4239 in ???
-#6  0x17246e7 in apply_wy_block
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+#0  0x14d30d05bd95 in ???
+#1  0x14d30d05ad85 in ???
+#2  0x14d30baa6caf in ???
+#3  0x14d30eb70ab8 in ???
+#4  0x14d30d679e90 in ???
+#5  0x14d30d53c239 in ???
+#6  0x172466e in apply_wy_block
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:494
-#7  0x17246e7 in __fd_herm_MOD_backtr_blocks._omp_fn.0
+#7  0x172466e in __fd_herm_MOD_backtr_blocks._omp_fn.0
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:421
-#8  0x152f8a17b48d in ???
-#9  0x152f89facdf9 in ???
-#10  0x152f8a0405cb in ???
+#8  0x14d30bcd348d in ???
+#9  0x14d30bb04df9 in ???
+#10  0x14d30bb985cb in ???
 #11  0xffffffffffffffff in ???

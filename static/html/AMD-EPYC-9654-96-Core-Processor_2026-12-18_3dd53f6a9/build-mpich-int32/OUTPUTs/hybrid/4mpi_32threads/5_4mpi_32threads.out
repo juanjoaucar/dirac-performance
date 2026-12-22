@@ -2,11 +2,11 @@
 
 DIRAC master    (nn1) starts by allocating       32000000 r*8 words (   0.238 GB) of memory
 DIRAC master    (nn1) to allocate at most      2012999936 r*8 words (  14.998 GB) of memory
+DIRAC nodes 1 to 3 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
+DIRAC nodes 1 to 3 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  
 Note: maximum allocatable memory for master+nodes can be set by -aw (MW)/-ag (GB) flags in pam
  
-DIRAC nodes 1 to 3 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
-DIRAC nodes 1 to 3 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
  *******************************************************************************
  *                                                                             *
  *                                O U T P U T                                  *
@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 09:02:12 2026
+     Date and time (Linux)  : Tue Dec 22 15:44:37 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -947,8 +947,8 @@ I      0.0000000000   0.0000000000  -0.9461221360
 No. of positive energy orbitals (NESH):   204
 No. of negative energy orbitals (NPSH):   444
 Total no. of orbitals           (NORB):   648
- >>> CPU  time used in PAMSET is   0.60 seconds
- >>> WALL time used in PAMSET is   0.29 seconds
+ >>> CPU  time used in PAMSET is   0.53 seconds
+ >>> WALL time used in PAMSET is   0.30 seconds
 
 
    ****************************************************************************
@@ -962,14 +962,14 @@ Total no. of orbitals           (NORB):   648
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 09:02:12 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:44:37 2026
 
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.24580  489  -0.17521
 
 => Calculating sum of orbital energies
-It.    1    -5493.433358855      0.00D+00  0.00D+00  0.00D+00               1.58763397s   Atom. scrpot   Tue Dec 22
+It.    1    -5493.433358855      0.00D+00  0.00D+00  0.00D+00               1.40526819s   Atom. scrpot   Tue Dec 22
 
-########## START ITERATION NO.   2 ##########   Tue Dec 22 09:02:12 2026
+########## START ITERATION NO.   2 ##########   Tue Dec 22 15:44:38 2026
 
 
 * GETGAB: label "GABAO1XX" not found; calling GABGEN.
@@ -979,190 +979,190 @@ SOfock:SL  1.00D-12    0.01%   46.53%    0.01%    0.36%   0.56600000s
  >>> CPU  time used in SO Fock is   2.38 seconds
  >>> WALL time used in SO Fock is   0.81 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.33438  489   0.01203
->>> Total wall time:  0.88400000s, and total CPU time :  3.01223040s
+>>> Total wall time:  0.88700000s, and total CPU time :  3.17639589s
 
-########## END ITERATION NO.   2 ##########   Tue Dec 22 09:02:13 2026
+########## END ITERATION NO.   2 ##########   Tue Dec 22 15:44:39 2026
 
-It.    2    -9720.832955873      4.23D+03  3.07D+01  1.47D+01               0.88400000s   LL SL          Tue Dec 22
+It.    2    -9720.832955873      4.23D+03  3.07D+01  1.47D+01               0.88700000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   3 ##########   Tue Dec 22 09:02:13 2026
+########## START ITERATION NO.   3 ##########   Tue Dec 22 15:44:39 2026
 
     3 *** Differential density matrix. DCOVLP     = 0.9881
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   40.55%    0.01%    0.01%   0.06700000s
-SOfock:SL  1.00D-12    0.01%   48.33%    0.00%    0.29%   0.54500000s
- >>> CPU  time used in SO Fock is   1.93 seconds
+SOfock:LL  1.00D-12    0.00%   40.74%    0.01%    0.01%   0.07000000s
+SOfock:SL  1.00D-12    0.01%   48.59%    0.00%    0.29%   0.54400000s
+ >>> CPU  time used in SO Fock is   1.98 seconds
  >>> WALL time used in SO Fock is   0.62 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36626  489  -0.01345
->>> Total wall time:  0.70100000s, and total CPU time :  2.77738190s
+>>> Total wall time:  0.70900000s, and total CPU time :  2.84595823s
 
-########## END ITERATION NO.   3 ##########   Tue Dec 22 09:02:14 2026
+########## END ITERATION NO.   3 ##########   Tue Dec 22 15:44:39 2026
 
-It.    3    -9721.011818167      1.79D-01  2.32D-01  4.36D-01   DIIS   2    0.70100000s   LL SL          Tue Dec 22
+It.    3    -9721.011818167      1.79D-01  2.32D-01  4.36D-01   DIIS   2    0.70900000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   4 ##########   Tue Dec 22 09:02:14 2026
+########## START ITERATION NO.   4 ##########   Tue Dec 22 15:44:39 2026
 
     4 *** Differential density matrix. DCOVLP     = 0.9971
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   41.65%    0.01%    0.02%   0.07200000s
-SOfock:SL  1.00D-12    0.03%   51.85%    0.00%    0.35%   0.52800000s
- >>> CPU  time used in SO Fock is   1.95 seconds
+SOfock:LL  1.00D-12    0.00%   41.62%    0.01%    0.02%   0.07400000s
+SOfock:SL  1.00D-12    0.03%   51.97%    0.00%    0.35%   0.53100000s
+ >>> CPU  time used in SO Fock is   1.99 seconds
  >>> WALL time used in SO Fock is   0.61 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36451  489  -0.00702
->>> Total wall time:  0.69000000s, and total CPU time :  2.80620098s
+>>> Total wall time:  0.70000000s, and total CPU time :  2.87027168s
 
-########## END ITERATION NO.   4 ##########   Tue Dec 22 09:02:15 2026
+########## END ITERATION NO.   4 ##########   Tue Dec 22 15:44:40 2026
 
-It.    4    -9721.022429679      1.06D-02 -1.33D-01  1.87D-01   DIIS   3    0.69000000s   LL SL          Tue Dec 22
+It.    4    -9721.022429679      1.06D-02 -1.33D-01  1.87D-01   DIIS   3    0.70000000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   5 ##########   Tue Dec 22 09:02:15 2026
+########## START ITERATION NO.   5 ##########   Tue Dec 22 15:44:40 2026
 
     5 *** Differential density matrix. DCOVLP     = 0.9998
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   46.41%    0.01%    0.02%   0.06500000s
-SOfock:SL  1.00D-12    0.08%   55.20%    0.00%    0.50%   0.50800000s
- >>> CPU  time used in SO Fock is   1.87 seconds
+SOfock:LL  1.00D-12    0.00%   46.66%    0.01%    0.02%   0.06700000s
+SOfock:SL  1.00D-12    0.08%   55.32%    0.00%    0.49%   0.51000000s
+ >>> CPU  time used in SO Fock is   1.90 seconds
  >>> WALL time used in SO Fock is   0.58 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36382  489  -0.00523
->>> Total wall time:  0.66300000s, and total CPU time :  2.74358177s
+>>> Total wall time:  0.67100000s, and total CPU time :  2.79324055s
 
-########## END ITERATION NO.   5 ##########   Tue Dec 22 09:02:15 2026
+########## END ITERATION NO.   5 ##########   Tue Dec 22 15:44:41 2026
 
-It.    5    -9721.024419910      1.99D-03  5.28D-02  1.69D-02   DIIS   4    0.66300000s   LL SL          Tue Dec 22
+It.    5    -9721.024419910      1.99D-03  5.28D-02  1.69D-02   DIIS   4    0.67100000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   6 ##########   Tue Dec 22 09:02:15 2026
+########## START ITERATION NO.   6 ##########   Tue Dec 22 15:44:41 2026
 
     6 *** Differential density matrix. DCOVLP     = 0.9994
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.02%   49.04%    0.02%    0.06%   0.06900000s
-SOfock:SL  1.00D-12    0.12%   59.04%    0.00%    0.71%   0.50000000s
- >>> CPU  time used in SO Fock is   1.89 seconds
- >>> WALL time used in SO Fock is   0.57 seconds
+SOfock:LL  1.00D-12    0.00%   48.83%    0.02%    0.06%   0.07000000s
+SOfock:SL  1.00D-12    0.12%   59.18%    0.00%    0.70%   0.49800000s
+ >>> CPU  time used in SO Fock is   1.92 seconds
+ >>> WALL time used in SO Fock is   0.58 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36439  489  -0.00557
->>> Total wall time:  0.66300000s, and total CPU time :  2.78789902s
+>>> Total wall time:  0.66600000s, and total CPU time :  2.82644463s
 
-########## END ITERATION NO.   6 ##########   Tue Dec 22 09:02:16 2026
+########## END ITERATION NO.   6 ##########   Tue Dec 22 15:44:41 2026
 
-It.    6    -9721.024460279      4.04D-05 -6.85D-03  5.06D-03   DIIS   5    0.66300000s   LL SL          Tue Dec 22
+It.    6    -9721.024460279      4.04D-05 -6.85D-03  5.06D-03   DIIS   5    0.66600000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   7 ##########   Tue Dec 22 09:02:16 2026
+########## START ITERATION NO.   7 ##########   Tue Dec 22 15:44:41 2026
 
     7 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.01%   53.97%    0.02%    0.04%   0.06400000s
-SOfock:SL  1.00D-12    0.25%   61.68%    0.00%    0.65%   0.48400000s
- >>> CPU  time used in SO Fock is   1.83 seconds
- >>> WALL time used in SO Fock is   0.55 seconds
+SOfock:LL  1.00D-12    0.03%   54.15%    0.02%    0.04%   0.06600000s
+SOfock:SL  1.00D-12    0.25%   61.85%    0.00%    0.65%   0.49600000s
+ >>> CPU  time used in SO Fock is   1.87 seconds
+ >>> WALL time used in SO Fock is   0.57 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36436  489  -0.00540
->>> Total wall time:  0.64200000s, and total CPU time :  2.73505783s
+>>> Total wall time:  0.66200000s, and total CPU time :  2.81833649s
 
-########## END ITERATION NO.   7 ##########   Tue Dec 22 09:02:17 2026
+########## END ITERATION NO.   7 ##########   Tue Dec 22 15:44:42 2026
 
-It.    7    -9721.024469294      9.02D-06  1.52D-03  1.49D-03   DIIS   6    0.64200000s   LL SL          Tue Dec 22
+It.    7    -9721.024469294      9.02D-06  1.52D-03  1.49D-03   DIIS   6    0.66200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   8 ##########   Tue Dec 22 09:02:17 2026
+########## START ITERATION NO.   8 ##########   Tue Dec 22 15:44:42 2026
 
     8 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   53.01%    0.02%    0.07%   0.06700000s
-SOfock:SL  1.00D-12    0.25%   63.43%    0.00%    0.80%   0.48700000s
- >>> CPU  time used in SO Fock is   1.86 seconds
+SOfock:LL  1.00D-12    0.00%   52.87%    0.02%    0.07%   0.06700000s
+SOfock:SL  1.00D-12    0.25%   63.92%    0.00%    0.79%   0.48800000s
+ >>> CPU  time used in SO Fock is   1.88 seconds
  >>> WALL time used in SO Fock is   0.56 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36434  489  -0.00539
->>> Total wall time:  0.65100000s, and total CPU time :  2.78937912s
+>>> Total wall time:  0.65700000s, and total CPU time :  2.83755112s
 
-########## END ITERATION NO.   8 ##########   Tue Dec 22 09:02:17 2026
+########## END ITERATION NO.   8 ##########   Tue Dec 22 15:44:43 2026
 
-It.    8    -9721.024473189      3.89D-06 -2.19D-04  7.68D-04   DIIS   7    0.65100000s   LL SL          Tue Dec 22
+It.    8    -9721.024473189      3.89D-06 -2.19D-04  7.68D-04   DIIS   7    0.65700000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   9 ##########   Tue Dec 22 09:02:17 2026
+########## START ITERATION NO.   9 ##########   Tue Dec 22 15:44:43 2026
 
     9 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.15%   57.20%    0.03%    0.04%   0.06600000s
-SOfock:SL  1.00D-12    0.51%   65.24%    0.00%    0.73%   0.47400000s
- >>> CPU  time used in SO Fock is   1.84 seconds
- >>> WALL time used in SO Fock is   0.55 seconds
+SOfock:LL  1.00D-12    0.15%   57.26%    0.03%    0.04%   0.06400000s
+SOfock:SL  1.00D-12    0.53%   65.71%    0.00%    0.72%   0.46800000s
+ >>> CPU  time used in SO Fock is   1.83 seconds
+ >>> WALL time used in SO Fock is   0.54 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36434  489  -0.00540
->>> Total wall time:  0.64500000s, and total CPU time :  2.83283997s
+>>> Total wall time:  0.63500000s, and total CPU time :  2.79612541s
 
-########## END ITERATION NO.   9 ##########   Tue Dec 22 09:02:18 2026
+########## END ITERATION NO.   9 ##########   Tue Dec 22 15:44:43 2026
 
-It.    9    -9721.024475032      1.84D-06 -6.59D-05  3.78D-04   DIIS   8    0.64500000s   LL SL          Tue Dec 22
+It.    9    -9721.024475032      1.84D-06 -6.78D-05  3.78D-04   DIIS   8    0.63500000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  10 ##########   Tue Dec 22 09:02:18 2026
+########## START ITERATION NO.  10 ##########   Tue Dec 22 15:44:43 2026
 
    10 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.04%   56.43%    0.03%    0.04%   0.06500000s
-SOfock:SL  1.00D-12    0.50%   67.21%    0.00%    0.77%   0.47200000s
- >>> CPU  time used in SO Fock is   1.85 seconds
+SOfock:LL  1.00D-12    0.07%   56.47%    0.03%    0.04%   0.06400000s
+SOfock:SL  1.00D-12    0.45%   67.13%    0.00%    0.77%   0.46800000s
+ >>> CPU  time used in SO Fock is   1.83 seconds
  >>> WALL time used in SO Fock is   0.54 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36433  489  -0.00541
->>> Total wall time:  0.64800000s, and total CPU time :  2.86314964s
+>>> Total wall time:  0.63900000s, and total CPU time :  2.82568550s
 
-########## END ITERATION NO.  10 ##########   Tue Dec 22 09:02:19 2026
+########## END ITERATION NO.  10 ##########   Tue Dec 22 15:44:44 2026
 
-It.   10    -9721.024475459      4.27D-07 -1.52D-04  1.87D-04   DIIS   9    0.64800000s   LL SL          Tue Dec 22
+It.   10    -9721.024475459      4.27D-07 -1.51D-04  1.87D-04   DIIS   9    0.63900000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  11 ##########   Tue Dec 22 09:02:19 2026
+########## START ITERATION NO.  11 ##########   Tue Dec 22 15:44:44 2026
 
    11 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.53%   61.36%    0.03%    0.05%   0.06300000s
-SOfock:SL  1.00D-12    1.23%   69.66%    0.00%    0.88%   0.46100000s
- >>> CPU  time used in SO Fock is   1.82 seconds
- >>> WALL time used in SO Fock is   0.53 seconds
+SOfock:LL  1.00D-12    0.52%   61.26%    0.03%    0.05%   0.06300000s
+SOfock:SL  1.00D-12    1.27%   69.84%    0.00%    0.88%   0.45500000s
+ >>> CPU  time used in SO Fock is   1.81 seconds
+ >>> WALL time used in SO Fock is   0.52 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36433  489  -0.00541
->>> Total wall time:  0.63300000s, and total CPU time :  2.83064270s
+>>> Total wall time:  0.62500000s, and total CPU time :  2.80240440s
 
-########## END ITERATION NO.  11 ##########   Tue Dec 22 09:02:19 2026
+########## END ITERATION NO.  11 ##########   Tue Dec 22 15:44:45 2026
 
-It.   11    -9721.024475510      5.09D-08  7.87D-05  4.93D-05   DIIS   9    0.63300000s   LL SL          Tue Dec 22
+It.   11    -9721.024475510      5.09D-08  8.67D-05  4.93D-05   DIIS   9    0.62500000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  12 ##########   Tue Dec 22 09:02:19 2026
+########## START ITERATION NO.  12 ##########   Tue Dec 22 15:44:45 2026
 
    12 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.27%   63.10%    0.04%    0.08%   0.06200000s
-SOfock:SL  1.00D-12    1.06%   72.41%    0.00%    1.08%   0.43700000s
- >>> CPU  time used in SO Fock is   1.79 seconds
+SOfock:LL  1.00D-12    0.20%   62.97%    0.04%    0.08%   0.06100000s
+SOfock:SL  1.00D-12    1.07%   72.42%    0.00%    1.08%   0.44000000s
+ >>> CPU  time used in SO Fock is   1.78 seconds
  >>> WALL time used in SO Fock is   0.51 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36433  489  -0.00541
->>> Total wall time:  0.60600000s, and total CPU time :  2.78066254s
+>>> Total wall time:  0.60700000s, and total CPU time :  2.76773834s
 
-########## END ITERATION NO.  12 ##########   Tue Dec 22 09:02:20 2026
+########## END ITERATION NO.  12 ##########   Tue Dec 22 15:44:45 2026
 
-It.   12    -9721.024475514      4.54D-09 -9.27D-05  2.01D-05   DIIS   9    0.60600000s   LL SL          Tue Dec 22
+It.   12    -9721.024475514      4.54D-09  7.46D-05  2.01D-05   DIIS   9    0.60700000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  13 ##########   Tue Dec 22 09:02:20 2026
+########## START ITERATION NO.  13 ##########   Tue Dec 22 15:44:45 2026
 
    13 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    1.22%   67.84%    0.06%    0.08%   0.06200000s
-SOfock:SL  1.00D-12    2.77%   74.57%    0.00%    1.19%   0.42100000s
- >>> CPU  time used in SO Fock is   1.77 seconds
- >>> WALL time used in SO Fock is   0.49 seconds
+SOfock:LL  1.00D-12    1.20%   67.55%    0.06%    0.08%   0.05900000s
+SOfock:SL  1.00D-12    2.17%   74.47%    0.00%    1.20%   0.41700000s
+ >>> CPU  time used in SO Fock is   1.74 seconds
+ >>> WALL time used in SO Fock is   0.48 seconds
 E_HOMO...E_LUMO, symmetry 1:                                488  -0.36433  489  -0.00541
->>> Total wall time:  0.59100000s, and total CPU time :  2.77331543s
+>>> Total wall time:  0.58100000s, and total CPU time :  2.71965027s
 
-########## END ITERATION NO.  13 ##########   Tue Dec 22 09:02:20 2026
+########## END ITERATION NO.  13 ##########   Tue Dec 22 15:44:46 2026
 
-It.   13    -9721.024475515      8.69D-10  4.28D-05  5.67D-06   DIIS   9    0.59100000s   LL SL          Tue Dec 22
+It.   13    -9721.024475515      8.62D-10 -3.36D-05  5.67D-06   DIIS   9    0.58100000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  14 ##########   Tue Dec 22 09:02:20 2026
+########## START ITERATION NO.  14 ##########   Tue Dec 22 15:44:46 2026
 
    14 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.45%   68.21%    0.08%    0.11%   0.06200000s
-SOfock:SL  1.00D-12    1.34%   77.34%    0.00%    1.45%   0.39800000s
- >>> CPU  time used in SO Fock is   1.75 seconds
- >>> WALL time used in SO Fock is   0.47 seconds
->>> Total wall time:  0.51100000s, and total CPU time :  2.29443359s
+SOfock:LL  1.00D-12    0.71%   68.46%    0.07%    0.11%   0.05700000s
+SOfock:SL  1.00D-12    1.57%   77.43%    0.00%    1.44%   0.39700000s
+ >>> CPU  time used in SO Fock is   1.69 seconds
+ >>> WALL time used in SO Fock is   0.46 seconds
+>>> Total wall time:  0.50500000s, and total CPU time :  2.25026703s
 
-########## END ITERATION NO.  14 ##########   Tue Dec 22 09:02:21 2026
+########## END ITERATION NO.  14 ##########   Tue Dec 22 15:44:46 2026
 
-It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51100000s   LL SL          Tue Dec 22
+It.   14    -9721.024475515      3.64D-11 -2.90D-05  8.75D-07   DIIS   9    0.50500000s   LL SL          Tue Dec 22
 
 
                                    SCF - CYCLE
@@ -1178,25 +1178,25 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 --------------------------------------------------------------------------------------------------------------------------------
            Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
 --------------------------------------------------------------------------------------------------------------------------------
-It.    1    -5493.433358855      0.00D+00  0.00D+00  0.00D+00               1.58763397s   Atom. scrpot   Tue Dec 22
-It.    2    -9720.832955873      4.23D+03  3.07D+01  1.47D+01               0.88400000s   LL SL          Tue Dec 22
-It.    3    -9721.011818167      1.79D-01  2.32D-01  4.36D-01   DIIS   2    0.70100000s   LL SL          Tue Dec 22
-It.    4    -9721.022429679      1.06D-02 -1.33D-01  1.87D-01   DIIS   3    0.69000000s   LL SL          Tue Dec 22
-It.    5    -9721.024419910      1.99D-03  5.28D-02  1.69D-02   DIIS   4    0.66300000s   LL SL          Tue Dec 22
-It.    6    -9721.024460279      4.04D-05 -6.85D-03  5.06D-03   DIIS   5    0.66300000s   LL SL          Tue Dec 22
-It.    7    -9721.024469294      9.02D-06  1.52D-03  1.49D-03   DIIS   6    0.64200000s   LL SL          Tue Dec 22
-It.    8    -9721.024473189      3.89D-06 -2.19D-04  7.68D-04   DIIS   7    0.65100000s   LL SL          Tue Dec 22
-It.    9    -9721.024475032      1.84D-06 -6.59D-05  3.78D-04   DIIS   8    0.64500000s   LL SL          Tue Dec 22
-It.   10    -9721.024475459      4.27D-07 -1.52D-04  1.87D-04   DIIS   9    0.64800000s   LL SL          Tue Dec 22
-It.   11    -9721.024475510      5.09D-08  7.87D-05  4.93D-05   DIIS   9    0.63300000s   LL SL          Tue Dec 22
-It.   12    -9721.024475514      4.54D-09 -9.27D-05  2.01D-05   DIIS   9    0.60600000s   LL SL          Tue Dec 22
-It.   13    -9721.024475515      8.69D-10  4.28D-05  5.67D-06   DIIS   9    0.59100000s   LL SL          Tue Dec 22
-It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51100000s   LL SL          Tue Dec 22
+It.    1    -5493.433358855      0.00D+00  0.00D+00  0.00D+00               1.40526819s   Atom. scrpot   Tue Dec 22
+It.    2    -9720.832955873      4.23D+03  3.07D+01  1.47D+01               0.88700000s   LL SL          Tue Dec 22
+It.    3    -9721.011818167      1.79D-01  2.32D-01  4.36D-01   DIIS   2    0.70900000s   LL SL          Tue Dec 22
+It.    4    -9721.022429679      1.06D-02 -1.33D-01  1.87D-01   DIIS   3    0.70000000s   LL SL          Tue Dec 22
+It.    5    -9721.024419910      1.99D-03  5.28D-02  1.69D-02   DIIS   4    0.67100000s   LL SL          Tue Dec 22
+It.    6    -9721.024460279      4.04D-05 -6.85D-03  5.06D-03   DIIS   5    0.66600000s   LL SL          Tue Dec 22
+It.    7    -9721.024469294      9.02D-06  1.52D-03  1.49D-03   DIIS   6    0.66200000s   LL SL          Tue Dec 22
+It.    8    -9721.024473189      3.89D-06 -2.19D-04  7.68D-04   DIIS   7    0.65700000s   LL SL          Tue Dec 22
+It.    9    -9721.024475032      1.84D-06 -6.78D-05  3.78D-04   DIIS   8    0.63500000s   LL SL          Tue Dec 22
+It.   10    -9721.024475459      4.27D-07 -1.51D-04  1.87D-04   DIIS   9    0.63900000s   LL SL          Tue Dec 22
+It.   11    -9721.024475510      5.09D-08  8.67D-05  4.93D-05   DIIS   9    0.62500000s   LL SL          Tue Dec 22
+It.   12    -9721.024475514      4.54D-09  7.46D-05  2.01D-05   DIIS   9    0.60700000s   LL SL          Tue Dec 22
+It.   13    -9721.024475515      8.62D-10 -3.36D-05  5.67D-06   DIIS   9    0.58100000s   LL SL          Tue Dec 22
+It.   14    -9721.024475515      3.64D-11 -2.90D-05  8.75D-07   DIIS   9    0.50500000s   LL SL          Tue Dec 22
 --------------------------------------------------------------------------------------------------------------------------------
 * Convergence after   14 iterations.
 * Average elapsed time per iteration: 
-      No 2-ints    :    0.27600000s
-      LL SL        :    0.65600000s
+      No 2-ints    :    0.28300000s
+      LL SL        :    0.65723077s
 
 
                                    TOTAL ENERGY
@@ -1204,14 +1204,14 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
    Charge of molecule : 0
 
-   Electronic energy                        :    -10118.843302151547
+   Electronic energy                        :    -10118.843302151548
 
    Other contributions to the total energy
    Nuclear repulsion energy                 :       397.816006260150
    SS Coulombic correction                  :         0.002820376088
 
    Sum of all contributions to the energy
-   Total energy                             :     -9721.024475515309
+   Total energy                             :     -9721.024475515311
 
 
                                    Eigenvalues
@@ -1227,7 +1227,7 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
       -7.780702366  ( 2)         -7.720753893  ( 2)         -7.458929470  ( 2)         -7.451614365  ( 2)         -5.890830185  ( 2)
       -5.475522553  ( 2)         -5.465535474  ( 2)         -3.178261246  ( 2)         -3.166663717  ( 2)         -3.136328272  ( 2)
       -3.130243769  ( 2)         -3.120571923  ( 2)         -2.372233610  ( 2)         -2.355240094  ( 2)         -2.305252444  ( 2)
-      -2.296380008  ( 2)         -2.282645712  ( 2)         -1.069550676  ( 2)         -0.884843336  ( 2)         -0.504815185  ( 2)
+      -2.296380008  ( 2)         -2.282645712  ( 2)         -1.069550676  ( 2)         -0.884843335  ( 2)         -0.504815185  ( 2)
       -0.480678910  ( 2)         -0.463678582  ( 2)         -0.387120398  ( 2)         -0.364333457  ( 2)
   * Virtual eigenvalues, f = 0.0000
       -0.005409202  ( 2)          0.448322713  ( 2)          0.482580191  ( 2)          0.497587328  ( 2)          0.499701528  ( 2)
@@ -1236,7 +1236,7 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
        0.850751191  ( 2)          0.922276961  ( 2)          0.926273321  ( 2)          1.282814860  ( 2)          2.852950373  ( 2)
        2.883156152  ( 2)          2.888654028  ( 2)          2.905640900  ( 2)          3.062472634  ( 2)          4.152652129  ( 2)
        4.170749942  ( 2)          4.183858107  ( 2)          4.194937571  ( 2)          4.233884317  ( 2)          4.510881154  ( 2)
-       4.762883179  ( 2)          4.854010431  ( 2)          5.117893209  ( 2)          6.047603426  ( 2)          6.201908262  ( 2)
+       4.762883179  ( 2)          4.854010432  ( 2)          5.117893209  ( 2)          6.047603426  ( 2)          6.201908262  ( 2)
        6.227964346  ( 2)          8.645190046  ( 2)         10.057865721  ( 2)         10.094135042  ( 2)         10.163571472  ( 2)
       10.174018593  ( 2)         10.273088793  ( 2)         15.299921914  ( 2)         15.326701905  ( 2)         15.357756416  ( 2)
       15.367158908  ( 2)         15.463704470  ( 2)         22.669338834  ( 2)         23.893183259  ( 2)         23.918623924  ( 2)
@@ -1244,14 +1244,14 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
       30.213699073  ( 2)         30.456462814  ( 2)         30.465380417  ( 2)         30.534965233  ( 2)         48.728001832  ( 2)
       48.760507724  ( 2)         48.925495063  ( 2)         48.932947847  ( 2)         48.989498292  ( 2)         61.858230290  ( 2)
       82.949464808  ( 2)         82.985143338  ( 2)         83.710131148  ( 2)         83.718167728  ( 2)         83.765788251  ( 2)
-      84.644364609  ( 2)         88.567395015  ( 2)         88.587346490  ( 2)        107.194748564  ( 2)        109.216526862  ( 2)
+      84.644364609  ( 2)         88.567395016  ( 2)         88.587346490  ( 2)        107.194748564  ( 2)        109.216526862  ( 2)
      109.232114434  ( 2)        117.550079373  ( 2)        155.819639800  ( 2)        155.846822050  ( 2)        156.645505133  ( 2)
      156.651621319  ( 2)        156.686895072  ( 2)        217.675275323  ( 2)        217.704773202  ( 2)        219.845576224  ( 2)
      219.852779414  ( 2)        219.889077810  ( 2)        268.357425701  ( 2)        279.715904104  ( 2)        279.732393548  ( 2)
      321.990366808  ( 2)        349.865352786  ( 2)        356.575185580  ( 2)        356.587997982  ( 2)        385.826194319  ( 2)
      570.037400714  ( 2)        570.060210540  ( 2)        571.879451704  ( 2)        571.895929782  ( 2)        577.049364656  ( 2)
-     577.054450559  ( 2)        577.082684707  ( 2)        577.308997259  ( 2)        577.313603718  ( 2)        577.332865859  ( 2)
-     772.278635185  ( 2)        804.801252338  ( 2)        804.814596750  ( 2)       1106.640192964  ( 2)       1112.225992793  ( 2)
+     577.054450560  ( 2)        577.082684707  ( 2)        577.308997259  ( 2)        577.313603718  ( 2)        577.332865859  ( 2)
+     772.278635185  ( 2)        804.801252338  ( 2)        804.814596750  ( 2)       1106.640192964  ( 2)       1112.225992792  ( 2)
     1132.683366296  ( 2)       1132.692994946  ( 2)       1215.332273245  ( 2)       1564.585997486  ( 2)       1564.601699197  ( 2)
     1591.351314530  ( 2)       1591.355424247  ( 2)       1591.373956625  ( 2)       2103.542513312  ( 2)       2202.378975626  ( 2)
     2202.388981501  ( 2)       2888.546520708  ( 2)       3631.971578050  ( 2)       3724.197281207  ( 2)       3755.323503418  ( 2)
@@ -1259,8 +1259,8 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
     5562.743033385  ( 2)       5881.012122850  ( 2)       5881.018723731  ( 2)       6760.382711373  ( 2)      10132.651241056  ( 2)
    13339.278360497  ( 2)      14156.068391839  ( 4)      14434.154062746  ( 2)      14436.870003092  ( 2)      15479.394202085  ( 4)
    25266.012933985  ( 2)      28646.800891938  ( 2)      37674.861905391  ( 2)      41124.089358829  ( 4)      54142.689233424  ( 2)
-   60068.887161108  ( 2)     100008.049464013  ( 2)     107584.980425088  ( 2)     120605.271825810  ( 4)     146062.430430818  ( 2)
-  184984.201066671  ( 2)     350885.596075644  ( 2)     413484.589383965  ( 2)     701453.275434321  ( 2)    1573450.909585727  ( 2)
+   60068.887161107  ( 2)     100008.049464014  ( 2)     107584.980425088  ( 2)     120605.271825810  ( 4)     146062.430430818  ( 2)
+  184984.201066671  ( 2)     350885.596075645  ( 2)     413484.589383965  ( 2)     701453.275434321  ( 2)    1573450.909585725  ( 2)
 * HOMO - LUMO gap:
 
     E(LUMO) :    -0.00540920 au (symmetry E1 )
@@ -1286,9 +1286,9 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
      ************************************************************************
 
 
- Transformation started at : Tue Dec 22 09:02:21 2026
+ Transformation started at : Tue Dec 22 15:44:46 2026
 
-* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551528530
+* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551527439
 * Heading : Data read from the checkpoint file                                       
      Energy selection of active orbitals :   -50000.00 < Eps. <         5.00 with a mininum gap of     0.0010 au.
      Energy selection of active orbitals :   -50000.00 < Eps. <         5.00 with a mininum gap of     0.0010 au.
@@ -1362,9 +1362,9 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
       **********************************************************************
 
 
- Transformation started at : Tue Dec 22 09:02:21 2026
+ Transformation started at : Tue Dec 22 15:44:46 2026
 
-* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551528530
+* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551527439
 * Heading : Data read from the checkpoint file                                       
      Energy selection of active orbitals :   -50000.00 < Eps. <         5.00 with a mininum gap of     0.0010 au.
      Energy selection of active orbitals :   -50000.00 < Eps. <         5.00 with a mininum gap of     0.0010 au.
@@ -1407,13 +1407,13 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
        ********************************************************************
 
 
- Transformation started at : Tue Dec 22 09:02:21 2026
+ Transformation started at : Tue Dec 22 15:44:46 2026
 
-* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551528530
+* REACMO: Coefficients read from CHECKPOINT  - Total energy: -9721.02447551527439
 * Heading : Data read from the checkpoint file                                       
 
 * REAFCK: Fock matrix read from file DFFCK1                                                      
-* Heading : Analytical first-order EFG at CCSD level         Tue Dec 22 09:02:12 2026
+* Heading : Analytical first-order EFG at CCSD level         Tue Dec 22 15:44:37 2026
 
 
  Core energy (includes nuclear repulsion) :            397.8188266362
@@ -1430,49 +1430,49 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
    - Starting shell A no.   35 after           0.21 seconds.
    - Starting shell A no.   34 after           0.21 seconds.
    - Starting shell A no.   33 after           0.22 seconds.
-   - Starting shell A no.   32 after           3.83 seconds.
+   - Starting shell A no.   32 after           3.77 seconds.
    - Starting shell A no.   31 after           4.19 seconds.
-   - Starting shell A no.   30 after           4.36 seconds.
-   - Starting shell A no.   29 after           6.69 seconds.
-   - Starting shell A no.   28 after           6.69 seconds.
+   - Starting shell A no.   30 after           4.38 seconds.
+   - Starting shell A no.   29 after           6.57 seconds.
+   - Starting shell A no.   28 after           6.66 seconds.
    - Starting shell A no.   27 after           6.81 seconds.
-   - Starting shell A no.   26 after           7.59 seconds.
-   - Starting shell A no.   25 after           7.68 seconds.
-   - Starting shell A no.   24 after           7.77 seconds.
-   - Starting shell A no.   23 after           8.23 seconds.
-   - Starting shell A no.   22 after           8.66 seconds.
-   - Starting shell A no.   21 after           9.09 seconds.
-   - Starting shell A no.   20 after           9.50 seconds.
-   - Starting shell A no.   19 after           9.53 seconds.
-   - Starting shell A no.   18 after          10.72 seconds.
-   - Starting shell A no.   17 after          10.72 seconds.
-   - Starting shell A no.   16 after          11.10 seconds.
-   - Starting shell A no.   15 after          11.29 seconds.
-   - Starting shell A no.   14 after          11.52 seconds.
+   - Starting shell A no.   26 after           7.44 seconds.
+   - Starting shell A no.   25 after           7.61 seconds.
+   - Starting shell A no.   24 after           7.73 seconds.
+   - Starting shell A no.   23 after           8.19 seconds.
+   - Starting shell A no.   22 after           8.62 seconds.
+   - Starting shell A no.   21 after           9.03 seconds.
+   - Starting shell A no.   20 after           9.35 seconds.
+   - Starting shell A no.   19 after           9.42 seconds.
+   - Starting shell A no.   18 after          10.62 seconds.
+   - Starting shell A no.   17 after          10.65 seconds.
+   - Starting shell A no.   16 after          11.05 seconds.
+   - Starting shell A no.   15 after          11.13 seconds.
+   - Starting shell A no.   14 after          11.48 seconds.
  - Integral class 1 : (LL|??)
-   - Starting shell A no.   13 after          11.68 seconds.
-   - Starting shell A no.   12 after          11.84 seconds.
-   - Starting shell A no.   11 after          11.87 seconds.
-   - Starting shell A no.   10 after          12.03 seconds.
-   - Starting shell A no.    9 after          15.78 seconds.
-   - Starting shell A no.    8 after          15.84 seconds.
-   - Starting shell A no.    7 after          16.56 seconds.
-   - Starting shell A no.    6 after          17.50 seconds.
-   - Starting shell A no.    5 after          17.89 seconds.
-   - Starting shell A no.    4 after          18.04 seconds.
-   - Starting shell A no.    3 after          18.59 seconds.
-   - Starting shell A no.    2 after          18.83 seconds.
-   - Starting shell A no.    1 after          19.60 seconds.
-   - Process    3 finished at          20.15 seconds after start
-   - Process    1 finished at          20.24 seconds after start
-   - Process    2 finished at          20.74 seconds after start
+   - Starting shell A no.   13 after          11.66 seconds.
+   - Starting shell A no.   12 after          11.74 seconds.
+   - Starting shell A no.   11 after          11.83 seconds.
+   - Starting shell A no.   10 after          11.85 seconds.
+   - Starting shell A no.    9 after          15.62 seconds.
+   - Starting shell A no.    8 after          15.65 seconds.
+   - Starting shell A no.    7 after          16.52 seconds.
+   - Starting shell A no.    6 after          17.31 seconds.
+   - Starting shell A no.    5 after          17.71 seconds.
+   - Starting shell A no.    4 after          18.00 seconds.
+   - Starting shell A no.    3 after          18.40 seconds.
+   - Starting shell A no.    2 after          18.64 seconds.
+   - Starting shell A no.    1 after          19.41 seconds.
+   - Process    2 finished at          20.04 seconds after start
+   - Process    3 finished at          20.11 seconds after start
+   - Process    1 finished at          20.55 seconds after start
 * Screening statistics:
    (LL|LL)ints :   0.01%
    (SS|LL)ints :   0.03%
    Total       :   0.02%
 
- - Starting symmetrization after          20.75 seconds
- - Finished symmetrization after          22.58 seconds
+ - Starting symmetrization after          20.55 seconds
+ - Finished symmetrization after          22.40 seconds
 
  - Binary  file MDCINT was written.
 
@@ -1486,8 +1486,8 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Slave requesting task from ma       20.5       0.0       0.0       0.0
   Master and slave negotiating         0.0       0.0       0.0       0.0
-  Symmetrizing MO integrals            1.8       1.8       2.4       2.2
-  Computing+transform. integral        0.0      73.9      78.9      76.8
+  Symmetrizing MO integrals            1.8       1.8       2.3       2.2
+  Computing+transform. integral        0.0      74.2      78.4      76.6
 
 ------ End of timing report ------
 
@@ -1496,7 +1496,7 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
  Total wall time used in PAMTRA :   00:00:23
  Total CPU  time used in PAMTRA (master only) :   00:00:24
 
- Transformation ended at : Tue Dec 22 09:02:44 2026
+ Transformation ended at : Tue Dec 22 15:45:09 2026
 
 
 ---< Process     1 of     4----<
@@ -1527,7 +1527,7 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
 
  Today is :    22 Dec 26
- The time is :  09:02:44
+ The time is :  15:45:09
 
  Initializing word-addressable I/O : the FORTRAN-interface is used with    16 KB records
 ===========================================================================
@@ -1588,24 +1588,24 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
  All integral classes are sorted in a single pass
 
- Start sorting of integral classes at  22 Dec 26 09:02:44
+ Start sorting of integral classes at  22 Dec 26 15:45:09
 
 
- Sorting of first 4 classes done at  22 Dec 26 09:02:50
+ Sorting of first 4 classes done at  22 Dec 26 15:45:15
 
- VOVV sorting done at  22 Dec 26 09:02:50
+ VOVV sorting done at  22 Dec 26 15:45:15
 
- VVVV sorting done at  22 Dec 26 09:02:50
+ VVVV sorting done at  22 Dec 26 15:45:15
 
  Reading Coulomb integrals :
  File date :      22 Dec 26
- File time :       09:02:50
- # of integrals            45850281
+ File time :       15:45:15
+ # of integrals            46814530
 
  Finished sorting of integrals
 
 
- Single determinant electronic energy :   -10118.843302151504759
+ Single determinant electronic energy :   -10118.843302151502940
 
 
  Checking the orbital energies, the program computes the diagonal elements of the
@@ -1613,13 +1613,13 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
  are given if above a treshold or if iprnt > 1
 
  Spinor   Abelian Rep.         Energy   Recalc. Energy
-  O   28   28    1E       -3.1782612458   -3.1782606873
-  O   29   29    1E       -3.1666637168   -3.1666631686
-  O   30   30    1E       -3.1363282723   -3.1363277091
-  O   31   31    1E       -3.1302437695   -3.1302432127
-  O   32   32    1E       -3.1205719231   -3.1205713759
+  O   28   28    1E       -3.1782612459   -3.1782606873
+  O   29   29    1E       -3.1666637168   -3.1666631685
+  O   30   30    1E       -3.1363282724   -3.1363277090
+  O   31   31    1E       -3.1302437694   -3.1302432126
+  O   32   32    1E       -3.1205719229   -3.1205713758
   O   33   33    1E       -2.3722336098   -2.3722340475
-  O   34   34    1E       -2.3552400943   -2.3552405444
+  O   34   34    1E       -2.3552400942   -2.3552405444
   O   35   35    1E       -2.3052524444   -2.3052528735
   O   36   36    1E       -2.2963800079   -2.2963804461
   O   37   37    1E       -2.2826457116   -2.2826461611
@@ -1627,13 +1627,13 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
   O   39   39    1E       -0.8848433355   -0.8848435067
   O   41   41    1E       -0.4806789098   -0.4806787698
   O   42   42    1E       -0.4636785824   -0.4636784210
-  O   28   72    2E       -3.1782612458   -3.1782606873
-  O   29   73    2E       -3.1666637168   -3.1666631686
-  O   30   74    2E       -3.1363282723   -3.1363277091
-  O   31   75    2E       -3.1302437695   -3.1302432127
-  O   32   76    2E       -3.1205719231   -3.1205713759
+  O   28   72    2E       -3.1782612459   -3.1782606873
+  O   29   73    2E       -3.1666637168   -3.1666631685
+  O   30   74    2E       -3.1363282724   -3.1363277090
+  O   31   75    2E       -3.1302437694   -3.1302432126
+  O   32   76    2E       -3.1205719229   -3.1205713758
   O   33   77    2E       -2.3722336098   -2.3722340475
-  O   34   78    2E       -2.3552400943   -2.3552405444
+  O   34   78    2E       -2.3552400942   -2.3552405444
   O   35   79    2E       -2.3052524444   -2.3052528735
   O   36   80    2E       -2.2963800079   -2.2963804461
   O   37   81    2E       -2.2826457116   -2.2826461611
@@ -1642,11 +1642,11 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
   O   41   85    2E       -0.4806789098   -0.4806787698
   O   42   86    2E       -0.4636785824   -0.4636784210
   V    3   91    1E        0.4825801912    0.4825799101
-  V    4   92    1E        0.4975873282    0.4975872185
+  V    4   92    1E        0.4975873283    0.4975872185
   V    5   93    1E        0.4997015275    0.4997014083
   V    6   94    1E        0.5463770426    0.5463769035
   V    7   95    1E        0.5544510782    0.5544508520
-  V    8   96    1E        0.5595804953    0.5595802627
+  V    8   96    1E        0.5595804954    0.5595802627
   V    9   97    1E        0.5734271100    0.5734269553
   V   10   98    1E        0.6071072537    0.6071073703
   V   11   99    1E        0.7417008651    0.7417011082
@@ -1658,20 +1658,20 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
   V   18  106    1E        0.9262733215    0.9262735100
   V   19  107    1E        1.2828148601    1.2828149972
   V   20  108    1E        2.8529503728    2.8529500284
-  V   21  109    1E        2.8831561518    2.8831558234
+  V   21  109    1E        2.8831561519    2.8831558234
   V   22  110    1E        2.8886540278    2.8886536801
   V   23  111    1E        2.9056408998    2.9056405701
   V   24  112    1E        3.0624726341    3.0624723040
   V   25  113    1E        4.1526521287    4.1526525867
-  V   26  114    1E        4.1707499419    4.1707504032
+  V   26  114    1E        4.1707499419    4.1707504033
   V   27  115    1E        4.1838581073    4.1838585649
   V   28  116    1E        4.1949375712    4.1949380346
   V    3  123    2E        0.4825801912    0.4825799101
-  V    4  124    2E        0.4975873282    0.4975872185
+  V    4  124    2E        0.4975873283    0.4975872185
   V    5  125    2E        0.4997015275    0.4997014083
   V    6  126    2E        0.5463770426    0.5463769035
   V    7  127    2E        0.5544510782    0.5544508520
-  V    8  128    2E        0.5595804953    0.5595802627
+  V    8  128    2E        0.5595804954    0.5595802627
   V    9  129    2E        0.5734271100    0.5734269553
   V   10  130    2E        0.6071072537    0.6071073703
   V   11  131    2E        0.7417008651    0.7417011082
@@ -1683,12 +1683,12 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
   V   18  138    2E        0.9262733215    0.9262735100
   V   19  139    2E        1.2828148601    1.2828149972
   V   20  140    2E        2.8529503728    2.8529500284
-  V   21  141    2E        2.8831561518    2.8831558234
+  V   21  141    2E        2.8831561519    2.8831558234
   V   22  142    2E        2.8886540278    2.8886536801
   V   23  143    2E        2.9056408998    2.9056405701
   V   24  144    2E        3.0624726341    3.0624723040
   V   25  145    2E        4.1526521287    4.1526525867
-  V   26  146    2E        4.1707499419    4.1707504032
+  V   26  146    2E        4.1707499419    4.1707504033
   V   27  147    2E        4.1838581073    4.1838585649
   V   28  148    2E        4.1949375712    4.1949380346
 
@@ -1701,10 +1701,10 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
 
  Nuclear repulsion + core energy :           397.818826636237759
- Zero order electronic energy :            -6065.463896381213999
- First order electronic energy :           -4053.379405770289850
- Electronic energy :                      -10118.843302151504759
- SCF energy :                              -9721.024475515267113
+ Zero order electronic energy :            -6065.463896378038044
+ First order electronic energy :           -4053.379405773465351
+ Electronic energy :                      -10118.843302151502940
+ SCF energy :                              -9721.024475515265294
 
 
  Energy calculations
@@ -1721,10 +1721,10 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   CCSD results
 
- SCF energy :                              -9721.024475515267113
- CCSD correlation energy :                    -0.471726299871547
+ SCF energy :                              -9721.024475515265294
+ CCSD correlation energy :                    -0.471726299873552
  Total CCSD energy :                       -9721.496201815138193
- T1 diagnostic :                               0.005006142173814
+ T1 diagnostic :                               0.005006142178154
  Convergence :                                 0.000000000000489
  Number or iterations used :                                  20
  Calculate CCSD gradient
@@ -1745,7 +1745,7 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
 
  Today is :    22 Dec 26
- The time is :  09:04:48
+ The time is :  15:47:13
 
  Status of the calculations
  Integral sort # 1 :                   Completed, restartable        
@@ -1757,8 +1757,8 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
  CCSD(T) energy calculation :          Never asked for               
 
  Overview of calculated energies
-@ SCF energy :                             -9721.024475515267113
-@ CCSD correlation energy :                   -0.471726299871547
+@ SCF energy :                             -9721.024475515265294
+@ CCSD correlation energy :                   -0.471726299873552
 @ Total CCSD energy :                      -9721.496201815138193
 
 
@@ -1772,69 +1772,69 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
  Timer                              Master   Minimum   Maximum     Average
 
- Sorting of integrals                  7.8       7.8       7.8       7.8
- -- Sorting: OOOO to VOVO              6.9       6.8       6.9       6.8
+ Sorting of integrals                  7.9       7.8       7.9       7.9
+ -- Sorting: OOOO to VOVO              6.9       6.9       6.9       6.9
  --- Sorting: read integrals           1.6       0.0       0.0       0.0
- --- Sorting: broadcast                1.0       2.6       2.7       2.6
- --- Sorting: expansion                2.2       2.1       2.2       2.2
- CCSD equations                      368.7     264.2     264.6     264.4
- - T1 equations                       59.9      41.4      41.9      41.6
+ --- Sorting: broadcast                1.0       2.6       2.7       2.7
+ --- Sorting: expansion                2.2       2.2       2.2       2.2
+ CCSD equations                      368.5     264.0     264.2     264.1
+ - T1 equations                       59.5      41.5      41.7      41.6
  --- T1EQNS T*[HOV - F]*T              0.0       0.0       0.0       0.0
- --- T1EQNS HOV*T2(A,C,I,K             3.4       3.3       3.4       3.4
+ --- T1EQNS HOV*T2(A,C,I,K             3.3       3.3       3.4       3.4
  --- T1EQNS   HV*T / T*HO              0.0       0.0       0.0       0.0
- --- T1EQNS VOOO*TAU                  23.0       0.0       0.0       0.0
+ --- T1EQNS VOOO*TAU                  22.6       0.0       0.0       0.0
  --- T1EQNS VOVV contribution          0.3       0.7       0.8       0.8
- --- T1EQNS VOVO * T(C,K)              2.3       5.7       6.4       6.2
- -- GOINTM                             5.6       5.5       5.8       5.7
- -- GVINTM                             0.3       0.4       0.4       0.4
- -- AINTM                             24.7      24.5      25.2      24.9
- -- HINTM                             79.2      60.2      60.9      60.6
- --- HINTM: VOVV*T                     9.7       7.1       7.3       7.2
+ --- T1EQNS VOVO * T(C,K)              2.3       5.7       6.5       6.2
+ -- GOINTM                             5.6       5.5       5.9       5.7
+ -- GVINTM                             0.4       0.4       0.4       0.4
+ -- AINTM                             24.9      24.0      25.3      24.6
+ -- HINTM                             79.5      60.0      61.1      60.6
+ --- HINTM: VOVV*T                     9.8       7.1       7.3       7.2
  --- HINTM: VVOO contribution          8.2       8.2       8.2       8.2
- -- combining HINTM via MPI_ALL        8.5      28.2      28.3      28.2
- -- T2 EQNS                          155.5     104.9     105.3     105.1
- --- T2EQNS: TAU*AINTM contract        2.2       1.6       1.6       1.6
+ -- combining HINTM via MPI_ALL        8.7      28.0      28.2      28.1
+ -- T2 EQNS                          155.5     104.7     105.5     105.2
+ --- T2EQNS: TAU*AINTM contract        2.3       1.6       1.6       1.6
  --- T2EQNS: VOVV*T1                  18.4      18.4      18.4      18.4
  --- T2EQNS: HINTM*T2                 20.9      20.7      21.0      20.9
- -- BINTM                             44.7      44.6      44.9      44.8
+ -- BINTM                             44.8      44.4      45.0      44.7
  - adding partial T1/T2 amplitu        3.9      21.4      21.5      21.4
- - DIIS extrapolation                 85.9       0.0       0.0       0.0
- - synchronizing T1 & T2 amplit        0.8       4.3       4.3       4.3
+ - DIIS extrapolation                 85.5       0.0       0.0       0.0
+ - synchronizing T1 & T2 amplit        0.8       4.2       4.2       4.2
  -- combining VOVV via MPI_GATH        1.3       1.3       1.3       1.3
  -- "efam" Intermediate                6.1       6.1       6.2       6.1
- - L1 equations                       60.9      60.1      61.2      60.8
- -- L2 equations                     198.7     199.0     201.8     200.5
+ - L1 equations                       61.1      59.6      61.1      60.3
+ -- L2 equations                     198.2     199.8     201.7     201.0
 
 ------ End of timing report ------
 
 
 
  Timing of main modules :         Wallclock (s)       CPU on master (s)
- Before CC driver :             359231.57                    63.33
+ Before CC driver :             383376.81                    63.26
  Initialization :                    0.01                     0.01
- Integral sorting :                  6.17                     7.79
- Energy calculation :               58.92                   368.84
- First order properties :           59.72                   389.93
+ Integral sorting :                  6.24                     7.87
+ Energy calculation :               58.73                   368.64
+ First order properties :           59.59                   389.40
  Second order properties :           0.00                     0.00
  Fock space energies :               0.00                     0.00
  EOMCC energies :                    0.00                     0.00
  Untimed parts :                     0.00                     0.00
- Total time in CC driver :           125.                   766.58
+ Total time in CC driver :           125.                   765.92
 
  Statistics for the word-addressable I/O
  Number of write calls                                2201.
  Number of read calls                                 2200.
  Megabytes written                                 4697.649
  Megabytes read                                   47652.127
- Seconds spent in reads                              14.165
- Seconds spent in writes                             14.157
- average I/O speed for write (Mb/s)                 331.638
- average I/O speed for read  (Mb/s)                3365.976
+ Seconds spent in reads                              14.043
+ Seconds spent in writes                             14.035
+ average I/O speed for write (Mb/s)                 334.519
+ average I/O speed for read  (Mb/s)                3395.235
 
 
- CPU time (seconds) used in RELCCSD:                   766.5787
- CPU time (seconds) used before RELCCSD:                63.3276
- CPU time (seconds) used in total sofar:               829.9063
+ CPU time (seconds) used in RELCCSD:                   765.9229
+ CPU time (seconds) used before RELCCSD:                63.2617
+ CPU time (seconds) used in total sofar:               829.1846
 
   --- Normal end of RELCCSD Run ---
 
@@ -1890,18 +1890,18 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
     *************************** Expectation values ***************************
     **************************************************************************
 
-    EFG: XX011       :    -4.654761243645 a.u.      s0 = F   t0 = F
+    EFG: XX011       :    -4.654761254681 a.u.      s0 = F   t0 = F
     EFG: XY011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
     EFG: XZ011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY011       :    -4.654761270401 a.u.      s0 = F   t0 = F
+    EFG: YY011       :    -4.654761262863 a.u.      s0 = F   t0 = F
     EFG: YZ011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: ZZ011       :     9.309522514049 a.u.      s0 = F   t0 = F
-    EFG: XX021       :    -8.844231376600 a.u.      s0 = F   t0 = F
+    EFG: ZZ011       :     9.309522517547 a.u.      s0 = F   t0 = F
+    EFG: XX021       :    -8.844231295465 a.u.      s0 = F   t0 = F
     EFG: XY021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
     EFG: XZ021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY021       :    -8.844231308619 a.u.      s0 = F   t0 = F
+    EFG: YY021       :    -8.844231352840 a.u.      s0 = F   t0 = F
     EFG: YZ021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: ZZ021       :     17.68846268520 a.u.      s0 = F   t0 = F
+    EFG: ZZ021       :     17.68846264831 a.u.      s0 = F   t0 = F
     ---------------------------------------------------------------------------
     s0 = T : Expectation value zero by point group symmetry.
     t0 = T : Expectation value zero by time reversal symmetry.
@@ -1918,15 +1918,15 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br  
 
-  qxx      -4.6547612436 au       -0.5227462032 au       -5.1775074468 au 
-  qyy      -4.6547612704 au       -0.5227462032 au       -5.1775074736 au 
-  qzz       9.3095225140 au        1.0454924063 au       10.3550149204 au 
+  qxx      -4.6547612547 au       -0.5227462032 au       -5.1775074579 au 
+  qyy      -4.6547612629 au       -0.5227462032 au       -5.1775074660 au 
+  qzz       9.3095225175 au        1.0454924063 au       10.3550149239 au 
 
   Nucleus: I   
 
-  qxx      -8.8442313766 au       -0.3452097568 au       -9.1894411334 au 
-  qyy      -8.8442313086 au       -0.3452097568 au       -9.1894410654 au 
-  qzz      17.6884626852 au        0.6904195136 au       18.3788821988 au 
+  qxx      -8.8442312955 au       -0.3452097568 au       -9.1894410523 au 
+  qyy      -8.8442313528 au       -0.3452097568 au       -9.1894411097 au 
+  qzz      17.6884626483 au        0.6904195136 au       18.3788821619 au 
 
   
   ------------------------------------------------------------------------
@@ -1935,15 +1935,15 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br  
 
-  qxx   -.5177507447E+01 au 
-  qyy   -.5177507474E+01 au 
+  qxx   -.5177507458E+01 au 
+  qyy   -.5177507466E+01 au 
   qzz   0.1035501492E+02 au 
 
   Nucleus: I   
 
-  qxx   -.9189441133E+01 au 
-  qyy   -.9189441065E+01 au 
-  qzz   0.1837888220E+02 au 
+  qxx   -.9189441052E+01 au 
+  qyy   -.9189441110E+01 au 
+  qzz   0.1837888216E+02 au 
   ------------------------------------------------------------------------
 
   1 a.u. =  9.71736E+21 V*m**-2
@@ -1956,23 +1956,23 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br   Proton charge: 35   Mass:  79   Spin:  1.5   Quadrupole moment (b):    0.3130000
 
-  Xxx          -380.7744220660 MHz
-  Xyy          -380.7744240337 MHz
-  Xzz           761.5488460999 MHz
+  Xxx          -380.7744228776 MHz
+  Xyy          -380.7744234793 MHz
+  Xzz           761.5488463571 MHz
   Eta               0.00000000
 
   Nucleus: Br   Proton charge: 35   Mass:  81   Spin:  1.5   Quadrupole moment (b):    0.2615000
 
-  Xxx          -318.1230395216 MHz
-  Xyy          -318.1230411656 MHz
-  Xzz           636.2460806873 MHz
+  Xxx          -318.1230401997 MHz
+  Xyy          -318.1230407024 MHz
+  Xzz           636.2460809022 MHz
   Eta               0.00000000
 
   Nucleus: I    Proton charge: 53   Mass: 127   Spin:  2.5   Quadrupole moment (b):   -0.7100000
 
-  Xxx          1533.0282102185 MHz
-  Xyy          1533.0281988774 MHz
-  Xzz         -3066.0564090923 MHz
+  Xxx          1533.0281966830 MHz
+  Xyy          1533.0282062546 MHz
+  Xzz         -3066.0564029389 MHz
   Eta               0.00000000
   ------------------------------------------------------------------------
 
@@ -1990,18 +1990,18 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
     *************************** Expectation values ***************************
     **************************************************************************
 
-    EFG: XX011       :    -4.523610875167 a.u.      s0 = F   t0 = F
+    EFG: XX011       :    -4.523610877501 a.u.      s0 = F   t0 = F
     EFG: XY011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
     EFG: XZ011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY011       :    -4.523610884811 a.u.      s0 = F   t0 = F
+    EFG: YY011       :    -4.523610886544 a.u.      s0 = F   t0 = F
     EFG: YZ011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: ZZ011       :     9.047221759981 a.u.      s0 = F   t0 = F
-    EFG: XX021       :    -8.123123289251 a.u.      s0 = F   t0 = F
+    EFG: ZZ011       :     9.047221764048 a.u.      s0 = F   t0 = F
+    EFG: XX021       :    -8.123123199047 a.u.      s0 = F   t0 = F
     EFG: XY021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
     EFG: XZ021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY021       :    -8.123123209573 a.u.      s0 = F   t0 = F
+    EFG: YY021       :    -8.123123262453 a.u.      s0 = F   t0 = F
     EFG: YZ021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: ZZ021       :     16.24624649882 a.u.      s0 = F   t0 = F
+    EFG: ZZ021       :     16.24624646148 a.u.      s0 = F   t0 = F
     ---------------------------------------------------------------------------
     s0 = T : Expectation value zero by point group symmetry.
     t0 = T : Expectation value zero by time reversal symmetry.
@@ -2018,15 +2018,15 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br  
 
-  qxx      -4.5236108752 au       -0.5227462032 au       -5.0463570783 au 
-  qyy      -4.5236108848 au       -0.5227462032 au       -5.0463570880 au 
-  qzz       9.0472217600 au        1.0454924063 au       10.0927141663 au 
+  qxx      -4.5236108775 au       -0.5227462032 au       -5.0463570807 au 
+  qyy      -4.5236108865 au       -0.5227462032 au       -5.0463570897 au 
+  qzz       9.0472217640 au        1.0454924063 au       10.0927141704 au 
 
   Nucleus: I   
 
-  qxx      -8.1231232893 au       -0.3452097568 au       -8.4683330461 au 
-  qyy      -8.1231232096 au       -0.3452097568 au       -8.4683329664 au 
-  qzz      16.2462464988 au        0.6904195136 au       16.9366660124 au 
+  qxx      -8.1231231990 au       -0.3452097568 au       -8.4683329559 au 
+  qyy      -8.1231232625 au       -0.3452097568 au       -8.4683330193 au 
+  qzz      16.2462464615 au        0.6904195136 au       16.9366659751 au 
 
   
   ------------------------------------------------------------------------
@@ -2035,15 +2035,15 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br  
 
-  qxx   -.5046357078E+01 au 
-  qyy   -.5046357088E+01 au 
+  qxx   -.5046357081E+01 au 
+  qyy   -.5046357090E+01 au 
   qzz   0.1009271417E+02 au 
 
   Nucleus: I   
 
-  qxx   -.8468333046E+01 au 
-  qyy   -.8468332966E+01 au 
-  qzz   0.1693666601E+02 au 
+  qxx   -.8468332956E+01 au 
+  qyy   -.8468333019E+01 au 
+  qzz   0.1693666598E+02 au 
   ------------------------------------------------------------------------
 
   1 a.u. =  9.71736E+21 V*m**-2
@@ -2056,23 +2056,23 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
   Nucleus: Br   Proton charge: 35   Mass:  79   Spin:  1.5   Quadrupole moment (b):    0.3130000
 
-  Xxx          -371.1291040681 MHz
-  Xyy          -371.1291047774 MHz
-  Xzz           742.2582088457 MHz
+  Xxx          -371.1291042398 MHz
+  Xyy          -371.1291049048 MHz
+  Xzz           742.2582091448 MHz
   Eta               0.00000000
 
   Nucleus: Br   Proton charge: 35   Mass:  81   Spin:  1.5   Quadrupole moment (b):    0.2615000
 
-  Xxx          -310.0647307150 MHz
-  Xyy          -310.0647313076 MHz
-  Xzz           620.1294620228 MHz
+  Xxx          -310.0647308585 MHz
+  Xyy          -310.0647314141 MHz
+  Xzz           620.1294622727 MHz
   Eta               0.00000000
 
   Nucleus: I    Proton charge: 53   Mass: 127   Spin:  2.5   Quadrupole moment (b):   -0.7100000
 
-  Xxx          1412.7293776264 MHz
-  Xyy          1412.7293643341 MHz
-  Xzz         -2825.4587419605 MHz
+  Xxx          1412.7293625781 MHz
+  Xyy          1412.7293731558 MHz
+  Xzz         -2825.4587357314 MHz
   Eta               0.00000000
   ------------------------------------------------------------------------
 
@@ -2088,10 +2088,10 @@ It.   14    -9721.024475515      2.36D-11 -3.36D-05  8.75D-07   DIIS   9    0.51
 
 
  
-     Date and time (Linux)  : Tue Dec 22 09:04:50 2026
+     Date and time (Linux)  : Tue Dec 22 15:47:15 2026
      Host name              : nn1                                     
 
->>>> Node 0, utime: 798, stime: 34, minflt: 601204, majflt: 1, nvcsw: 14599, nivcsw: 939, maxrss: 1965916
+>>>> Node 0, utime: 797, stime: 34, minflt: 598700, majflt: 5, nvcsw: 14235, nivcsw: 1012, maxrss: 1970328
 >>>> Total WALL time used in DIRAC: 2min38s
   
   Dynamical Memory Usage Summary for Master

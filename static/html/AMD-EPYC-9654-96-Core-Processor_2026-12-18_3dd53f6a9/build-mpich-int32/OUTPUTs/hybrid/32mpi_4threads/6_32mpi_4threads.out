@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 08:45:36 2026
+     Date and time (Linux)  : Tue Dec 22 15:25:25 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -980,7 +980,7 @@ H      0.0000000000   0.0000000000   1.4000000000
 No. of positive energy orbitals (NESH):   115
 No. of negative energy orbitals (NPSH):   252
 Total no. of orbitals           (NORB):   367
- >>> CPU  time used in PAMSET is   0.42 seconds
+ >>> CPU  time used in PAMSET is   0.38 seconds
  >>> WALL time used in PAMSET is   0.28 seconds
 
 
@@ -995,147 +995,147 @@ Total no. of orbitals           (NORB):   367
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 08:45:36 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:25:25 2026
 
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.33208  271  -0.09637
 
 => Calculating sum of orbital energies
-It.    1    -1514.229908872      0.00D+00  0.00D+00  0.00D+00               9.20167387s   Atom. scrpot   Tue Dec 22
+It.    1    -1514.229908872      0.00D+00  0.00D+00  0.00D+00               6.56176001s   Atom. scrpot   Tue Dec 22
 
-########## START ITERATION NO.   2 ##########   Tue Dec 22 08:45:37 2026
+########## START ITERATION NO.   2 ##########   Tue Dec 22 15:25:26 2026
 
 
 * GETGAB: label "GABAO1XX" not found; calling GABGEN.
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   74.18%    0.00%    0.35%   0.03100000s
+AOfock:LL  1.00D-12    0.00%   74.18%    0.00%    0.35%   0.03200000s
 AOfock:SL  1.00D-12    0.00%   77.05%    0.00%    0.25%   0.07200000s
- >>> CPU  time used in AO Fock is   0.89 seconds
+ >>> CPU  time used in AO Fock is   0.88 seconds
  >>> WALL time used in AO Fock is   0.20 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.40245  271   0.08904
->>> Total wall time:  0.59400000s, and total CPU time :  6.85581303s
+>>> Total wall time:  0.58200000s, and total CPU time :  6.09524345s
 
-########## END ITERATION NO.   2 ##########   Tue Dec 22 08:45:37 2026
+########## END ITERATION NO.   2 ##########   Tue Dec 22 15:25:27 2026
 
-It.    2    -2605.523186121      1.09D+03  2.23D+01  4.26D+00               0.59400000s   LL SL          Tue Dec 22
+It.    2    -2605.523186121      1.09D+03  2.23D+01  4.26D+00               0.58200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   3 ##########   Tue Dec 22 08:45:37 2026
+########## START ITERATION NO.   3 ##########   Tue Dec 22 15:25:27 2026
 
     3 *** Differential density matrix. DCOVLP     = 0.9797
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   74.70%    0.00%    0.31%   0.01800000s
-AOfock:SL  1.00D-12    0.00%   77.57%    0.00%    0.23%   0.07100000s
- >>> CPU  time used in AO Fock is   0.72 seconds
- >>> WALL time used in AO Fock is   0.09 seconds
+AOfock:LL  1.00D-12    0.00%   74.70%    0.00%    0.27%   0.01900000s
+AOfock:SL  1.00D-12    0.00%   77.57%    0.00%    0.23%   0.07500000s
+ >>> CPU  time used in AO Fock is   0.76 seconds
+ >>> WALL time used in AO Fock is   0.10 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42128  271   0.09829
->>> Total wall time:  0.49500000s, and total CPU time :  5.91493797s
+>>> Total wall time:  0.48200000s, and total CPU time :  6.30754757s
 
-########## END ITERATION NO.   3 ##########   Tue Dec 22 08:45:38 2026
+########## END ITERATION NO.   3 ##########   Tue Dec 22 15:25:28 2026
 
-It.    3    -2605.618777852      9.56D-02  1.60D-01  4.13D-01   DIIS   2    0.49500000s   LL SL          Tue Dec 22
+It.    3    -2605.618777852      9.56D-02  1.60D-01  4.13D-01   DIIS   2    0.48200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   4 ##########   Tue Dec 22 08:45:38 2026
+########## START ITERATION NO.   4 ##########   Tue Dec 22 15:25:28 2026
 
     4 *** Differential density matrix. DCOVLP     = 0.9958
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   75.17%    0.00%    0.24%   0.01900000s
-AOfock:SL  1.00D-12    0.00%   78.14%    0.00%    0.20%   0.07100000s
- >>> CPU  time used in AO Fock is   0.73 seconds
- >>> WALL time used in AO Fock is   0.09 seconds
+AOfock:LL  1.00D-12    0.00%   75.17%    0.00%    0.26%   0.01900000s
+AOfock:SL  1.00D-12    0.00%   78.14%    0.00%    0.21%   0.07600000s
+ >>> CPU  time used in AO Fock is   0.77 seconds
+ >>> WALL time used in AO Fock is   0.10 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42855  271   0.10299
->>> Total wall time:  0.50300000s, and total CPU time :  6.51907539s
+>>> Total wall time:  0.49700000s, and total CPU time :  6.32762718s
 
-########## END ITERATION NO.   4 ##########   Tue Dec 22 08:45:38 2026
+########## END ITERATION NO.   4 ##########   Tue Dec 22 15:25:28 2026
 
-It.    4    -2605.626738269      7.96D-03 -1.51D-01  2.11D-01   DIIS   3    0.50300000s   LL SL          Tue Dec 22
+It.    4    -2605.626738269      7.96D-03 -1.51D-01  2.11D-01   DIIS   3    0.49700000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   5 ##########   Tue Dec 22 08:45:38 2026
+########## START ITERATION NO.   5 ##########   Tue Dec 22 15:25:28 2026
 
     5 *** Differential density matrix. DCOVLP     = 1.0004
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   75.61%    0.00%    0.23%   0.01800000s
-AOfock:SL  1.00D-12    0.00%   78.73%    0.00%    0.20%   0.07300000s
+AOfock:LL  1.00D-12    0.00%   75.61%    0.00%    0.29%   0.01900000s
+AOfock:SL  1.00D-12    0.00%   78.73%    0.00%    0.21%   0.07500000s
  >>> CPU  time used in AO Fock is   0.74 seconds
- >>> WALL time used in AO Fock is   0.09 seconds
+ >>> WALL time used in AO Fock is   0.10 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42760  271   0.10309
->>> Total wall time:  0.49800000s, and total CPU time :  6.17692947s
+>>> Total wall time:  0.49500000s, and total CPU time :  6.08919144s
 
-########## END ITERATION NO.   5 ##########   Tue Dec 22 08:45:39 2026
+########## END ITERATION NO.   5 ##########   Tue Dec 22 15:25:29 2026
 
-It.    5    -2605.629062122      2.32D-03  6.80D-02  1.92D-02   DIIS   4    0.49800000s   LL SL          Tue Dec 22
+It.    5    -2605.629062122      2.32D-03  6.80D-02  1.92D-02   DIIS   4    0.49500000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   6 ##########   Tue Dec 22 08:45:39 2026
+########## START ITERATION NO.   6 ##########   Tue Dec 22 15:25:29 2026
 
     6 *** Differential density matrix. DCOVLP     = 0.9996
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   76.60%    0.00%    0.23%   0.01900000s
+AOfock:LL  1.00D-12    0.00%   76.60%    0.00%    0.25%   0.01800000s
 AOfock:SL  1.00D-12    0.00%   80.03%    0.00%    0.20%   0.07100000s
  >>> CPU  time used in AO Fock is   0.72 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42769  271   0.10327
->>> Total wall time:  0.49900000s, and total CPU time :  6.17976379s
+>>> Total wall time:  0.49100000s, and total CPU time :  5.74797058s
 
-########## END ITERATION NO.   6 ##########   Tue Dec 22 08:45:39 2026
+########## END ITERATION NO.   6 ##########   Tue Dec 22 15:25:29 2026
 
-It.    6    -2605.629082478      2.04D-05 -8.07D-03  5.59D-03   DIIS   5    0.49900000s   LL SL          Tue Dec 22
+It.    6    -2605.629082478      2.04D-05 -8.07D-03  5.59D-03   DIIS   5    0.49100000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   7 ##########   Tue Dec 22 08:45:39 2026
+########## START ITERATION NO.   7 ##########   Tue Dec 22 15:25:29 2026
 
     7 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   77.11%    0.00%    0.29%   0.01700000s
-AOfock:SL  1.00D-12    0.00%   80.58%    0.00%    0.20%   0.07100000s
- >>> CPU  time used in AO Fock is   0.69 seconds
+AOfock:LL  1.00D-12    0.00%   77.11%    0.00%    0.23%   0.01700000s
+AOfock:SL  1.00D-12    0.00%   80.58%    0.00%    0.19%   0.07200000s
+ >>> CPU  time used in AO Fock is   0.73 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42776  271   0.10331
->>> Total wall time:  0.43300000s, and total CPU time :  5.64489746s
+>>> Total wall time:  0.50300000s, and total CPU time :  6.03637314s
 
-########## END ITERATION NO.   7 ##########   Tue Dec 22 08:45:40 2026
+########## END ITERATION NO.   7 ##########   Tue Dec 22 15:25:30 2026
 
-It.    7    -2605.629085402      2.92D-06  1.08D-03  8.23D-04   DIIS   6    0.43300000s   LL SL          Tue Dec 22
+It.    7    -2605.629085402      2.92D-06  1.08D-03  8.23D-04   DIIS   6    0.50300000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   8 ##########   Tue Dec 22 08:45:40 2026
+########## START ITERATION NO.   8 ##########   Tue Dec 22 15:25:30 2026
 
     8 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   77.80%    0.00%    0.23%   0.01900000s
-AOfock:SL  1.00D-12    0.00%   81.39%    0.00%    0.20%   0.06900000s
- >>> CPU  time used in AO Fock is   0.71 seconds
+AOfock:LL  1.00D-12    0.00%   77.80%    0.00%    0.26%   0.01700000s
+AOfock:SL  1.00D-12    0.00%   81.39%    0.00%    0.20%   0.07400000s
+ >>> CPU  time used in AO Fock is   0.73 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42774  271   0.10332
->>> Total wall time:  0.40400000s, and total CPU time :  5.56482315s
+>>> Total wall time:  0.50600000s, and total CPU time :  6.08692551s
 
-########## END ITERATION NO.   8 ##########   Tue Dec 22 08:45:40 2026
+########## END ITERATION NO.   8 ##########   Tue Dec 22 15:25:30 2026
 
-It.    8    -2605.629085683      2.81D-07  1.33D-04  1.64D-04   DIIS   7    0.40400000s   LL SL          Tue Dec 22
+It.    8    -2605.629085683      2.81D-07  1.33D-04  1.64D-04   DIIS   7    0.50600000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   9 ##########   Tue Dec 22 08:45:40 2026
+########## START ITERATION NO.   9 ##########   Tue Dec 22 15:25:30 2026
 
     9 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   78.98%    0.00%    0.22%   0.01800000s
+AOfock:LL  1.00D-12    0.00%   78.98%    0.00%    0.20%   0.01700000s
 AOfock:SL  1.00D-12    0.00%   82.96%    0.00%    0.18%   0.06700000s
- >>> CPU  time used in AO Fock is   0.69 seconds
+ >>> CPU  time used in AO Fock is   0.68 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 E_HOMO...E_LUMO, symmetry 1:                                270  -0.42775  271   0.10332
->>> Total wall time:  0.40300000s, and total CPU time :  6.02553558s
+>>> Total wall time:  0.50900000s, and total CPU time :  6.05968094s
 
-########## END ITERATION NO.   9 ##########   Tue Dec 22 08:45:40 2026
+########## END ITERATION NO.   9 ##########   Tue Dec 22 15:25:31 2026
 
-It.    9    -2605.629085707      2.40D-08 -3.34D-05  5.50D-05   DIIS   8    0.40300000s   LL SL          Tue Dec 22
+It.    9    -2605.629085707      2.40D-08 -3.33D-05  5.50D-05   DIIS   8    0.50900000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  10 ##########   Tue Dec 22 08:45:40 2026
+########## START ITERATION NO.  10 ##########   Tue Dec 22 15:25:31 2026
 
    10 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   79.78%    0.00%    0.17%   0.01800000s
-AOfock:SL  1.00D-12    0.08%   83.96%    0.00%    0.18%   0.06400000s
+AOfock:LL  1.00D-12    0.00%   79.78%    0.00%    0.19%   0.01900000s
+AOfock:SL  1.00D-12    0.08%   83.96%    0.00%    0.18%   0.06200000s
  >>> CPU  time used in AO Fock is   0.66 seconds
  >>> WALL time used in AO Fock is   0.08 seconds
->>> Total wall time:  0.14600000s, and total CPU time :  1.10339737s
+>>> Total wall time:  0.14200000s, and total CPU time :  1.09005356s
 
-########## END ITERATION NO.  10 ##########   Tue Dec 22 08:45:41 2026
+########## END ITERATION NO.  10 ##########   Tue Dec 22 15:25:31 2026
 
-It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14600000s   LL SL          Tue Dec 22
+It.   10    -2605.629085710      3.36D-09  1.25D-05  1.47D-05   DIIS   8    0.14200000s   LL SL          Tue Dec 22
 
 
                                    SCF - CYCLE
@@ -1151,21 +1151,21 @@ It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14
 --------------------------------------------------------------------------------------------------------------------------------
            Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
 --------------------------------------------------------------------------------------------------------------------------------
-It.    1    -1514.229908872      0.00D+00  0.00D+00  0.00D+00               9.20167387s   Atom. scrpot   Tue Dec 22
-It.    2    -2605.523186121      1.09D+03  2.23D+01  4.26D+00               0.59400000s   LL SL          Tue Dec 22
-It.    3    -2605.618777852      9.56D-02  1.60D-01  4.13D-01   DIIS   2    0.49500000s   LL SL          Tue Dec 22
-It.    4    -2605.626738269      7.96D-03 -1.51D-01  2.11D-01   DIIS   3    0.50300000s   LL SL          Tue Dec 22
-It.    5    -2605.629062122      2.32D-03  6.80D-02  1.92D-02   DIIS   4    0.49800000s   LL SL          Tue Dec 22
-It.    6    -2605.629082478      2.04D-05 -8.07D-03  5.59D-03   DIIS   5    0.49900000s   LL SL          Tue Dec 22
-It.    7    -2605.629085402      2.92D-06  1.08D-03  8.23D-04   DIIS   6    0.43300000s   LL SL          Tue Dec 22
-It.    8    -2605.629085683      2.81D-07  1.33D-04  1.64D-04   DIIS   7    0.40400000s   LL SL          Tue Dec 22
-It.    9    -2605.629085707      2.40D-08 -3.34D-05  5.50D-05   DIIS   8    0.40300000s   LL SL          Tue Dec 22
-It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14600000s   LL SL          Tue Dec 22
+It.    1    -1514.229908872      0.00D+00  0.00D+00  0.00D+00               6.56176001s   Atom. scrpot   Tue Dec 22
+It.    2    -2605.523186121      1.09D+03  2.23D+01  4.26D+00               0.58200000s   LL SL          Tue Dec 22
+It.    3    -2605.618777852      9.56D-02  1.60D-01  4.13D-01   DIIS   2    0.48200000s   LL SL          Tue Dec 22
+It.    4    -2605.626738269      7.96D-03 -1.51D-01  2.11D-01   DIIS   3    0.49700000s   LL SL          Tue Dec 22
+It.    5    -2605.629062122      2.32D-03  6.80D-02  1.92D-02   DIIS   4    0.49500000s   LL SL          Tue Dec 22
+It.    6    -2605.629082478      2.04D-05 -8.07D-03  5.59D-03   DIIS   5    0.49100000s   LL SL          Tue Dec 22
+It.    7    -2605.629085402      2.92D-06  1.08D-03  8.23D-04   DIIS   6    0.50300000s   LL SL          Tue Dec 22
+It.    8    -2605.629085683      2.81D-07  1.33D-04  1.64D-04   DIIS   7    0.50600000s   LL SL          Tue Dec 22
+It.    9    -2605.629085707      2.40D-08 -3.33D-05  5.50D-05   DIIS   8    0.50900000s   LL SL          Tue Dec 22
+It.   10    -2605.629085710      3.36D-09  1.25D-05  1.47D-05   DIIS   8    0.14200000s   LL SL          Tue Dec 22
 --------------------------------------------------------------------------------------------------------------------------------
 * Convergence after   10 iterations.
 * Average elapsed time per iteration: 
-      No 2-ints    :    0.40700000s
-      LL SL        :    0.44166667s
+      No 2-ints    :    1.00500000s
+      LL SL        :    0.46744444s
 
 
                                    TOTAL ENERGY
@@ -1173,14 +1173,14 @@ It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14
 
    Charge of molecule : 0
 
-   Electronic energy                        :    -2618.8585163148769
+   Electronic energy                        :    -2618.8585163148728
 
    Other contributions to the total energy
    Nuclear repulsion energy                 :       13.2294302636000
    SS Coulombic correction                  :        0.0000003410169
 
    Sum of all contributions to the energy
-   Total energy                             :    -2605.6290857102599
+   Total energy                             :    -2605.6290857102558
 
 
                                    Eigenvalues
@@ -1189,34 +1189,34 @@ It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14
 
 * Fermion symmetry E1 
   * Closed shell, f = 1.0000
-   -498.5175392315  ( 2)       -67.1080318499  ( 2)       -60.1769762311  ( 2)       -58.4164983030  ( 2)       -58.4157609427  ( 2)
-    -10.1820905214  ( 2)        -7.7113391944  ( 2)        -7.4480500760  ( 2)        -7.4434360674  ( 2)        -3.1668491016  ( 2)
-     -3.1586057176  ( 2)        -3.1247788534  ( 2)        -3.1203307420  ( 2)        -3.1138310046  ( 2)        -1.0634132746  ( 2)
+   -498.5175392316  ( 2)       -67.1080318500  ( 2)       -60.1769762312  ( 2)       -58.4164983031  ( 2)       -58.4157609427  ( 2)
+    -10.1820905214  ( 2)        -7.7113391945  ( 2)        -7.4480500761  ( 2)        -7.4434360675  ( 2)        -3.1668491017  ( 2)
+     -3.1586057177  ( 2)        -3.1247788535  ( 2)        -3.1203307421  ( 2)        -3.1138310047  ( 2)        -1.0634132747  ( 2)
      -0.5881783358  ( 2)        -0.4413284255  ( 2)        -0.4277458396  ( 2)
   * Virtual eigenvalues, f = 0.0000
       0.1033199150  ( 2)         0.1053075233  ( 2)         0.1288531975  ( 2)         0.1302190453  ( 2)         0.1690751948  ( 2)
-      0.3466842303  ( 2)         0.3468415133  ( 2)         0.3639014943  ( 2)         0.3734020053  ( 2)         0.3737049517  ( 2)
+      0.3466842304  ( 2)         0.3468415133  ( 2)         0.3639014943  ( 2)         0.3734020053  ( 2)         0.3737049517  ( 2)
       0.5749376766  ( 2)         0.8497189100  ( 2)         0.8767144099  ( 2)         0.8883850436  ( 2)         0.9536145701  ( 2)
       1.1119934650  ( 2)         1.1131510001  ( 2)         1.1953650983  ( 2)         1.1999027545  ( 2)         1.2002100377  ( 2)
-      1.2727139698  ( 2)         1.2737507081  ( 2)         1.6262116589  ( 2)         1.9479855099  ( 2)         4.4213936145  ( 2)
-      4.4215597715  ( 2)         4.4274373270  ( 2)         4.4328704482  ( 2)         4.4355924016  ( 2)         4.4368119743  ( 2)
-      4.4370367014  ( 2)         4.4735940439  ( 2)         4.4876602352  ( 2)         4.4913861720  ( 2)         4.4951024489  ( 2)
-      4.6792257435  ( 2)         6.0694612349  ( 2)         6.1675330325  ( 2)         6.2839394792  ( 2)         6.5739373058  ( 2)
-      8.8665052645  ( 2)        15.5182958918  ( 2)        15.5284301939  ( 2)        15.5738725402  ( 2)        15.5794721703  ( 2)
-     15.6415747362  ( 2)        17.1568191672  ( 2)        17.1606707503  ( 2)        17.1723026810  ( 2)        17.1733296739  ( 2)
-     17.1791957551  ( 2)        17.1805698787  ( 2)        17.2785198735  ( 2)        25.9555668433  ( 2)        29.3294118387  ( 2)
-     29.8999112351  ( 2)        30.0389103718  ( 2)        48.8845190318  ( 2)        48.9035632892  ( 2)        49.0819561364  ( 2)
-     49.0843295881  ( 2)        49.1253292070  ( 2)        62.0256454037  ( 2)       107.2830211621  ( 2)       109.2658447167  ( 2)
-    109.3656642098  ( 2)       155.9290786631  ( 2)       155.9418980861  ( 2)       156.6929295490  ( 2)       156.7559419979  ( 2)
-    156.7566145193  ( 2)       156.8393716361  ( 2)       322.1250203346  ( 2)       349.9372406538  ( 2)       356.6162076334  ( 2)
-    356.6920342548  ( 2)       571.9488831560  ( 2)       571.9589790575  ( 2)       577.3789234737  ( 2)       577.3793292804  ( 2)
-    577.3946553031  ( 2)      1106.6976497862  ( 2)      1132.7183036400  ( 2)      1132.7744283163  ( 2)      1215.4358828252  ( 2)
-   3632.0141177909  ( 2)      3724.2550495000  ( 2)      3755.3539041205  ( 2)      3755.3904504638  ( 2)     10132.5785664180  ( 2)
-  13339.2229894086  ( 2)     14156.0962443627  ( 2)     14156.1117185104  ( 2)     25265.4203981514  ( 2)     60064.4526810966  ( 2)
- 146025.2604493134  ( 2)    412584.5598529190  ( 2)
+      1.2727139698  ( 2)         1.2737507081  ( 2)         1.6262116589  ( 2)         1.9479855099  ( 2)         4.4213936144  ( 2)
+      4.4215597714  ( 2)         4.4274373269  ( 2)         4.4328704482  ( 2)         4.4355924015  ( 2)         4.4368119742  ( 2)
+      4.4370367013  ( 2)         4.4735940438  ( 2)         4.4876602352  ( 2)         4.4913861720  ( 2)         4.4951024488  ( 2)
+      4.6792257435  ( 2)         6.0694612350  ( 2)         6.1675330325  ( 2)         6.2839394792  ( 2)         6.5739373057  ( 2)
+      8.8665052644  ( 2)        15.5182958917  ( 2)        15.5284301938  ( 2)        15.5738725401  ( 2)        15.5794721702  ( 2)
+     15.6415747362  ( 2)        17.1568191671  ( 2)        17.1606707503  ( 2)        17.1723026809  ( 2)        17.1733296739  ( 2)
+     17.1791957550  ( 2)        17.1805698787  ( 2)        17.2785198734  ( 2)        25.9555668434  ( 2)        29.3294118386  ( 2)
+     29.8999112351  ( 2)        30.0389103717  ( 2)        48.8845190317  ( 2)        48.9035632891  ( 2)        49.0819561363  ( 2)
+     49.0843295880  ( 2)        49.1253292070  ( 2)        62.0256454036  ( 2)       107.2830211621  ( 2)       109.2658447166  ( 2)
+    109.3656642098  ( 2)       155.9290786630  ( 2)       155.9418980860  ( 2)       156.6929295491  ( 2)       156.7559419978  ( 2)
+    156.7566145192  ( 2)       156.8393716361  ( 2)       322.1250203345  ( 2)       349.9372406538  ( 2)       356.6162076333  ( 2)
+    356.6920342548  ( 2)       571.9488831559  ( 2)       571.9589790574  ( 2)       577.3789234737  ( 2)       577.3793292803  ( 2)
+    577.3946553031  ( 2)      1106.6976497862  ( 2)      1132.7183036399  ( 2)      1132.7744283163  ( 2)      1215.4358828252  ( 2)
+   3632.0141177908  ( 2)      3724.2550494999  ( 2)      3755.3539041204  ( 2)      3755.3904504637  ( 2)     10132.5785664179  ( 2)
+  13339.2229894085  ( 2)     14156.0962443626  ( 2)     14156.1117185103  ( 2)     25265.4203981514  ( 2)     60064.4526810965  ( 2)
+ 146025.2604493133  ( 2)    412584.5598529191  ( 2)
 * HOMO - LUMO gap:
 
-    E(LUMO) :     0.10331992 au (symmetry E1 )
+    E(LUMO) :     0.10331991 au (symmetry E1 )
   - E(HOMO) :    -0.42774584 au (symmetry E1 )
   ------------------------------------------
     gap     :     0.53106575 au
@@ -1272,20 +1272,20 @@ It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14
     **************************************************************************
 
     RNSTBr  001X     :    -0.60558702E-02 a.u.      s0 = F   t0 = F
-    RNSTBr  001Y     :    -0.16653143E-10 a.u.      s0 = F   t0 = F
-    RNSTBr  001Z     :    -0.23664858E-10 a.u.      s0 = F   t0 = F
-    RNSTBr  002X     :    -0.31497024E-10 a.u.      s0 = F   t0 = F
+    RNSTBr  001Y     :     0.29962084E-10 a.u.      s0 = F   t0 = F
+    RNSTBr  001Z     :    -0.16378288E-10 a.u.      s0 = F   t0 = F
+    RNSTBr  002X     :     0.42126158E-10 a.u.      s0 = F   t0 = F
     RNSTBr  002Y     :    -0.60558702E-02 a.u.      s0 = F   t0 = F
-    RNSTBr  002Z     :     0.50155530E-11 a.u.      s0 = F   t0 = F
+    RNSTBr  002Z     :    -0.10253260E-10 a.u.      s0 = F   t0 = F
     RNSTBr  003X     :     0.00000000E+00 a.u.      s0 = F   t0 = F
     RNSTBr  003Y     :     0.00000000E+00 a.u.      s0 = F   t0 = F
     RNSTBr  003Z     :     0.00000000E+00 a.u.      s0 = F   t0 = F
-    RNSTH   004X     :    -0.112626853265 a.u.      s0 = F   t0 = F
-    RNSTH   004Y     :    -0.16076480E-10 a.u.      s0 = F   t0 = F
-    RNSTH   004Z     :     0.32818159E-11 a.u.      s0 = F   t0 = F
-    RNSTH   005X     :    -0.20067144E-11 a.u.      s0 = F   t0 = F
-    RNSTH   005Y     :    -0.112626853258 a.u.      s0 = F   t0 = F
-    RNSTH   005Z     :    -0.10576669E-11 a.u.      s0 = F   t0 = F
+    RNSTH   004X     :    -0.112626853250 a.u.      s0 = F   t0 = F
+    RNSTH   004Y     :     0.21228278E-10 a.u.      s0 = F   t0 = F
+    RNSTH   004Z     :    -0.18206031E-10 a.u.      s0 = F   t0 = F
+    RNSTH   005X     :     0.10243991E-10 a.u.      s0 = F   t0 = F
+    RNSTH   005Y     :    -0.112626853269 a.u.      s0 = F   t0 = F
+    RNSTH   005Z     :     0.14881372E-10 a.u.      s0 = F   t0 = F
     RNSTH   006X     :     0.00000000E+00 a.u.      s0 = F   t0 = F
     RNSTH   006Y     :     0.00000000E+00 a.u.      s0 = F   t0 = F
     RNSTH   006Z     :     0.00000000E+00 a.u.      s0 = F   t0 = F
@@ -1299,34 +1299,34 @@ It.   10    -2605.629085710      3.37D-09  1.22D-05  1.47D-05   DIIS   8    0.14
     - Active orbitals    : No electrons
     - Secondary orbitals :   -252..-1,    19..   115                               
 
-* REACMO: Coefficients read from CHECKPOINT  - Total energy: -2605.62908570689069
+* REACMO: Coefficients read from CHECKPOINT  - Total energy: -2605.62908570689115
 * Heading : Data read from the checkpoint file                                       
 
-cpu time:       2.1841 wall time:       0.8250 used in call to twoint(in get_ao_fock_2el_lao).
+cpu time:       2.1836 wall time:       0.8230 used in call to twoint(in get_ao_fock_2el_lao).
 
- symmetry check in london_direct   2.5086597436531818E-018
- symmetry check in london_direct   2.7201870574845557E-017
+ symmetry check in london_direct  -9.1833986377315225E-018
+ symmetry check in london_direct   3.1452046528239591E-018
  symmetry check in london_direct   0.0000000000000000     
  epreorth in getmdm = T
  epreorth in getmdm = T
  epreorth in getmdm = T
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.00%   74.74%    0.00%    8.48%   0.04800000s
-AOfock:SL  1.00D-12    0.00%   78.82%    0.00%    7.09%   0.12000000s
- >>> CPU  time used in AO Fock is   0.97 seconds
+AOfock:LL  1.00D-12    0.00%   74.74%    0.00%    8.48%   0.05000000s
+AOfock:SL  1.00D-12    0.00%   78.82%    0.00%    7.09%   0.11900000s
+ >>> CPU  time used in AO Fock is   0.96 seconds
  >>> WALL time used in AO Fock is   0.17 seconds
 
 * GETFCK: reading old two-electron Fock matrix
 
 * REAFCK: Fock matrix read from file DFFCK2                                                      
-* Heading : shielding                                        Tue Dec 22 08:45:41 2026
+* Heading : shielding                                        Tue Dec 22 15:25:31 2026
 
 * GETFCK: reading old one-electron Fock matrix
 
 * REAFCK: Fock matrix read from file DFFCK1                                                      
-* Heading : shielding                                        Tue Dec 22 08:45:36 2026
- symmetry check in london_reorth  -2.1420463228903577E-013
- symmetry check in london_reorth   3.5673772234440342E-012
+* Heading : shielding                                        Tue Dec 22 15:25:25 2026
+ symmetry check in london_reorth   7.7873032699333848E-014
+ symmetry check in london_reorth  -4.8709052233751260E-013
  symmetry check in london_reorth   0.0000000000000000     
 
 
@@ -1340,28 +1340,28 @@ LAO-XRM1H1       - Symmetry: A    T-
 * Screening threshold in LR solver scaled with norm of property vector:  5.5386D+02
   and changed to:  1.2821D-11
 
-########## START MICROITERATION NO.   1 ##########   Tue Dec 22 08:45:42 2026
+########## START MICROITERATION NO.   1 ##########   Tue Dec 22 15:25:32 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   74.30%    0.00%    0.05%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 1.00500000s
+AOfock:LL  1.28D-11    0.00%   74.30%    0.00%    0.04%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.02100000s
 AOfock:SL  1.28D-11    0.00%   75.63%    0.00%    0.01%   0.08300000s
->>>> Total wall time used in HER_PARDRV so far   : 1.08800000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.10400000s
  >>> CPU  time used in AO Fock is   0.95 seconds
- >>> WALL time used in AO Fock is   0.12 seconds
+ >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  0  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  2.23E+00  2.23E+00  1.39E-02
 
-########## START MICROITERATION NO.   2 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   2 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.01%    0.00%    0.09%   0.03500000s
->>>> Total wall time used in HER_PARDRV so far   : 1.12300000s
-AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07700000s
->>>> Total wall time used in HER_PARDRV so far   : 1.20000000s
+AOfock:LL  1.28D-11    0.00%   75.01%    0.00%    0.09%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.13400000s
+AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07800000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.21200000s
  >>> CPU  time used in AO Fock is   0.93 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1370,28 +1370,28 @@ AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07700000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  9.76E-01  9.76E-01  1.35E-02
 
-########## START MICROITERATION NO.   3 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   3 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.18%    0.00%    0.13%   0.04600000s
->>>> Total wall time used in HER_PARDRV so far   : 1.24600000s
-AOfock:SL  1.28D-11    0.00%   79.38%    0.00%    0.04%   0.11600000s
->>>> Total wall time used in HER_PARDRV so far   : 1.36200000s
- >>> CPU  time used in AO Fock is   0.98 seconds
- >>> WALL time used in AO Fock is   0.17 seconds
+AOfock:LL  1.28D-11    0.00%   75.18%    0.00%    0.15%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.25300000s
+AOfock:SL  1.28D-11    0.00%   79.38%    0.00%    0.04%   0.11500000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.36800000s
+ >>> CPU  time used in AO Fock is   0.99 seconds
+ >>> WALL time used in AO Fock is   0.16 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  6.03E-01  6.03E-01  8.92E-04
 
-########## START MICROITERATION NO.   4 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   4 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.09%    0.00%    0.06%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 1.39300000s
-AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.04%   0.07600000s
->>>> Total wall time used in HER_PARDRV so far   : 1.46900000s
+AOfock:LL  1.28D-11    0.00%   75.09%    0.00%    0.06%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.39800000s
+AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.05%   0.07600000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.47400000s
  >>> CPU  time used in AO Fock is   0.93 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1400,13 +1400,13 @@ AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.04%   0.07600000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.37E-01  1.37E-01  6.15E-04
 
-########## START MICROITERATION NO.   5 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   5 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.59%    0.00%    0.09%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 1.49900000s
-AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07600000s
->>>> Total wall time used in HER_PARDRV so far   : 1.57500000s
+AOfock:LL  1.28D-11    0.00%   75.59%    0.00%    0.10%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.50400000s
+AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07400000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.57800000s
  >>> CPU  time used in AO Fock is   0.92 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1415,13 +1415,13 @@ AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07600000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.66E-02  4.66E-02  6.67E-04
 
-########## START MICROITERATION NO.   6 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   6 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.86%    0.00%    0.14%   0.04100000s
->>>> Total wall time used in HER_PARDRV so far   : 1.61600000s
+AOfock:LL  1.28D-11    0.00%   75.86%    0.00%    0.15%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.61900000s
 AOfock:SL  1.28D-11    0.00%   80.56%    0.00%    0.04%   0.10800000s
->>>> Total wall time used in HER_PARDRV so far   : 1.72400000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.72700000s
  >>> CPU  time used in AO Fock is   0.98 seconds
  >>> WALL time used in AO Fock is   0.15 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
@@ -1430,28 +1430,28 @@ AOfock:SL  1.28D-11    0.00%   80.56%    0.00%    0.04%   0.10800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.74E-02  1.74E-02  2.35E-05
 
-########## START MICROITERATION NO.   7 ##########   Tue Dec 22 08:45:43 2026
+########## START MICROITERATION NO.   7 ##########   Tue Dec 22 15:25:33 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   76.32%    0.00%    0.08%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 1.75400000s
-AOfock:SL  1.28D-11    0.00%   81.43%    0.00%    0.05%   0.07300000s
->>>> Total wall time used in HER_PARDRV so far   : 1.82700000s
- >>> CPU  time used in AO Fock is   0.91 seconds
- >>> WALL time used in AO Fock is   0.10 seconds
+AOfock:LL  1.28D-11    0.00%   76.32%    0.00%    0.08%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.75800000s
+AOfock:SL  1.28D-11    0.00%   81.43%    0.00%    0.04%   0.07400000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.83200000s
+ >>> CPU  time used in AO Fock is   0.93 seconds
+ >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  3.16E-03  3.16E-03  2.34E-05
 
-########## START MICROITERATION NO.   8 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.   8 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   77.41%    0.00%    0.12%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 1.85600000s
-AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.05%   0.06800000s
->>>> Total wall time used in HER_PARDRV so far   : 1.92400000s
+AOfock:LL  1.28D-11    0.00%   77.41%    0.00%    0.11%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.86200000s
+AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.04%   0.06900000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.93100000s
  >>> CPU  time used in AO Fock is   0.87 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1460,14 +1460,14 @@ AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.05%   0.06800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.94E-03  1.94E-03  2.34E-05
 
-########## START MICROITERATION NO.   9 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.   9 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   77.85%    0.00%    0.16%   0.04000000s
->>>> Total wall time used in HER_PARDRV so far   : 1.96400000s
-AOfock:SL  1.28D-11    0.00%   83.39%    0.00%    0.04%   0.10000000s
->>>> Total wall time used in HER_PARDRV so far   : 2.06400000s
- >>> CPU  time used in AO Fock is   0.97 seconds
+AOfock:LL  1.28D-11    0.00%   77.85%    0.00%    0.18%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 1.97200000s
+AOfock:SL  1.28D-11    0.00%   83.39%    0.00%    0.05%   0.09600000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.06800000s
+ >>> CPU  time used in AO Fock is   0.98 seconds
  >>> WALL time used in AO Fock is   0.14 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
@@ -1475,14 +1475,14 @@ AOfock:SL  1.28D-11    0.00%   83.39%    0.00%    0.04%   0.10000000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  5.56E-04  5.56E-04  6.65E-07
 
-########## START MICROITERATION NO.  10 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.  10 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   78.37%    0.00%    0.06%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 2.09400000s
-AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.03%   0.06500000s
->>>> Total wall time used in HER_PARDRV so far   : 2.15900000s
- >>> CPU  time used in AO Fock is   0.85 seconds
+AOfock:LL  1.28D-11    0.00%   78.37%    0.00%    0.07%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.09900000s
+AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.04%   0.06600000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.16500000s
+ >>> CPU  time used in AO Fock is   0.86 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1490,14 +1490,14 @@ AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.03%   0.06500000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  8.85E-05  8.85E-05  6.21E-07
 
-########## START MICROITERATION NO.  11 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.  11 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.07%   79.80%    0.00%    0.07%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 2.18800000s
-AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06000000s
->>>> Total wall time used in HER_PARDRV so far   : 2.24800000s
- >>> CPU  time used in AO Fock is   0.81 seconds
+AOfock:LL  1.28D-11    0.07%   79.80%    0.00%    0.07%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.19500000s
+AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06100000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.25600000s
+ >>> CPU  time used in AO Fock is   0.82 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1505,42 +1505,42 @@ AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06000000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.65E-05  1.65E-05  6.23E-07
 
-########## START MICROITERATION NO.  12 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.  12 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.17%   81.80%    0.00%    0.25%   0.04400000s
->>>> Total wall time used in HER_PARDRV so far   : 2.29200000s
-AOfock:SL  1.28D-11    0.20%   88.00%    0.00%    0.05%   0.08400000s
->>>> Total wall time used in HER_PARDRV so far   : 2.37600000s
- >>> CPU  time used in AO Fock is   0.95 seconds
- >>> WALL time used in AO Fock is   0.13 seconds
+AOfock:LL  1.28D-11    0.17%   81.80%    0.00%    0.26%   0.04000000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.29600000s
+AOfock:SL  1.28D-11    0.20%   88.00%    0.00%    0.05%   0.08100000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.37700000s
+ >>> CPU  time used in AO Fock is   0.96 seconds
+ >>> WALL time used in AO Fock is   0.12 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.80E-06  4.80E-06  7.42E-09
 
-########## START MICROITERATION NO.  13 ##########   Tue Dec 22 08:45:44 2026
+########## START MICROITERATION NO.  13 ##########   Tue Dec 22 15:25:34 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.35%   82.77%    0.00%    0.06%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 2.40500000s
-AOfock:SL  1.28D-11    1.08%   90.32%    0.00%    0.04%   0.05300000s
->>>> Total wall time used in HER_PARDRV so far   : 2.45800000s
- >>> CPU  time used in AO Fock is   0.75 seconds
- >>> WALL time used in AO Fock is   0.08 seconds
+AOfock:LL  1.28D-11    0.35%   82.77%    0.00%    0.05%   0.02900000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.40600000s
+AOfock:SL  1.28D-11    1.08%   90.32%    0.00%    0.04%   0.05400000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.46000000s
+ >>> CPU  time used in AO Fock is   0.76 seconds
+ >>> WALL time used in AO Fock is   0.09 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  6.62E-07  6.62E-07  6.29E-09
 
-########## START MICROITERATION NO.  14 ##########   Tue Dec 22 08:45:45 2026
+########## START MICROITERATION NO.  14 ##########   Tue Dec 22 15:25:35 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 AOfock:LL  1.28D-11    0.46%   85.83%    0.00%    0.09%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 2.48700000s
-AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.08%   0.04800000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.48900000s
+AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.08%   0.04600000s
 >>>> Total wall time used in HER_PARDRV so far   : 2.53500000s
  >>> CPU  time used in AO Fock is   0.69 seconds
  >>> WALL time used in AO Fock is   0.08 seconds
@@ -1550,15 +1550,15 @@ AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.08%   0.04800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.11E-07  1.11E-07  6.53E-09
 
-########## START MICROITERATION NO.  15 ##########   Tue Dec 22 08:45:45 2026
+########## START MICROITERATION NO.  15 ##########   Tue Dec 22 15:25:35 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    1.45%   87.42%    0.00%    0.07%   0.03200000s
->>>> Total wall time used in HER_PARDRV so far   : 2.56700000s
-AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.19%   0.04400000s
->>>> Total wall time used in HER_PARDRV so far   : 2.61100000s
- >>> CPU  time used in AO Fock is   0.69 seconds
- >>> WALL time used in AO Fock is   0.08 seconds
+AOfock:LL  1.28D-11    1.45%   87.42%    0.00%    0.10%   0.02800000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.56300000s
+AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.20%   0.04400000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.60700000s
+ >>> CPU  time used in AO Fock is   0.67 seconds
+ >>> WALL time used in AO Fock is   0.07 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
@@ -1574,63 +1574,63 @@ AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.19%   0.04400000s
 
             Freq.(au)   Total norm    E- norm   P- norm 
 ========================================================
-* It.  1   1.20192719s  (LL SL    )     [  0]     [  1]
+* It.  1   1.18984222s  (LL SL    )     [  0]     [  1]
 --------------------------------------------------------
             0.000000 :   2.23D+00 |   2.23D+00  1.39D-02
 ========================================================
-* It.  2   1.23050690s  (LL SL    )     [  1]     [  0]
+* It.  2   1.21598053s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   9.76D-01 |   9.76D-01  1.35D-02
 ========================================================
-* It.  3   1.59038544s  (LL SL    )     [  1]     [  1]
+* It.  3   1.49639130s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   6.03D-01 |   6.03D-01  8.92D-04
 ========================================================
-* It.  4   1.22504425s  (LL SL    )     [  1]     [  0]
+* It.  4   1.20815277s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.37D-01 |   1.37D-01  6.15D-04
 ========================================================
-* It.  5   1.22360992s  (LL SL    )     [  1]     [  0]
+* It.  5   1.21662903s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   4.66D-02 |   4.66D-02  6.67D-04
 ========================================================
-* It.  6   1.52066040s  (LL SL    )     [  1]     [  1]
+* It.  6   1.49079132s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   1.74D-02 |   1.74D-02  2.35D-05
 ========================================================
-* It.  7   1.21137238s  (LL SL    )     [  1]     [  0]
+* It.  7   1.20904541s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   3.16D-03 |   3.16D-03  2.34D-05
 ========================================================
-* It.  8   1.18110657s  (LL SL    )     [  1]     [  0]
+* It.  8   1.17891693s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.94D-03 |   1.94D-03  2.34D-05
 ========================================================
-* It.  9   1.52185059s  (LL SL    )     [  1]     [  1]
+* It.  9   1.49073792s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   5.56D-04 |   5.56D-04  6.65D-07
 ========================================================
-* It. 10   1.14836884s  (LL SL    )     [  1]     [  0]
+* It. 10   1.15491486s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   8.85D-05 |   8.85D-05  6.21D-07
 ========================================================
-* It. 11   1.14913177s  (LL SL    )     [  1]     [  0]
+* It. 11   1.11795807s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.65D-05 |   1.65D-05  6.23D-07
 ========================================================
-* It. 12   1.51522064s  (LL SL    )     [  1]     [  1]
+* It. 12   1.46969604s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   4.80D-06 |   4.80D-06  7.42D-09
 ========================================================
-* It. 13   1.06553650s  (LL SL    )     [  1]     [  0]
+* It. 13   1.05464172s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   6.62D-07 |   6.62D-07  6.29D-09
 ========================================================
-* It. 14   1.04496002s  (LL SL    )     [  1]     [  0]
+* It. 14   0.99556732s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.11D-07 |   1.11D-07  6.53D-09
 ========================================================
-* It. 15   1.02146149s  (LL SL    )     [  1]     [  0]
+* It. 15   0.97476196s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   2.19D-08 |   2.09D-08  6.64D-09
 ========================================================
@@ -1646,28 +1646,28 @@ LAO-YRM1H1       - Symmetry: A    T-
 * Screening threshold in LR solver scaled with norm of property vector:  5.5386D+02
   and changed to:  1.2821D-11
 
-########## START MICROITERATION NO.   1 ##########   Tue Dec 22 08:45:45 2026
+########## START MICROITERATION NO.   1 ##########   Tue Dec 22 15:25:35 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   74.30%    0.00%    0.05%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 2.64200000s
-AOfock:SL  1.28D-11    0.00%   75.63%    0.00%    0.01%   0.08400000s
->>>> Total wall time used in HER_PARDRV so far   : 2.72600000s
- >>> CPU  time used in AO Fock is   0.94 seconds
- >>> WALL time used in AO Fock is   0.12 seconds
+AOfock:LL  1.28D-11    0.00%   74.30%    0.00%    0.04%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.63700000s
+AOfock:SL  1.28D-11    0.00%   75.63%    0.00%    0.01%   0.08100000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.71800000s
+ >>> CPU  time used in AO Fock is   0.95 seconds
+ >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  0  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  2.23E+00  2.23E+00  1.39E-02
 
-########## START MICROITERATION NO.   2 ##########   Tue Dec 22 08:45:45 2026
+########## START MICROITERATION NO.   2 ##########   Tue Dec 22 15:25:35 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.01%    0.00%    0.08%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 2.75600000s
-AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07800000s
->>>> Total wall time used in HER_PARDRV so far   : 2.83400000s
+AOfock:LL  1.28D-11    0.00%   75.01%    0.00%    0.07%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.74800000s
+AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07700000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.82500000s
  >>> CPU  time used in AO Fock is   0.92 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1676,13 +1676,13 @@ AOfock:SL  1.28D-11    0.00%   79.44%    0.00%    0.05%   0.07800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  9.76E-01  9.76E-01  1.35E-02
 
-########## START MICROITERATION NO.   3 ##########   Tue Dec 22 08:45:45 2026
+########## START MICROITERATION NO.   3 ##########   Tue Dec 22 15:25:35 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.18%    0.00%    0.14%   0.04100000s
->>>> Total wall time used in HER_PARDRV so far   : 2.87500000s
-AOfock:SL  1.28D-11    0.00%   79.38%    0.00%    0.04%   0.11600000s
->>>> Total wall time used in HER_PARDRV so far   : 2.99100000s
+AOfock:LL  1.28D-11    0.00%   75.18%    0.00%    0.13%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.86600000s
+AOfock:SL  1.28D-11    0.00%   79.38%    0.00%    0.04%   0.11300000s
+>>>> Total wall time used in HER_PARDRV so far   : 2.97900000s
  >>> CPU  time used in AO Fock is   0.99 seconds
  >>> WALL time used in AO Fock is   0.16 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
@@ -1691,13 +1691,13 @@ AOfock:SL  1.28D-11    0.00%   79.38%    0.00%    0.04%   0.11600000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  6.03E-01  6.03E-01  8.92E-04
 
-########## START MICROITERATION NO.   4 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   4 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.09%    0.00%    0.06%   0.03200000s
->>>> Total wall time used in HER_PARDRV so far   : 3.02300000s
-AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.04%   0.07700000s
->>>> Total wall time used in HER_PARDRV so far   : 3.10000000s
+AOfock:LL  1.28D-11    0.00%   75.09%    0.00%    0.05%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.01000000s
+AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.04%   0.07600000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.08600000s
  >>> CPU  time used in AO Fock is   0.93 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1706,14 +1706,14 @@ AOfock:SL  1.28D-11    0.00%   79.41%    0.00%    0.04%   0.07700000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.37E-01  1.37E-01  6.15E-04
 
-########## START MICROITERATION NO.   5 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   5 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.59%    0.00%    0.10%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 3.13000000s
-AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07400000s
->>>> Total wall time used in HER_PARDRV so far   : 3.20400000s
- >>> CPU  time used in AO Fock is   0.92 seconds
+AOfock:LL  1.28D-11    0.00%   75.59%    0.00%    0.09%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.11600000s
+AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07600000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.19200000s
+ >>> CPU  time used in AO Fock is   0.93 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1721,13 +1721,13 @@ AOfock:SL  1.28D-11    0.00%   80.25%    0.00%    0.05%   0.07400000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.66E-02  4.66E-02  6.67E-04
 
-########## START MICROITERATION NO.   6 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   6 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   75.86%    0.00%    0.14%   0.04200000s
->>>> Total wall time used in HER_PARDRV so far   : 3.24600000s
-AOfock:SL  1.28D-11    0.00%   80.56%    0.00%    0.04%   0.10800000s
->>>> Total wall time used in HER_PARDRV so far   : 3.35400000s
+AOfock:LL  1.28D-11    0.00%   75.86%    0.00%    0.15%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.23300000s
+AOfock:SL  1.28D-11    0.00%   80.56%    0.00%    0.04%   0.10700000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.34000000s
  >>> CPU  time used in AO Fock is   0.98 seconds
  >>> WALL time used in AO Fock is   0.15 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
@@ -1736,13 +1736,13 @@ AOfock:SL  1.28D-11    0.00%   80.56%    0.00%    0.04%   0.10800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.74E-02  1.74E-02  2.35E-05
 
-########## START MICROITERATION NO.   7 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   7 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   76.32%    0.00%    0.09%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 3.38500000s
-AOfock:SL  1.28D-11    0.00%   81.43%    0.00%    0.05%   0.07600000s
->>>> Total wall time used in HER_PARDRV so far   : 3.46100000s
+AOfock:LL  1.28D-11    0.00%   76.32%    0.00%    0.06%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.37100000s
+AOfock:SL  1.28D-11    0.00%   81.43%    0.00%    0.04%   0.07400000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.44500000s
  >>> CPU  time used in AO Fock is   0.92 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
@@ -1751,14 +1751,14 @@ AOfock:SL  1.28D-11    0.00%   81.43%    0.00%    0.05%   0.07600000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  3.16E-03  3.16E-03  2.34E-05
 
-########## START MICROITERATION NO.   8 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   8 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   77.41%    0.00%    0.08%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 3.49100000s
-AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.04%   0.07100000s
->>>> Total wall time used in HER_PARDRV so far   : 3.56200000s
- >>> CPU  time used in AO Fock is   0.90 seconds
+AOfock:LL  1.28D-11    0.00%   77.41%    0.00%    0.11%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.47500000s
+AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.05%   0.06800000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.54300000s
+ >>> CPU  time used in AO Fock is   0.86 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1766,29 +1766,29 @@ AOfock:SL  1.28D-11    0.08%   83.16%    0.00%    0.04%   0.07100000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.94E-03  1.94E-03  2.34E-05
 
-########## START MICROITERATION NO.   9 ##########   Tue Dec 22 08:45:46 2026
+########## START MICROITERATION NO.   9 ##########   Tue Dec 22 15:25:36 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   77.85%    0.00%    0.17%   0.04200000s
->>>> Total wall time used in HER_PARDRV so far   : 3.60400000s
-AOfock:SL  1.28D-11    0.00%   83.39%    0.00%    0.04%   0.10100000s
->>>> Total wall time used in HER_PARDRV so far   : 3.70500000s
+AOfock:LL  1.28D-11    0.00%   77.85%    0.00%    0.17%   0.04100000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.58400000s
+AOfock:SL  1.28D-11    0.00%   83.39%    0.00%    0.04%   0.09900000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.68300000s
  >>> CPU  time used in AO Fock is   0.97 seconds
- >>> WALL time used in AO Fock is   0.15 seconds
+ >>> WALL time used in AO Fock is   0.14 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  5.56E-04  5.56E-04  6.65E-07
 
-########## START MICROITERATION NO.  10 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  10 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.00%   78.37%    0.00%    0.09%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 3.73600000s
-AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.04%   0.06700000s
->>>> Total wall time used in HER_PARDRV so far   : 3.80300000s
- >>> CPU  time used in AO Fock is   0.86 seconds
+AOfock:LL  1.28D-11    0.00%   78.37%    0.00%    0.07%   0.02900000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.71200000s
+AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.04%   0.06500000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.77700000s
+ >>> CPU  time used in AO Fock is   0.84 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1796,14 +1796,14 @@ AOfock:SL  1.28D-11    0.09%   84.65%    0.00%    0.04%   0.06700000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  8.85E-05  8.85E-05  6.21E-07
 
-########## START MICROITERATION NO.  11 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  11 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.07%   79.80%    0.00%    0.07%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 3.83200000s
-AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06200000s
->>>> Total wall time used in HER_PARDRV so far   : 3.89400000s
- >>> CPU  time used in AO Fock is   0.81 seconds
+AOfock:LL  1.28D-11    0.07%   79.80%    0.00%    0.11%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.80700000s
+AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06000000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.86700000s
+ >>> CPU  time used in AO Fock is   0.80 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1811,13 +1811,13 @@ AOfock:SL  1.28D-11    0.26%   86.79%    0.00%    0.04%   0.06200000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.65E-05  1.65E-05  6.23E-07
 
-########## START MICROITERATION NO.  12 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  12 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.17%   81.80%    0.00%    0.26%   0.04100000s
->>>> Total wall time used in HER_PARDRV so far   : 3.93500000s
-AOfock:SL  1.28D-11    0.20%   88.00%    0.00%    0.05%   0.08300000s
->>>> Total wall time used in HER_PARDRV so far   : 4.01800000s
+AOfock:LL  1.28D-11    0.17%   81.80%    0.00%    0.27%   0.03900000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.90600000s
+AOfock:SL  1.28D-11    0.20%   88.00%    0.00%    0.05%   0.08500000s
+>>>> Total wall time used in HER_PARDRV so far   : 3.99100000s
  >>> CPU  time used in AO Fock is   0.96 seconds
  >>> WALL time used in AO Fock is   0.13 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
@@ -1826,29 +1826,29 @@ AOfock:SL  1.28D-11    0.20%   88.00%    0.00%    0.05%   0.08300000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.80E-06  4.80E-06  7.42E-09
 
-########## START MICROITERATION NO.  13 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  13 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.35%   82.77%    0.00%    0.05%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 4.04800000s
+AOfock:LL  1.28D-11    0.35%   82.77%    0.00%    0.07%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.02100000s
 AOfock:SL  1.28D-11    1.08%   90.32%    0.00%    0.04%   0.05300000s
->>>> Total wall time used in HER_PARDRV so far   : 4.10100000s
- >>> CPU  time used in AO Fock is   0.75 seconds
- >>> WALL time used in AO Fock is   0.09 seconds
+>>>> Total wall time used in HER_PARDRV so far   : 4.07400000s
+ >>> CPU  time used in AO Fock is   0.74 seconds
+ >>> WALL time used in AO Fock is   0.08 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  6.62E-07  6.62E-07  6.29E-09
 
-########## START MICROITERATION NO.  14 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  14 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    0.46%   85.83%    0.00%    0.11%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 4.13000000s
-AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.09%   0.04800000s
->>>> Total wall time used in HER_PARDRV so far   : 4.17800000s
- >>> CPU  time used in AO Fock is   0.71 seconds
+AOfock:LL  1.28D-11    0.46%   85.83%    0.00%    0.09%   0.02800000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.10200000s
+AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.09%   0.04600000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.14800000s
+ >>> CPU  time used in AO Fock is   0.68 seconds
  >>> WALL time used in AO Fock is   0.08 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -1856,15 +1856,15 @@ AOfock:SL  1.28D-11    5.11%   89.64%    0.00%    0.09%   0.04800000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.11E-07  1.11E-07  6.53E-09
 
-########## START MICROITERATION NO.  15 ##########   Tue Dec 22 08:45:47 2026
+########## START MICROITERATION NO.  15 ##########   Tue Dec 22 15:25:37 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.28D-11    1.45%   87.42%    0.00%    0.10%   0.02900000s
->>>> Total wall time used in HER_PARDRV so far   : 4.20700000s
-AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.20%   0.04800000s
->>>> Total wall time used in HER_PARDRV so far   : 4.25500000s
- >>> CPU  time used in AO Fock is   0.70 seconds
- >>> WALL time used in AO Fock is   0.08 seconds
+AOfock:LL  1.28D-11    1.45%   87.42%    0.00%    0.09%   0.02800000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.17600000s
+AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.20%   0.04300000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.21900000s
+ >>> CPU  time used in AO Fock is   0.66 seconds
+ >>> WALL time used in AO Fock is   0.07 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
@@ -1880,63 +1880,63 @@ AOfock:SL  1.28D-11    9.58%   87.27%    0.00%    0.20%   0.04800000s
 
             Freq.(au)   Total norm    E- norm   P- norm 
 ========================================================
-* It.  1   1.21558380s  (LL SL    )     [  0]     [  1]
+* It.  1   1.21000671s  (LL SL    )     [  0]     [  1]
 --------------------------------------------------------
             0.000000 :   2.23D+00 |   2.23D+00  1.39D-02
 ========================================================
-* It.  2   1.21478271s  (LL SL    )     [  1]     [  0]
+* It.  2   1.20845795s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   9.76D-01 |   9.76D-01  1.35D-02
 ========================================================
-* It.  3   1.51718140s  (LL SL    )     [  1]     [  1]
+* It.  3   1.49031830s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   6.03D-01 |   6.03D-01  8.92D-04
 ========================================================
-* It.  4   1.23325348s  (LL SL    )     [  1]     [  0]
+* It.  4   1.20951843s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.37D-01 |   1.37D-01  6.15D-04
 ========================================================
-* It.  5   1.22483826s  (LL SL    )     [  1]     [  0]
+* It.  5   1.21065521s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   4.66D-02 |   4.66D-02  6.67D-04
 ========================================================
-* It.  6   1.51075745s  (LL SL    )     [  1]     [  1]
+* It.  6   1.50275421s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   1.74D-02 |   1.74D-02  2.35D-05
 ========================================================
-* It.  7   1.22903442s  (LL SL    )     [  1]     [  0]
+* It.  7   1.21503448s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   3.16D-03 |   3.16D-03  2.34D-05
 ========================================================
-* It.  8   1.21998596s  (LL SL    )     [  1]     [  0]
+* It.  8   1.16396332s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.94D-03 |   1.94D-03  2.34D-05
 ========================================================
-* It.  9   1.51361084s  (LL SL    )     [  1]     [  1]
+* It.  9   1.48696136s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   5.56D-04 |   5.56D-04  6.65D-07
 ========================================================
-* It. 10   1.18978882s  (LL SL    )     [  1]     [  0]
+* It. 10   1.13054657s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   8.85D-05 |   8.85D-05  6.21D-07
 ========================================================
-* It. 11   1.14079285s  (LL SL    )     [  1]     [  0]
+* It. 11   1.10920715s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.65D-05 |   1.65D-05  6.23D-07
 ========================================================
-* It. 12   1.50436401s  (LL SL    )     [  1]     [  1]
+* It. 12   1.48836517s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   4.80D-06 |   4.80D-06  7.42D-09
 ========================================================
-* It. 13   1.07879639s  (LL SL    )     [  1]     [  0]
+* It. 13   1.05412292s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   6.62D-07 |   6.62D-07  6.29D-09
 ========================================================
-* It. 14   1.04338074s  (LL SL    )     [  1]     [  0]
+* It. 14   1.02225494s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.11D-07 |   1.11D-07  6.53D-09
 ========================================================
-* It. 15   1.01303101s  (LL SL    )     [  1]     [  0]
+* It. 15   0.95849609s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   2.19D-08 |   2.09D-08  6.64D-09
 ========================================================
@@ -1952,13 +1952,13 @@ LAO-ZRM1H1       - Symmetry: A    T-
 * Screening threshold in LR solver scaled with norm of property vector:  5.2009D+02
   and changed to:  1.2039D-11
 
-########## START MICROITERATION NO.   1 ##########   Tue Dec 22 08:45:48 2026
+########## START MICROITERATION NO.   1 ##########   Tue Dec 22 15:25:38 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   74.65%    0.00%    0.34%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.28600000s
-AOfock:SL  1.20D-11    0.00%   75.85%    0.00%    0.07%   0.08200000s
->>>> Total wall time used in HER_PARDRV so far   : 4.36800000s
+AOfock:LL  1.20D-11    0.00%   74.65%    0.00%    0.32%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.24900000s
+AOfock:SL  1.20D-11    0.00%   75.85%    0.00%    0.06%   0.08100000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.33000000s
  >>> CPU  time used in AO Fock is   0.94 seconds
  >>> WALL time used in AO Fock is   0.11 seconds
 * Trial vectors in this micro iteration:  E-:  0  P-:  1
@@ -1967,14 +1967,14 @@ AOfock:SL  1.20D-11    0.00%   75.85%    0.00%    0.07%   0.08200000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  5.93E-02  5.77E-02  1.34E-02
 
-########## START MICROITERATION NO.   2 ##########   Tue Dec 22 08:45:48 2026
+########## START MICROITERATION NO.   2 ##########   Tue Dec 22 15:25:38 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   77.28%    0.00%    0.47%   0.04100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.40900000s
-AOfock:SL  1.20D-11    0.00%   80.36%    0.00%    0.23%   0.11100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.52000000s
- >>> CPU  time used in AO Fock is   0.98 seconds
+AOfock:LL  1.20D-11    0.00%   77.28%    0.00%    0.48%   0.04200000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.37200000s
+AOfock:SL  1.20D-11    0.00%   80.36%    0.00%    0.22%   0.11100000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.48300000s
+ >>> CPU  time used in AO Fock is   0.99 seconds
  >>> WALL time used in AO Fock is   0.15 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
@@ -1982,43 +1982,43 @@ AOfock:SL  1.20D-11    0.00%   80.36%    0.00%    0.23%   0.11100000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  5.02E-02  5.02E-02  1.93E-04
 
-########## START MICROITERATION NO.   3 ##########   Tue Dec 22 08:45:48 2026
+########## START MICROITERATION NO.   3 ##########   Tue Dec 22 15:25:38 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   76.85%    0.00%    0.36%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.55100000s
-AOfock:SL  1.20D-11    0.00%   82.28%    0.00%    0.20%   0.07400000s
->>>> Total wall time used in HER_PARDRV so far   : 4.62500000s
- >>> CPU  time used in AO Fock is   0.93 seconds
- >>> WALL time used in AO Fock is   0.11 seconds
+AOfock:LL  1.20D-11    0.00%   76.85%    0.00%    0.30%   0.03100000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.51400000s
+AOfock:SL  1.20D-11    0.00%   82.28%    0.00%    0.19%   0.07300000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.58700000s
+ >>> CPU  time used in AO Fock is   0.91 seconds
+ >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  3.01E-02  3.01E-02  1.40E-04
 
-########## START MICROITERATION NO.   4 ##########   Tue Dec 22 08:45:48 2026
+########## START MICROITERATION NO.   4 ##########   Tue Dec 22 15:25:38 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 AOfock:LL  1.20D-11    0.00%   76.86%    0.00%    0.24%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 4.65500000s
-AOfock:SL  1.20D-11    0.00%   82.30%    0.00%    0.19%   0.07400000s
->>>> Total wall time used in HER_PARDRV so far   : 4.72900000s
- >>> CPU  time used in AO Fock is   0.92 seconds
- >>> WALL time used in AO Fock is   0.11 seconds
+>>>> Total wall time used in HER_PARDRV so far   : 4.61700000s
+AOfock:SL  1.20D-11    0.00%   82.30%    0.00%    0.19%   0.07200000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.68900000s
+ >>> CPU  time used in AO Fock is   0.89 seconds
+ >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  7.22E-03  7.21E-03  1.69E-04
 
-########## START MICROITERATION NO.   5 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.   5 ##########   Tue Dec 22 15:25:38 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   77.72%    0.00%    0.40%   0.04100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.77000000s
-AOfock:SL  1.20D-11    0.00%   82.10%    0.00%    0.16%   0.10400000s
->>>> Total wall time used in HER_PARDRV so far   : 4.87400000s
+AOfock:LL  1.20D-11    0.00%   77.72%    0.00%    0.39%   0.04000000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.72900000s
+AOfock:SL  1.20D-11    0.00%   82.10%    0.00%    0.16%   0.10300000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.83200000s
  >>> CPU  time used in AO Fock is   0.98 seconds
  >>> WALL time used in AO Fock is   0.15 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
@@ -2027,14 +2027,14 @@ AOfock:SL  1.20D-11    0.00%   82.10%    0.00%    0.16%   0.10400000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  2.13E-03  2.13E-03  1.12E-05
 
-########## START MICROITERATION NO.   6 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.   6 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   78.68%    0.00%    0.25%   0.03100000s
->>>> Total wall time used in HER_PARDRV so far   : 4.90500000s
-AOfock:SL  1.20D-11    0.00%   84.98%    0.00%    0.19%   0.06700000s
->>>> Total wall time used in HER_PARDRV so far   : 4.97200000s
- >>> CPU  time used in AO Fock is   0.87 seconds
+AOfock:LL  1.20D-11    0.00%   78.68%    0.00%    0.22%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.86200000s
+AOfock:SL  1.20D-11    0.00%   84.98%    0.00%    0.18%   0.06500000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.92700000s
+ >>> CPU  time used in AO Fock is   0.85 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2042,14 +2042,14 @@ AOfock:SL  1.20D-11    0.00%   84.98%    0.00%    0.19%   0.06700000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.29E-03  1.29E-03  7.60E-06
 
-########## START MICROITERATION NO.   7 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.   7 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   78.81%    0.00%    0.14%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.00200000s
-AOfock:SL  1.20D-11    0.01%   85.32%    0.00%    0.16%   0.06600000s
->>>> Total wall time used in HER_PARDRV so far   : 5.06800000s
- >>> CPU  time used in AO Fock is   0.85 seconds
+AOfock:LL  1.20D-11    0.00%   78.81%    0.00%    0.15%   0.03000000s
+>>>> Total wall time used in HER_PARDRV so far   : 4.95700000s
+AOfock:SL  1.20D-11    0.01%   85.32%    0.00%    0.16%   0.06500000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.02200000s
+ >>> CPU  time used in AO Fock is   0.84 seconds
  >>> WALL time used in AO Fock is   0.10 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2057,29 +2057,29 @@ AOfock:SL  1.20D-11    0.01%   85.32%    0.00%    0.16%   0.06600000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.13E-04  4.13E-04  9.29E-06
 
-########## START MICROITERATION NO.   8 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.   8 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   79.65%    0.00%    0.42%   0.04000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.10800000s
-AOfock:SL  1.20D-11    0.00%   85.36%    0.00%    0.16%   0.09300000s
->>>> Total wall time used in HER_PARDRV so far   : 5.20100000s
+AOfock:LL  1.20D-11    0.00%   79.65%    0.00%    0.41%   0.04000000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.06200000s
+AOfock:SL  1.20D-11    0.00%   85.36%    0.00%    0.16%   0.09100000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.15300000s
  >>> CPU  time used in AO Fock is   0.97 seconds
- >>> WALL time used in AO Fock is   0.14 seconds
+ >>> WALL time used in AO Fock is   0.13 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
 * Norm of residual vectors:
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.28E-04  1.28E-04  2.11E-07
 
-########## START MICROITERATION NO.   9 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.   9 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 AOfock:LL  1.20D-11    0.00%   80.49%    0.00%    0.14%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.23100000s
-AOfock:SL  1.20D-11    0.16%   87.30%    0.00%    0.15%   0.06300000s
->>>> Total wall time used in HER_PARDRV so far   : 5.29400000s
- >>> CPU  time used in AO Fock is   0.83 seconds
+>>>> Total wall time used in HER_PARDRV so far   : 5.18300000s
+AOfock:SL  1.20D-11    0.16%   87.30%    0.00%    0.15%   0.06100000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.24400000s
+ >>> CPU  time used in AO Fock is   0.82 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2087,14 +2087,14 @@ AOfock:SL  1.20D-11    0.16%   87.30%    0.00%    0.15%   0.06300000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  2.13E-05  2.13E-05  1.74E-07
 
-########## START MICROITERATION NO.  10 ##########   Tue Dec 22 08:45:49 2026
+########## START MICROITERATION NO.  10 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.00%   82.50%    0.00%    0.26%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.32400000s
-AOfock:SL  1.20D-11    0.86%   89.13%    0.00%    0.15%   0.05700000s
->>>> Total wall time used in HER_PARDRV so far   : 5.38100000s
- >>> CPU  time used in AO Fock is   0.78 seconds
+AOfock:LL  1.20D-11    0.00%   82.50%    0.00%    0.20%   0.02900000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.27300000s
+AOfock:SL  1.20D-11    0.86%   89.13%    0.00%    0.15%   0.05800000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.33100000s
+ >>> CPU  time used in AO Fock is   0.79 seconds
  >>> WALL time used in AO Fock is   0.09 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2102,14 +2102,14 @@ AOfock:SL  1.20D-11    0.86%   89.13%    0.00%    0.15%   0.05700000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  4.37E-06  4.37E-06  1.80E-07
 
-########## START MICROITERATION NO.  11 ##########   Tue Dec 22 08:45:50 2026
+########## START MICROITERATION NO.  11 ##########   Tue Dec 22 15:25:39 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.26%   84.23%    0.00%    0.52%   0.04000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.42100000s
-AOfock:SL  1.20D-11    0.38%   89.93%    0.00%    0.16%   0.07500000s
->>>> Total wall time used in HER_PARDRV so far   : 5.49600000s
- >>> CPU  time used in AO Fock is   0.95 seconds
+AOfock:LL  1.20D-11    0.26%   84.23%    0.00%    0.55%   0.03900000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.37000000s
+AOfock:SL  1.20D-11    0.38%   89.93%    0.00%    0.17%   0.07200000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.44200000s
+ >>> CPU  time used in AO Fock is   0.94 seconds
  >>> WALL time used in AO Fock is   0.12 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  1
 
@@ -2117,14 +2117,14 @@ AOfock:SL  1.20D-11    0.38%   89.93%    0.00%    0.16%   0.07500000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  6.01E-07  6.01E-07  1.62E-09
 
-########## START MICROITERATION NO.  12 ##########   Tue Dec 22 08:45:50 2026
+########## START MICROITERATION NO.  12 ##########   Tue Dec 22 15:25:40 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    0.82%   86.14%    0.00%    0.23%   0.03000000s
->>>> Total wall time used in HER_PARDRV so far   : 5.52600000s
-AOfock:SL  1.20D-11    4.58%   90.48%    0.00%    0.19%   0.05300000s
->>>> Total wall time used in HER_PARDRV so far   : 5.57900000s
- >>> CPU  time used in AO Fock is   0.74 seconds
+AOfock:LL  1.20D-11    0.82%   86.14%    0.00%    0.19%   0.02900000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.47100000s
+AOfock:SL  1.20D-11    4.58%   90.48%    0.00%    0.19%   0.04700000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.51800000s
+ >>> CPU  time used in AO Fock is   0.69 seconds
  >>> WALL time used in AO Fock is   0.08 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2132,14 +2132,14 @@ AOfock:SL  1.20D-11    4.58%   90.48%    0.00%    0.19%   0.05300000s
   Frequency      Threshold Total     E- part   P- part 
      0.00000000  1.00E-10  1.12E-07  1.12E-07  1.69E-09
 
-########## START MICROITERATION NO.  13 ##########   Tue Dec 22 08:45:50 2026
+########## START MICROITERATION NO.  13 ##########   Tue Dec 22 15:25:40 2026
 
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.20D-11    2.56%   87.83%    0.00%    0.17%   0.03300000s
->>>> Total wall time used in HER_PARDRV so far   : 5.61200000s
-AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
->>>> Total wall time used in HER_PARDRV so far   : 5.65900000s
- >>> CPU  time used in AO Fock is   0.73 seconds
+AOfock:LL  1.20D-11    2.56%   87.83%    0.00%    0.14%   0.02800000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.54600000s
+AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.32%   0.04500000s
+>>>> Total wall time used in HER_PARDRV so far   : 5.59100000s
+ >>> CPU  time used in AO Fock is   0.67 seconds
  >>> WALL time used in AO Fock is   0.08 seconds
 * Trial vectors in this micro iteration:  E-:  1  P-:  0
 
@@ -2156,55 +2156,55 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 
             Freq.(au)   Total norm    E- norm   P- norm 
 ========================================================
-* It.  1   1.21821594s  (LL SL    )     [  0]     [  1]
+* It.  1   1.20810699s  (LL SL    )     [  0]     [  1]
 --------------------------------------------------------
             0.000000 :   5.92D-02 |   5.77D-02  1.34D-02
 ========================================================
-* It.  2   1.51496124s  (LL SL    )     [  1]     [  1]
+* It.  2   1.48764038s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   5.02D-02 |   5.02D-02  1.93D-04
 ========================================================
-* It.  3   1.22061920s  (LL SL    )     [  1]     [  0]
+* It.  3   1.20723724s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   3.01D-02 |   3.01D-02  1.40D-04
 ========================================================
-* It.  4   1.22242737s  (LL SL    )     [  1]     [  0]
+* It.  4   1.18804932s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   7.21D-03 |   7.21D-03  1.69D-04
 ========================================================
-* It.  5   1.50704956s  (LL SL    )     [  1]     [  1]
+* It.  5   1.49053955s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   2.13D-03 |   2.13D-03  1.12D-05
 ========================================================
-* It.  6   1.17771149s  (LL SL    )     [  1]     [  0]
+* It.  6   1.13194275s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.29D-03 |   1.29D-03  7.60D-06
 ========================================================
-* It.  7   1.17284393s  (LL SL    )     [  1]     [  0]
+* It.  7   1.14581299s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   4.13D-04 |   4.13D-04  9.29D-06
 ========================================================
-* It.  8   1.51483917s  (LL SL    )     [  1]     [  1]
+* It.  8   1.48003387s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   1.28D-04 |   1.28D-04  2.11D-07
 ========================================================
-* It.  9   1.15781403s  (LL SL    )     [  1]     [  0]
+* It.  9   1.11160278s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   2.13D-05 |   2.13D-05  1.74D-07
 ========================================================
-* It. 10   1.11037445s  (LL SL    )     [  1]     [  0]
+* It. 10   1.08902740s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   4.37D-06 |   4.37D-06  1.80D-07
 ========================================================
-* It. 11   1.49084473s  (LL SL    )     [  1]     [  1]
+* It. 11   1.46776581s  (LL SL    )     [  1]     [  1]
 --------------------------------------------------------
             0.000000 :   6.01D-07 |   6.01D-07  1.62D-09
 ========================================================
-* It. 12   1.06669617s  (LL SL    )     [  1]     [  0]
+* It. 12   0.98882294s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   1.12D-07 |   1.12D-07  1.69D-09
 ========================================================
-* It. 13   1.09159851s  (LL SL    )     [  1]     [  0]
+* It. 13   0.96771240s  (LL SL    )     [  1]     [  0]
 --------------------------------------------------------
             0.000000 :   2.59D-08 |   2.58D-08  2.20D-09
 ========================================================
@@ -2221,7 +2221,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -51.67458125914 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -51.67458125877 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 1),B( 2)>> - linear response function (real):
@@ -2231,7 +2231,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.41289090E-08 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.    0.20743859E-08 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 1),B( 3)>> - linear response function (real):
@@ -2241,7 +2241,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.56257251E-10 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.    0.29611382E-09 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 2),B( 1)>> - linear response function (real):
@@ -2251,7 +2251,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.11988700E-08 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.    0.21573166E-08 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 2),B( 2)>> - linear response function (real):
@@ -2261,7 +2261,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -51.67458126058 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -51.67458126335 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 2),B( 3)>> - linear response function (real):
@@ -2271,7 +2271,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.25667953E-09 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.   -0.17804312E-09 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 3),B( 1)>> - linear response function (real):
@@ -2281,7 +2281,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.13276790E-08 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -0.90865115E-09 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 3),B( 2)>> - linear response function (real):
@@ -2291,7 +2291,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.44611137E-09 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -0.29065550E-10 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 3),B( 3)>> - linear response function (real):
@@ -2301,7 +2301,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -63.58791751886 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.   -63.58791751744 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 4),B( 1)>> - linear response function (real):
@@ -2311,7 +2311,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.535230392496 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -0.535230392561 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 4),B( 2)>> - linear response function (real):
@@ -2321,7 +2321,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.18036602E-09 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.    0.10897561E-09 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 4),B( 3)>> - linear response function (real):
@@ -2331,7 +2331,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.67238530E-11 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.    0.48914511E-10 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 5),B( 1)>> - linear response function (real):
@@ -2341,7 +2341,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.15666389E-09 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.    0.13031538E-09 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 5),B( 2)>> - linear response function (real):
@@ -2351,7 +2351,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.535230392541 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -0.535230392859 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 5),B( 3)>> - linear response function (real):
@@ -2361,7 +2361,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.22417138E-10 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.   -0.12698987E-10 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 6),B( 1)>> - linear response function (real):
@@ -2371,7 +2371,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.86161529E-10 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.   -0.93612996E-10 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 6),B( 2)>> - linear response function (real):
@@ -2381,7 +2381,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.    0.94668741E-10 a.u.                       3.96E-11   (converged)
+  0.00000000 a.u.    0.11162344E-10 a.u.                       3.96E-11   (converged)
 -----------------------------------------------------------------------------------------------
 
 <<A( 6),B( 3)>> - linear response function (real):
@@ -2391,7 +2391,7 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 -----------------------------------------------------------------------------------------------
  Frequency (real)     Real part                                     Convergence
 -----------------------------------------------------------------------------------------------
-  0.00000000 a.u.   -0.914900791215 a.u.                       4.98E-11   (converged)
+  0.00000000 a.u.   -0.914900791191 a.u.                       4.98E-11   (converged)
 -----------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------
 
@@ -2428,11 +2428,11 @@ AOfock:SL  1.20D-11   10.43%   86.86%    0.00%    0.34%   0.04700000s
 
 
  
-     Date and time (Linux)  : Tue Dec 22 08:45:51 2026
+     Date and time (Linux)  : Tue Dec 22 15:25:41 2026
      Host name              : nn1                                     
 
->>>> Node 0, utime: 104, stime: 31, minflt: 477992, majflt: 8, nvcsw: 2181158, nivcsw: 833, maxrss: 1457192
->>>> Total WALL time used in DIRAC: 15s
+>>>> Node 0, utime: 104, stime: 27, minflt: 479113, majflt: 19, nvcsw: 2242920, nivcsw: 846, maxrss: 1303712
+>>>> Total WALL time used in DIRAC: 16s
   
   Dynamical Memory Usage Summary for Master
   

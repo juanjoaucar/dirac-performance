@@ -2,8 +2,8 @@
 
 DIRAC master    (nn1) starts by allocating       32000000 r*8 words (   0.238 GB) of memory
 DIRAC nodes 1 to 1 starts by allocating            32000000 r*8 words (   0.238 GB) of memory
-DIRAC master    (nn1) to allocate at most      2012999936 r*8 words (  14.998 GB) of memory
 DIRAC nodes 1 to 1 to allocate at most           2012999936 r*8 words (  14.998 GB) of memory
+DIRAC master    (nn1) to allocate at most      2012999936 r*8 words (  14.998 GB) of memory
  
 Note: maximum allocatable memory for master+nodes can be set by -aw (MW)/-ag (GB) flags in pam
  
@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 09:12:57 2026
+     Date and time (Linux)  : Tue Dec 22 15:54:58 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -994,7 +994,7 @@ H1    -0.9017000085  -1.2451331376   1.6364287147
    L   A"    * Deleted:          2(Proj:          2, Lindep:          0) Smin: 0.36E-02
    S   A'    * Deleted:         64(Proj:         64, Lindep:          0) Smin: 0.24E-06
    S   A"    * Deleted:         18(Proj:         18, Lindep:          0) Smin: 0.24E-06
- >>> CPU  time used in Lwdn_a is   0.78 seconds
+ >>> CPU  time used in Lwdn_a is   0.81 seconds
  >>> WALL time used in Lwdn_a is   0.02 seconds
 
 
@@ -1005,8 +1005,8 @@ H1    -0.9017000085  -1.2451331376   1.6364287147
 No. of positive energy orbitals (NESH):   219
 No. of negative energy orbitals (NPSH):   491
 Total no. of orbitals           (NORB):   710
- >>> CPU  time used in PAMSET is   2.45 seconds
- >>> WALL time used in PAMSET is   0.41 seconds
+ >>> CPU  time used in PAMSET is   2.71 seconds
+ >>> WALL time used in PAMSET is   0.43 seconds
 
 
    ****************************************************************************
@@ -1020,14 +1020,12 @@ Total no. of orbitals           (NORB):   710
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 09:12:58 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:54:59 2026
 
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
@@ -1035,22 +1033,17 @@ a sufficiently small number. This error typically occurs when the software that 
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
@@ -1062,13 +1055,6 @@ This library was built to support a maximum of 50 threads - either rebuild OpenB
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
@@ -1087,52 +1073,11 @@ with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THR
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
@@ -1149,12 +1094,16 @@ a sufficiently small number. This error typically occurs when the software that 
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
@@ -1169,7 +1118,6 @@ This library was built to support a maximum of 50 threads - either rebuild OpenB
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
@@ -1195,51 +1143,6 @@ with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THR
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-cpu cores than what OpenBLAS was configured to handle.
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-cpu cores than what OpenBLAS was configured to handle.
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
@@ -1249,17 +1152,43 @@ OpenBLAS calls BLAS functions from many threads in parallel, or when your comput
 cpu cores than what OpenBLAS was configured to handle.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-cpu cores than what OpenBLAS was configured to handle.
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
 cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
@@ -1267,11 +1196,106 @@ cpu cores than what OpenBLAS was configured to handle.
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+a sufficiently small number. This error typically occurs when the software that relies on
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
 cpu cores than what OpenBLAS was configured to handle.
 
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
-=   PID 3198739 RUNNING AT nn1
+=   PID 3832288 RUNNING AT nn1
 =   EXIT CODE: 139
 =   CLEANING UP REMAINING PROCESSES
 =   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
@@ -1319,51 +1343,9 @@ Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Backtrace for this error:
-
-Backtrace for this error:
-
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
@@ -1377,7 +1359,9 @@ Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+Backtrace for this error:
+
+Backtrace for this error:
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
@@ -1397,23 +1381,11 @@ Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
 Backtrace for this error:
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
@@ -1423,13 +1395,17 @@ Backtrace for this error:
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Backtrace for this error:
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
 
-Backtrace for this error:
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Backtrace for this error:
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
 
@@ -1441,7 +1417,67 @@ Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
 
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
 Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
 
@@ -1450,17 +1486,21 @@ Backtrace for this error:
 Backtrace for this error:
 
 Backtrace for this error:
-#0  0x1524a4ea3d95 in ???
-#1  0x1524a4ea2d85 in ???
-#2  0x1524a38eecaf in ???
-#3  0x1524a69b9fb5 in ???
-#4  0x1524a54c1e90 in ???
-#5  0x1524a5384239 in ???
+
+Backtrace for this error:
+
+Backtrace for this error:
+#0  0x148aee363d95 in ???
+#1  0x148aee362d85 in ???
+#2  0x148aecdaecaf in ???
+#3  0x148aefe79fb5 in ???
+#4  0x148aee981e90 in ???
+#5  0x148aee844239 in ???
 #6  0x172466e in apply_wy_block
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:494
 #7  0x172466e in __fd_herm_MOD_backtr_blocks._omp_fn.0
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:421
-#8  0x1524a3b1b48d in ???
-#9  0x1524a394cdf9 in ???
-#10  0x1524a39e05cb in ???
+#8  0x148aecfdb48d in ???
+#9  0x148aece0cdf9 in ???
+#10  0x148aecea05cb in ???
 #11  0xffffffffffffffff in ???

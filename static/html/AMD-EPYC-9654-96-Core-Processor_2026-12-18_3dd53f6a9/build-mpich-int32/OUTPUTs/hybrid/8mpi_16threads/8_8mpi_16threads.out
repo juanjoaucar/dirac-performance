@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 08:57:14 2026
+     Date and time (Linux)  : Tue Dec 22 15:40:06 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -862,7 +862,7 @@ Br     0.0000000000   0.0000000000   1.7148710000
 No. of positive energy orbitals (NESH):   130
 No. of negative energy orbitals (NPSH):   130
 Total no. of orbitals           (NORB):   260
- >>> CPU  time used in PAMSET is   0.22 seconds
+ >>> CPU  time used in PAMSET is   0.32 seconds
  >>> WALL time used in PAMSET is   0.07 seconds
 
 
@@ -877,192 +877,192 @@ Total no. of orbitals           (NORB):   260
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 08:57:14 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 15:40:06 2026
 
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.28003  153  -0.17802
 
 => Calculating sum of orbital energies
-It.    1    -1483.797558211      0.00D+00  0.00D+00  0.00D+00               0.91394210s   Atom. scrpot   Tue Dec 22
+It.    1    -1483.797558211      0.00D+00  0.00D+00  0.00D+00               0.92542887s   Atom. scrpot   Tue Dec 22
 
-########## START ITERATION NO.   2 ##########   Tue Dec 22 08:57:14 2026
+########## START ITERATION NO.   2 ##########   Tue Dec 22 15:40:06 2026
 
 
 * GETGAB: label "GABAO1XX" not found; calling GABGEN.
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    0.00%   23.80%    0.00%    0.01%   0.02800000s
-SOfock:SL  1.00D-12    0.00%   32.23%    0.00%    0.11%   0.10700000s
- >>> CPU  time used in SO Fock is   1.82 seconds
- >>> WALL time used in SO Fock is   0.23 seconds
+SOfock:SL  1.00D-12    0.00%   32.23%    0.00%    0.11%   0.11100000s
+ >>> CPU  time used in SO Fock is   1.88 seconds
+ >>> WALL time used in SO Fock is   0.24 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.41499  153   0.06214
->>> Total wall time:  0.26100000s, and total CPU time :  2.08834982s
+>>> Total wall time:  0.27000000s, and total CPU time :  2.14666510s
 
-########## END ITERATION NO.   2 ##########   Tue Dec 22 08:57:14 2026
+########## END ITERATION NO.   2 ##########   Tue Dec 22 15:40:06 2026
 
-It.    2    -2704.362509685      1.22D+03  3.28D+01  4.57D+00               0.26100000s   LL SL          Tue Dec 22
+It.    2    -2704.362509685      1.22D+03  3.28D+01  4.57D+00               0.27000000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   3 ##########   Tue Dec 22 08:57:14 2026
+########## START ITERATION NO.   3 ##########   Tue Dec 22 15:40:06 2026
 
     3 *** Differential density matrix. DCOVLP     = 0.9919
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    0.03%   26.92%    0.00%    0.01%   0.01800000s
-SOfock:SL  1.00D-12    0.02%   34.04%    0.00%    0.10%   0.10100000s
- >>> CPU  time used in SO Fock is   1.02 seconds
+SOfock:SL  1.00D-12    0.02%   34.04%    0.00%    0.10%   0.10300000s
+ >>> CPU  time used in SO Fock is   1.03 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.43059  153   0.03079
->>> Total wall time:  0.15100000s, and total CPU time :  1.30742025s
+>>> Total wall time:  0.15400000s, and total CPU time :  1.32619381s
 
-########## END ITERATION NO.   3 ##########   Tue Dec 22 08:57:14 2026
+########## END ITERATION NO.   3 ##########   Tue Dec 22 15:40:06 2026
 
-It.    3    -2704.467147794      1.05D-01 -1.01D+00  7.10D-01   DIIS   2    0.15100000s   LL SL          Tue Dec 22
+It.    3    -2704.467147794      1.05D-01 -1.01D+00  7.10D-01   DIIS   2    0.15400000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   4 ##########   Tue Dec 22 08:57:14 2026
+########## START ITERATION NO.   4 ##########   Tue Dec 22 15:40:06 2026
 
     4 *** Differential density matrix. DCOVLP     = 0.9927
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.02%   27.88%    0.00%    0.01%   0.01700000s
-SOfock:SL  1.00D-12    0.01%   36.17%    0.00%    0.12%   0.09900000s
- >>> CPU  time used in SO Fock is   1.00 seconds
+SOfock:LL  1.00D-12    0.00%   27.70%    0.00%    0.01%   0.01800000s
+SOfock:SL  1.00D-12    0.01%   36.24%    0.00%    0.12%   0.10300000s
+ >>> CPU  time used in SO Fock is   1.03 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44259  153   0.04739
->>> Total wall time:  0.14900000s, and total CPU time :  1.29085588s
+>>> Total wall time:  0.15600000s, and total CPU time :  1.35050774s
 
-########## END ITERATION NO.   4 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   4 ##########   Tue Dec 22 15:40:06 2026
 
-It.    4    -2704.492678029      2.55D-02  6.49D-01  4.77D-01   DIIS   3    0.14900000s   LL SL          Tue Dec 22
+It.    4    -2704.492678029      2.55D-02  6.49D-01  4.77D-01   DIIS   3    0.15600000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   5 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.   5 ##########   Tue Dec 22 15:40:06 2026
 
     5 *** Differential density matrix. DCOVLP     = 1.0007
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.03%   30.15%    0.00%    0.01%   0.01700000s
-SOfock:SL  1.00D-12    0.02%   37.60%    0.00%    0.16%   0.10200000s
- >>> CPU  time used in SO Fock is   1.01 seconds
+SOfock:LL  1.00D-12    0.03%   30.06%    0.00%    0.01%   0.01900000s
+SOfock:SL  1.00D-12    0.04%   37.72%    0.00%    0.16%   0.09900000s
+ >>> CPU  time used in SO Fock is   0.99 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44211  153   0.04965
->>> Total wall time:  0.15100000s, and total CPU time :  1.30502319s
+>>> Total wall time:  0.15200000s, and total CPU time :  1.31554222s
 
-########## END ITERATION NO.   5 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   5 ##########   Tue Dec 22 15:40:06 2026
 
-It.    5    -2704.514751362      2.21D-02 -2.83D-01  2.16D-02   DIIS   4    0.15100000s   LL SL          Tue Dec 22
+It.    5    -2704.514751362      2.21D-02 -2.83D-01  2.16D-02   DIIS   4    0.15200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   6 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.   6 ##########   Tue Dec 22 15:40:06 2026
 
     6 *** Differential density matrix. DCOVLP     = 0.9994
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   35.17%    0.01%    0.01%   0.01800000s
-SOfock:SL  1.00D-12    0.03%   43.92%    0.00%    0.25%   0.10000000s
- >>> CPU  time used in SO Fock is   1.00 seconds
+SOfock:LL  1.00D-12    0.00%   35.20%    0.01%    0.01%   0.01900000s
+SOfock:SL  1.00D-12    0.01%   43.77%    0.00%    0.25%   0.09800000s
+ >>> CPU  time used in SO Fock is   0.99 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44215  153   0.05044
->>> Total wall time:  0.15000000s, and total CPU time :  1.30280590s
+>>> Total wall time:  0.15200000s, and total CPU time :  1.31877995s
 
-########## END ITERATION NO.   6 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   6 ##########   Tue Dec 22 15:40:07 2026
 
-It.    6    -2704.514850483      9.91D-05  7.59D-03  9.52D-03   DIIS   5    0.15000000s   LL SL          Tue Dec 22
+It.    6    -2704.514850483      9.91D-05  7.59D-03  9.52D-03   DIIS   5    0.15200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   7 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.   7 ##########   Tue Dec 22 15:40:07 2026
 
     7 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.03%   37.41%    0.01%    0.02%   0.01800000s
-SOfock:SL  1.00D-12    0.04%   45.03%    0.00%    0.25%   0.10100000s
+SOfock:LL  1.00D-12    0.03%   37.44%    0.01%    0.02%   0.01800000s
+SOfock:SL  1.00D-12    0.06%   45.37%    0.00%    0.24%   0.09800000s
  >>> CPU  time used in SO Fock is   1.00 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44200  153   0.05060
->>> Total wall time:  0.15300000s, and total CPU time :  1.32377243s
+>>> Total wall time:  0.15100000s, and total CPU time :  1.30667973s
 
-########## END ITERATION NO.   7 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   7 ##########   Tue Dec 22 15:40:07 2026
 
-It.    7    -2704.514868288      1.78D-05 -1.78D-03  2.62D-03   DIIS   6    0.15300000s   LL SL          Tue Dec 22
+It.    7    -2704.514868288      1.78D-05 -1.78D-03  2.62D-03   DIIS   6    0.15100000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   8 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.   8 ##########   Tue Dec 22 15:40:07 2026
 
     8 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.00%   39.77%    0.01%    0.03%   0.01600000s
-SOfock:SL  1.00D-12    0.05%   48.34%    0.00%    0.29%   0.09800000s
- >>> CPU  time used in SO Fock is   0.98 seconds
+SOfock:LL  1.00D-12    0.00%   39.62%    0.01%    0.03%   0.02000000s
+SOfock:SL  1.00D-12    0.02%   48.46%    0.00%    0.29%   0.09900000s
+ >>> CPU  time used in SO Fock is   1.01 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44196  153   0.05058
->>> Total wall time:  0.15000000s, and total CPU time :  1.29874611s
+>>> Total wall time:  0.15600000s, and total CPU time :  1.34356976s
 
-########## END ITERATION NO.   8 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   8 ##########   Tue Dec 22 15:40:07 2026
 
-It.    8    -2704.514873785      5.50D-06 -4.87D-04  1.17D-03   DIIS   7    0.15000000s   LL SL          Tue Dec 22
+It.    8    -2704.514873785      5.50D-06 -4.87D-04  1.17D-03   DIIS   7    0.15600000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   9 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.   9 ##########   Tue Dec 22 15:40:07 2026
 
     9 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.11%   41.33%    0.01%    0.04%   0.01700000s
-SOfock:SL  1.00D-12    0.16%   50.21%    0.00%    0.37%   0.09500000s
+SOfock:LL  1.00D-12    0.14%   41.39%    0.01%    0.04%   0.01800000s
+SOfock:SL  1.00D-12    0.20%   50.07%    0.00%    0.38%   0.09500000s
  >>> CPU  time used in SO Fock is   0.97 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44194  153   0.05061
->>> Total wall time:  0.14700000s, and total CPU time :  1.27716160s
+>>> Total wall time:  0.14900000s, and total CPU time :  1.28889465s
 
-########## END ITERATION NO.   9 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.   9 ##########   Tue Dec 22 15:40:07 2026
 
-It.    9    -2704.514875850      2.07D-06  2.38D-04  6.90D-04   DIIS   8    0.14700000s   LL SL          Tue Dec 22
+It.    9    -2704.514875850      2.07D-06  2.38D-04  6.90D-04   DIIS   8    0.14900000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  10 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.  10 ##########   Tue Dec 22 15:40:07 2026
 
    10 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.03%   42.76%    0.01%    0.03%   0.01800000s
-SOfock:SL  1.00D-12    0.12%   52.19%    0.00%    0.37%   0.09400000s
- >>> CPU  time used in SO Fock is   0.95 seconds
- >>> WALL time used in SO Fock is   0.11 seconds
+SOfock:LL  1.00D-12    0.03%   42.77%    0.01%    0.03%   0.01800000s
+SOfock:SL  1.00D-12    0.06%   51.89%    0.00%    0.37%   0.09900000s
+ >>> CPU  time used in SO Fock is   0.98 seconds
+ >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44193  153   0.05060
->>> Total wall time:  0.14600000s, and total CPU time :  1.25522423s
+>>> Total wall time:  0.15600000s, and total CPU time :  1.34773731s
 
-########## END ITERATION NO.  10 ##########   Tue Dec 22 08:57:15 2026
+########## END ITERATION NO.  10 ##########   Tue Dec 22 15:40:07 2026
 
-It.   10    -2704.514876751      9.02D-07 -2.44D-04  3.26D-04   DIIS   9    0.14600000s   LL SL          Tue Dec 22
+It.   10    -2704.514876751      9.02D-07 -2.44D-04  3.26D-04   DIIS   9    0.15600000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  11 ##########   Tue Dec 22 08:57:15 2026
+########## START ITERATION NO.  11 ##########   Tue Dec 22 15:40:07 2026
 
    11 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.11%   44.01%    0.01%    0.04%   0.01800000s
-SOfock:SL  1.00D-12    0.44%   52.62%    0.00%    0.47%   0.09900000s
- >>> CPU  time used in SO Fock is   1.00 seconds
+SOfock:LL  1.00D-12    0.11%   44.33%    0.01%    0.04%   0.01900000s
+SOfock:SL  1.00D-12    0.50%   53.43%    0.00%    0.46%   0.09600000s
+ >>> CPU  time used in SO Fock is   0.97 seconds
  >>> WALL time used in SO Fock is   0.12 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44194  153   0.05060
->>> Total wall time:  0.15200000s, and total CPU time :  1.31549740s
+>>> Total wall time:  0.15200000s, and total CPU time :  1.31534004s
 
-########## END ITERATION NO.  11 ##########   Tue Dec 22 08:57:16 2026
+########## END ITERATION NO.  11 ##########   Tue Dec 22 15:40:07 2026
 
 It.   11    -2704.514877009      2.58D-07  6.10D-05  1.25D-04   DIIS   9    0.15200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  12 ##########   Tue Dec 22 08:57:16 2026
+########## START ITERATION NO.  12 ##########   Tue Dec 22 15:40:07 2026
 
    12 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.03%   46.66%    0.01%    0.04%   0.01800000s
-SOfock:SL  1.00D-12    0.18%   56.64%    0.00%    0.49%   0.09300000s
- >>> CPU  time used in SO Fock is   0.94 seconds
+SOfock:LL  1.00D-12    0.04%   46.58%    0.01%    0.04%   0.01600000s
+SOfock:SL  1.00D-12    0.09%   55.70%    0.00%    0.50%   0.09000000s
+ >>> CPU  time used in SO Fock is   0.91 seconds
  >>> WALL time used in SO Fock is   0.11 seconds
 E_HOMO...E_LUMO, symmetry 1:                                152  -0.44194  153   0.05060
->>> Total wall time:  0.14900000s, and total CPU time :  1.29266930s
+>>> Total wall time:  0.14300000s, and total CPU time :  1.24560547s
 
-########## END ITERATION NO.  12 ##########   Tue Dec 22 08:57:16 2026
+########## END ITERATION NO.  12 ##########   Tue Dec 22 15:40:08 2026
 
-It.   12    -2704.514877035      2.51D-08  2.12D-05  2.25D-05   DIIS   9    0.14900000s   LL SL          Tue Dec 22
+It.   12    -2704.514877035      2.51D-08  2.12D-05  2.25D-05   DIIS   9    0.14300000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  13 ##########   Tue Dec 22 08:57:16 2026
+########## START ITERATION NO.  13 ##########   Tue Dec 22 15:40:08 2026
 
    13 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    0.42%   53.45%    0.00%    0.02%   0.01800000s
-SOfock:SL  1.00D-12    1.25%   61.69%    0.00%    0.79%   0.08800000s
- >>> CPU  time used in SO Fock is   0.90 seconds
- >>> WALL time used in SO Fock is   0.11 seconds
->>> Total wall time:  0.13100000s, and total CPU time :  1.14936829s
+SOfock:LL  1.00D-12    0.54%   53.41%    0.00%    0.02%   0.01700000s
+SOfock:SL  1.00D-12    1.41%   62.19%    0.00%    0.77%   0.09600000s
+ >>> CPU  time used in SO Fock is   0.95 seconds
+ >>> WALL time used in SO Fock is   0.12 seconds
+>>> Total wall time:  0.13800000s, and total CPU time :  1.20028687s
 
-########## END ITERATION NO.  13 ##########   Tue Dec 22 08:57:16 2026
+########## END ITERATION NO.  13 ##########   Tue Dec 22 15:40:08 2026
 
-It.   13    -2704.514877035      3.32D-10 -5.86D-06  5.67D-06   DIIS   9    0.13100000s   LL SL          Tue Dec 22
+It.   13    -2704.514877035      3.35D-10 -5.86D-06  5.67D-06   DIIS   9    0.13800000s   LL SL          Tue Dec 22
 
 
                                    SCF - CYCLE
@@ -1078,24 +1078,24 @@ It.   13    -2704.514877035      3.32D-10 -5.86D-06  5.67D-06   DIIS   9    0.13
 --------------------------------------------------------------------------------------------------------------------------------
            Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
 --------------------------------------------------------------------------------------------------------------------------------
-It.    1    -1483.797558211      0.00D+00  0.00D+00  0.00D+00               0.91394210s   Atom. scrpot   Tue Dec 22
-It.    2    -2704.362509685      1.22D+03  3.28D+01  4.57D+00               0.26100000s   LL SL          Tue Dec 22
-It.    3    -2704.467147794      1.05D-01 -1.01D+00  7.10D-01   DIIS   2    0.15100000s   LL SL          Tue Dec 22
-It.    4    -2704.492678029      2.55D-02  6.49D-01  4.77D-01   DIIS   3    0.14900000s   LL SL          Tue Dec 22
-It.    5    -2704.514751362      2.21D-02 -2.83D-01  2.16D-02   DIIS   4    0.15100000s   LL SL          Tue Dec 22
-It.    6    -2704.514850483      9.91D-05  7.59D-03  9.52D-03   DIIS   5    0.15000000s   LL SL          Tue Dec 22
-It.    7    -2704.514868288      1.78D-05 -1.78D-03  2.62D-03   DIIS   6    0.15300000s   LL SL          Tue Dec 22
-It.    8    -2704.514873785      5.50D-06 -4.87D-04  1.17D-03   DIIS   7    0.15000000s   LL SL          Tue Dec 22
-It.    9    -2704.514875850      2.07D-06  2.38D-04  6.90D-04   DIIS   8    0.14700000s   LL SL          Tue Dec 22
-It.   10    -2704.514876751      9.02D-07 -2.44D-04  3.26D-04   DIIS   9    0.14600000s   LL SL          Tue Dec 22
+It.    1    -1483.797558211      0.00D+00  0.00D+00  0.00D+00               0.92542887s   Atom. scrpot   Tue Dec 22
+It.    2    -2704.362509685      1.22D+03  3.28D+01  4.57D+00               0.27000000s   LL SL          Tue Dec 22
+It.    3    -2704.467147794      1.05D-01 -1.01D+00  7.10D-01   DIIS   2    0.15400000s   LL SL          Tue Dec 22
+It.    4    -2704.492678029      2.55D-02  6.49D-01  4.77D-01   DIIS   3    0.15600000s   LL SL          Tue Dec 22
+It.    5    -2704.514751362      2.21D-02 -2.83D-01  2.16D-02   DIIS   4    0.15200000s   LL SL          Tue Dec 22
+It.    6    -2704.514850483      9.91D-05  7.59D-03  9.52D-03   DIIS   5    0.15200000s   LL SL          Tue Dec 22
+It.    7    -2704.514868288      1.78D-05 -1.78D-03  2.62D-03   DIIS   6    0.15100000s   LL SL          Tue Dec 22
+It.    8    -2704.514873785      5.50D-06 -4.87D-04  1.17D-03   DIIS   7    0.15600000s   LL SL          Tue Dec 22
+It.    9    -2704.514875850      2.07D-06  2.38D-04  6.90D-04   DIIS   8    0.14900000s   LL SL          Tue Dec 22
+It.   10    -2704.514876751      9.02D-07 -2.44D-04  3.26D-04   DIIS   9    0.15600000s   LL SL          Tue Dec 22
 It.   11    -2704.514877009      2.58D-07  6.10D-05  1.25D-04   DIIS   9    0.15200000s   LL SL          Tue Dec 22
-It.   12    -2704.514877035      2.51D-08  2.12D-05  2.25D-05   DIIS   9    0.14900000s   LL SL          Tue Dec 22
-It.   13    -2704.514877035      3.32D-10 -5.86D-06  5.67D-06   DIIS   9    0.13100000s   LL SL          Tue Dec 22
+It.   12    -2704.514877035      2.51D-08  2.12D-05  2.25D-05   DIIS   9    0.14300000s   LL SL          Tue Dec 22
+It.   13    -2704.514877035      3.35D-10 -5.86D-06  5.67D-06   DIIS   9    0.13800000s   LL SL          Tue Dec 22
 --------------------------------------------------------------------------------------------------------------------------------
 * Convergence after   13 iterations.
 * Average elapsed time per iteration: 
-      No 2-ints    :    0.11300000s
-      LL SL        :    0.15750000s
+      No 2-ints    :    0.11400000s
+      LL SL        :    0.16075000s
 
 
                                    TOTAL ENERGY
@@ -1103,14 +1103,14 @@ It.   13    -2704.514877035      3.32D-10 -5.86D-06  5.67D-06   DIIS   9    0.13
 
    Charge of molecule : 0
 
-   Electronic energy                        :    -2801.7180583855975
+   Electronic energy                        :    -2801.7180583855979
 
    Other contributions to the total energy
    Nuclear repulsion energy                 :       97.2031256703041
    SS Coulombic correction                  :        0.0000556804190
 
    Sum of all contributions to the energy
-   Total energy                             :    -2704.5148770348742
+   Total energy                             :    -2704.5148770348746
 
 
                                    Eigenvalues
@@ -1120,32 +1120,32 @@ It.   13    -2704.514877035      3.32D-10 -5.86D-06  5.67D-06   DIIS   9    0.13
 * Fermion symmetry E1 
   * Closed shell, f = 1.0000
    -498.5742038465  ( 2)       -67.1698256050  ( 2)       -60.2396986371  ( 2)       -58.4793353722  ( 2)       -58.4776618867  ( 2)
-    -26.3525810026  ( 2)       -10.2440764060  ( 2)        -7.7730866009  ( 2)        -7.5110275382  ( 2)        -7.5022276608  ( 2)
-     -3.2336504059  ( 2)        -3.2172641886  ( 2)        -3.1915084543  ( 2)        -3.1820361384  ( 2)        -3.1690487245  ( 2)
-     -1.6188568267  ( 2)        -1.0582333581  ( 2)        -0.7005845031  ( 2)        -0.6976369623  ( 2)        -0.6718456068  ( 2)
+    -26.3525810026  ( 2)       -10.2440764060  ( 2)        -7.7730866009  ( 2)        -7.5110275382  ( 2)        -7.5022276609  ( 2)
+     -3.2336504059  ( 2)        -3.2172641887  ( 2)        -3.1915084543  ( 2)        -3.1820361384  ( 2)        -3.1690487245  ( 2)
+     -1.6188568267  ( 2)        -1.0582333582  ( 2)        -0.7005845031  ( 2)        -0.6976369623  ( 2)        -0.6718456068  ( 2)
      -0.4557643625  ( 2)        -0.4419418354  ( 2)
   * Virtual eigenvalues, f = 0.0000
-      0.0505958630  ( 2)         0.6101396974  ( 2)         0.6473540646  ( 2)         0.6620715485  ( 2)         0.6630143801  ( 2)
+      0.0505958630  ( 2)         0.6101396974  ( 2)         0.6473540645  ( 2)         0.6620715485  ( 2)         0.6630143801  ( 2)
       0.7041521992  ( 2)         0.7183450514  ( 2)         0.7372173607  ( 2)         0.7664022078  ( 2)         0.7695328715  ( 2)
       0.9010492172  ( 2)         0.9034599007  ( 2)         1.0524080945  ( 2)         1.4951244210  ( 2)         3.2321679608  ( 2)
       3.2344851398  ( 2)         3.2635666944  ( 2)         3.8176364805  ( 2)         3.8202532625  ( 2)         3.9036167004  ( 2)
       3.9046725785  ( 2)         3.9529082997  ( 2)         4.1188236645  ( 2)         4.1349137175  ( 2)         4.2465368694  ( 2)
       4.2528576797  ( 2)         4.2805905562  ( 2)         4.3628664244  ( 2)         4.3629660865  ( 2)         4.3907393752  ( 2)
-      4.3909740292  ( 2)         4.3927818062  ( 2)         4.3940107955  ( 2)         4.7009642970  ( 2)         6.0242936949  ( 2)
-      6.1532626481  ( 2)         6.1639824965  ( 2)         6.4094616191  ( 2)         8.5233621756  ( 2)        11.6311886368  ( 2)
-     11.6390519397  ( 2)        11.7638045109  ( 2)        15.2543543879  ( 2)        15.2918895470  ( 2)        15.3108206190  ( 2)
+      4.3909740292  ( 2)         4.3927818062  ( 2)         4.3940107954  ( 2)         4.7009642970  ( 2)         6.0242936948  ( 2)
+      6.1532626481  ( 2)         6.1639824964  ( 2)         6.4094616191  ( 2)         8.5233621756  ( 2)        11.6311886368  ( 2)
+     11.6390519397  ( 2)        11.7638045109  ( 2)        15.2543543879  ( 2)        15.2918895469  ( 2)        15.3108206190  ( 2)
      15.3298065964  ( 2)        15.4563796427  ( 2)        17.0908730758  ( 2)        17.0933472317  ( 2)        17.1033943747  ( 2)
-     17.1065197362  ( 2)        17.1161556931  ( 2)        17.1262123425  ( 2)        17.1596101603  ( 2)        28.0318108340  ( 2)
+     17.1065197362  ( 2)        17.1161556931  ( 2)        17.1262123425  ( 2)        17.1596101603  ( 2)        28.0318108341  ( 2)
      29.1945727969  ( 2)        29.7857989743  ( 2)        29.8584149333  ( 2)        42.8158845649  ( 2)        42.8582038765  ( 2)
      42.9303458516  ( 2)        48.6800788240  ( 2)        48.7246627034  ( 2)        48.8763395675  ( 2)        48.8903434628  ( 2)
-     48.9682572404  ( 2)        61.7391242232  ( 2)       107.1566742576  ( 2)       109.1634663170  ( 2)       109.2096805650  ( 2)
-    111.1608594034  ( 2)       155.7697083403  ( 2)       155.8079949358  ( 2)       156.5949886570  ( 2)       156.6059610342  ( 2)
-    156.6536374614  ( 2)       193.8703062496  ( 2)       194.4190063795  ( 2)       194.4605323814  ( 2)       321.8808717611  ( 2)
-    349.8239736896  ( 2)       356.5218989935  ( 2)       356.5590481279  ( 2)       399.6663757943  ( 2)       571.7827313383  ( 2)
-    571.8061368081  ( 2)       577.2573837121  ( 2)       577.2638568370  ( 2)       577.2912223759  ( 2)      1106.5960503554  ( 2)
+     48.9682572404  ( 2)        61.7391242232  ( 2)       107.1566742576  ( 2)       109.1634663169  ( 2)       109.2096805650  ( 2)
+    111.1608594034  ( 2)       155.7697083403  ( 2)       155.8079949357  ( 2)       156.5949886569  ( 2)       156.6059610342  ( 2)
+    156.6536374614  ( 2)       193.8703062497  ( 2)       194.4190063796  ( 2)       194.4605323814  ( 2)       321.8808717611  ( 2)
+    349.8239736896  ( 2)       356.5218989935  ( 2)       356.5590481278  ( 2)       399.6663757943  ( 2)       571.7827313383  ( 2)
+    571.8061368081  ( 2)       577.2573837121  ( 2)       577.2638568369  ( 2)       577.2912223759  ( 2)      1106.5960503555  ( 2)
    1132.6304337128  ( 2)      1132.6578330592  ( 2)      1215.2249421325  ( 2)      1448.8351982655  ( 2)      3631.9265448075  ( 2)
-   3724.0641934794  ( 2)      3755.2728752308  ( 2)      3755.2907562203  ( 2)      5597.9868419386  ( 2)     10132.4574464656  ( 2)
-  13339.2353307757  ( 2)     14156.0235259836  ( 4)     23519.7426923668  ( 2)     25265.7861374214  ( 2)     60068.7026331700  ( 2)
+   3724.0641934793  ( 2)      3755.2728752308  ( 2)      3755.2907562203  ( 2)      5597.9868419387  ( 2)     10132.4574464656  ( 2)
+  13339.2353307757  ( 2)     14156.0235259836  ( 4)     23519.7426923668  ( 2)     25265.7861374213  ( 2)     60068.7026331700  ( 2)
  146062.3206881455  ( 2)    413484.5346206980  ( 2)
 * HOMO - LUMO gap:
 
@@ -1212,1152 +1212,1152 @@ set in input:         2
   batch    sent    received released         Time
  [  28]   [  25]   [  25]   [   7]
 ----------------------------------------------------------
-     1        1        0        0     Tue Dec 22 08:57:16
-     1        2        0        0     Tue Dec 22 08:57:16
-     1        3        0        0     Tue Dec 22 08:57:16
-     1        4        0        0     Tue Dec 22 08:57:16
-     1        5        0        0     Tue Dec 22 08:57:16
-     1        6        0        0     Tue Dec 22 08:57:16
-     1        7        0        0     Tue Dec 22 08:57:16
-     1        8        0        0     Tue Dec 22 08:57:16
-     1        9        0        0     Tue Dec 22 08:57:16
-     1       10        0        0     Tue Dec 22 08:57:16
-     1       11        0        0     Tue Dec 22 08:57:16
-     1       12        0        0     Tue Dec 22 08:57:16
-     1       13        0        0     Tue Dec 22 08:57:17
-     1       14        0        0     Tue Dec 22 08:57:17
-     1       15        0        0     Tue Dec 22 08:57:17
-     1       16        0        0     Tue Dec 22 08:57:17
-     1       17        0        0     Tue Dec 22 08:57:17
-     1       18        0        0     Tue Dec 22 08:57:17
-     1       19        0        0     Tue Dec 22 08:57:17
-     1       20        0        0     Tue Dec 22 08:57:17
-     1       21        0        0     Tue Dec 22 08:57:17
-     1       22        0        0     Tue Dec 22 08:57:17
-     1       23        0        0     Tue Dec 22 08:57:17
-     1       24        0        0     Tue Dec 22 08:57:17
-     1       25        0        0     Tue Dec 22 08:57:17
-     1       25        0        1     Tue Dec 22 08:57:17
-     1       25        4        1     Tue Dec 22 08:57:17
-     1       25        4        2     Tue Dec 22 08:57:17
-     1       25        4        3     Tue Dec 22 08:57:17
-     1       25        8        3     Tue Dec 22 08:57:17
-     1       25       10        3     Tue Dec 22 08:57:17
-     1       25       10        4     Tue Dec 22 08:57:17
-     1       25       16        4     Tue Dec 22 08:57:17
-     1       25       16        5     Tue Dec 22 08:57:17
-     1       25       19        5     Tue Dec 22 08:57:17
-     1       25       19        6     Tue Dec 22 08:57:17
-     1       25       22        6     Tue Dec 22 08:57:17
-     1       25       22        7     Tue Dec 22 08:57:17
-     1       25       25        7     Tue Dec 22 08:57:17
+     1        1        0        0     Tue Dec 22 15:40:08
+     1        2        0        0     Tue Dec 22 15:40:08
+     1        3        0        0     Tue Dec 22 15:40:08
+     1        4        0        0     Tue Dec 22 15:40:08
+     1        5        0        0     Tue Dec 22 15:40:08
+     1        6        0        0     Tue Dec 22 15:40:08
+     1        7        0        0     Tue Dec 22 15:40:08
+     1        8        0        0     Tue Dec 22 15:40:08
+     1        9        0        0     Tue Dec 22 15:40:08
+     1       10        0        0     Tue Dec 22 15:40:08
+     1       11        0        0     Tue Dec 22 15:40:08
+     1       12        0        0     Tue Dec 22 15:40:08
+     1       13        0        0     Tue Dec 22 15:40:08
+     1       14        0        0     Tue Dec 22 15:40:08
+     1       15        0        0     Tue Dec 22 15:40:08
+     1       16        0        0     Tue Dec 22 15:40:08
+     1       17        0        0     Tue Dec 22 15:40:08
+     1       18        0        0     Tue Dec 22 15:40:08
+     1       19        0        0     Tue Dec 22 15:40:08
+     1       20        0        0     Tue Dec 22 15:40:08
+     1       21        0        0     Tue Dec 22 15:40:08
+     1       22        0        0     Tue Dec 22 15:40:08
+     1       23        0        0     Tue Dec 22 15:40:08
+     1       24        0        0     Tue Dec 22 15:40:08
+     1       25        0        0     Tue Dec 22 15:40:09
+     1       25        0        1     Tue Dec 22 15:40:09
+     1       25        3        1     Tue Dec 22 15:40:09
+     1       25        3        2     Tue Dec 22 15:40:09
+     1       25        3        3     Tue Dec 22 15:40:09
+     1       25        3        4     Tue Dec 22 15:40:09
+     1       25        6        4     Tue Dec 22 15:40:09
+     1       25       10        4     Tue Dec 22 15:40:09
+     1       25       16        4     Tue Dec 22 15:40:09
+     1       25       16        5     Tue Dec 22 15:40:09
+     1       25       19        5     Tue Dec 22 15:40:09
+     1       25       19        6     Tue Dec 22 15:40:09
+     1       25       22        6     Tue Dec 22 15:40:09
+     1       25       22        7     Tue Dec 22 15:40:09
+     1       25       25        7     Tue Dec 22 15:40:09
 ----------------------------------------------------------
  After2 CONMP2...
-     2        1        0        0     Tue Dec 22 08:57:17
-     2        2        0        0     Tue Dec 22 08:57:17
-     2        3        0        0     Tue Dec 22 08:57:17
-     2        4        0        0     Tue Dec 22 08:57:17
-     2        5        0        0     Tue Dec 22 08:57:17
-     2        6        0        0     Tue Dec 22 08:57:17
-     2        7        0        0     Tue Dec 22 08:57:17
-     2        8        0        0     Tue Dec 22 08:57:17
-     2        9        0        0     Tue Dec 22 08:57:17
-     2       10        0        0     Tue Dec 22 08:57:17
-     2       11        0        0     Tue Dec 22 08:57:17
-     2       12        0        0     Tue Dec 22 08:57:17
-     2       13        0        0     Tue Dec 22 08:57:17
-     2       14        0        0     Tue Dec 22 08:57:17
-     2       15        0        0     Tue Dec 22 08:57:17
-     2       16        0        0     Tue Dec 22 08:57:17
-     2       17        0        0     Tue Dec 22 08:57:17
-     2       18        0        0     Tue Dec 22 08:57:18
-     2       19        0        0     Tue Dec 22 08:57:18
-     2       20        0        0     Tue Dec 22 08:57:18
-     2       21        0        0     Tue Dec 22 08:57:18
-     2       22        0        0     Tue Dec 22 08:57:18
-     2       23        0        0     Tue Dec 22 08:57:18
-     2       24        0        0     Tue Dec 22 08:57:18
-     2       25        0        0     Tue Dec 22 08:57:18
-     2       25        0        1     Tue Dec 22 08:57:18
-     2       25        7        1     Tue Dec 22 08:57:18
-     2       25        7        2     Tue Dec 22 08:57:18
-     2       25       10        2     Tue Dec 22 08:57:18
-     2       25       10        3     Tue Dec 22 08:57:18
-     2       25       14        3     Tue Dec 22 08:57:18
-     2       25       14        4     Tue Dec 22 08:57:18
-     2       25       16        4     Tue Dec 22 08:57:18
-     2       25       16        5     Tue Dec 22 08:57:18
-     2       25       19        5     Tue Dec 22 08:57:18
-     2       25       19        6     Tue Dec 22 08:57:18
-     2       25       19        7     Tue Dec 22 08:57:18
-     2       25       22        7     Tue Dec 22 08:57:18
-     2       25       25        7     Tue Dec 22 08:57:18
+     2        1        0        0     Tue Dec 22 15:40:09
+     2        2        0        0     Tue Dec 22 15:40:09
+     2        3        0        0     Tue Dec 22 15:40:09
+     2        4        0        0     Tue Dec 22 15:40:09
+     2        5        0        0     Tue Dec 22 15:40:09
+     2        6        0        0     Tue Dec 22 15:40:09
+     2        7        0        0     Tue Dec 22 15:40:09
+     2        8        0        0     Tue Dec 22 15:40:09
+     2        9        0        0     Tue Dec 22 15:40:09
+     2       10        0        0     Tue Dec 22 15:40:09
+     2       11        0        0     Tue Dec 22 15:40:09
+     2       12        0        0     Tue Dec 22 15:40:09
+     2       13        0        0     Tue Dec 22 15:40:09
+     2       14        0        0     Tue Dec 22 15:40:09
+     2       15        0        0     Tue Dec 22 15:40:09
+     2       16        0        0     Tue Dec 22 15:40:09
+     2       17        0        0     Tue Dec 22 15:40:09
+     2       18        0        0     Tue Dec 22 15:40:09
+     2       19        0        0     Tue Dec 22 15:40:09
+     2       20        0        0     Tue Dec 22 15:40:09
+     2       21        0        0     Tue Dec 22 15:40:09
+     2       22        0        0     Tue Dec 22 15:40:09
+     2       23        0        0     Tue Dec 22 15:40:09
+     2       24        0        0     Tue Dec 22 15:40:09
+     2       25        0        0     Tue Dec 22 15:40:09
+     2       25        0        1     Tue Dec 22 15:40:09
+     2       25        7        1     Tue Dec 22 15:40:09
+     2       25        7        2     Tue Dec 22 15:40:09
+     2       25        7        3     Tue Dec 22 15:40:09
+     2       25        7        4     Tue Dec 22 15:40:09
+     2       25       10        4     Tue Dec 22 15:40:09
+     2       25       14        4     Tue Dec 22 15:40:09
+     2       25       18        4     Tue Dec 22 15:40:09
+     2       25       18        5     Tue Dec 22 15:40:09
+     2       25       20        5     Tue Dec 22 15:40:09
+     2       25       20        6     Tue Dec 22 15:40:09
+     2       25       23        6     Tue Dec 22 15:40:09
+     2       25       23        7     Tue Dec 22 15:40:09
+     2       25       25        7     Tue Dec 22 15:40:09
 ----------------------------------------------------------
  After2 CONMP2...
-     3        1        0        0     Tue Dec 22 08:57:18
-     3        2        0        0     Tue Dec 22 08:57:18
-     3        3        0        0     Tue Dec 22 08:57:18
-     3        4        0        0     Tue Dec 22 08:57:18
-     3        5        0        0     Tue Dec 22 08:57:18
-     3        6        0        0     Tue Dec 22 08:57:18
-     3        7        0        0     Tue Dec 22 08:57:18
-     3        8        0        0     Tue Dec 22 08:57:18
-     3        9        0        0     Tue Dec 22 08:57:18
-     3       10        0        0     Tue Dec 22 08:57:18
-     3       11        0        0     Tue Dec 22 08:57:18
-     3       12        0        0     Tue Dec 22 08:57:18
-     3       13        0        0     Tue Dec 22 08:57:18
-     3       14        0        0     Tue Dec 22 08:57:18
-     3       15        0        0     Tue Dec 22 08:57:18
-     3       16        0        0     Tue Dec 22 08:57:18
-     3       17        0        0     Tue Dec 22 08:57:18
-     3       18        0        0     Tue Dec 22 08:57:18
-     3       19        0        0     Tue Dec 22 08:57:18
-     3       20        0        0     Tue Dec 22 08:57:18
-     3       21        0        0     Tue Dec 22 08:57:18
-     3       22        0        0     Tue Dec 22 08:57:18
-     3       23        0        0     Tue Dec 22 08:57:18
-     3       24        0        0     Tue Dec 22 08:57:18
-     3       25        0        0     Tue Dec 22 08:57:18
-     3       25        0        1     Tue Dec 22 08:57:18
-     3       25        7        1     Tue Dec 22 08:57:18
-     3       25        7        2     Tue Dec 22 08:57:18
-     3       25       11        2     Tue Dec 22 08:57:18
-     3       25       11        3     Tue Dec 22 08:57:18
-     3       25       11        4     Tue Dec 22 08:57:18
-     3       25       11        5     Tue Dec 22 08:57:18
-     3       25       14        5     Tue Dec 22 08:57:18
-     3       25       16        5     Tue Dec 22 08:57:18
-     3       25       19        5     Tue Dec 22 08:57:18
-     3       25       19        6     Tue Dec 22 08:57:18
-     3       25       19        7     Tue Dec 22 08:57:18
-     3       25       22        7     Tue Dec 22 08:57:18
-     3       25       25        7     Tue Dec 22 08:57:18
+     3        1        0        0     Tue Dec 22 15:40:09
+     3        2        0        0     Tue Dec 22 15:40:09
+     3        3        0        0     Tue Dec 22 15:40:09
+     3        4        0        0     Tue Dec 22 15:40:09
+     3        5        0        0     Tue Dec 22 15:40:09
+     3        6        0        0     Tue Dec 22 15:40:09
+     3        7        0        0     Tue Dec 22 15:40:09
+     3        8        0        0     Tue Dec 22 15:40:10
+     3        9        0        0     Tue Dec 22 15:40:10
+     3       10        0        0     Tue Dec 22 15:40:10
+     3       11        0        0     Tue Dec 22 15:40:10
+     3       12        0        0     Tue Dec 22 15:40:10
+     3       13        0        0     Tue Dec 22 15:40:10
+     3       14        0        0     Tue Dec 22 15:40:10
+     3       15        0        0     Tue Dec 22 15:40:10
+     3       16        0        0     Tue Dec 22 15:40:10
+     3       17        0        0     Tue Dec 22 15:40:10
+     3       18        0        0     Tue Dec 22 15:40:10
+     3       19        0        0     Tue Dec 22 15:40:10
+     3       20        0        0     Tue Dec 22 15:40:10
+     3       21        0        0     Tue Dec 22 15:40:10
+     3       22        0        0     Tue Dec 22 15:40:10
+     3       23        0        0     Tue Dec 22 15:40:10
+     3       24        0        0     Tue Dec 22 15:40:10
+     3       25        0        0     Tue Dec 22 15:40:10
+     3       25        0        1     Tue Dec 22 15:40:10
+     3       25        7        1     Tue Dec 22 15:40:10
+     3       25        7        2     Tue Dec 22 15:40:10
+     3       25       10        2     Tue Dec 22 15:40:10
+     3       25       10        3     Tue Dec 22 15:40:10
+     3       25       10        4     Tue Dec 22 15:40:10
+     3       25       14        4     Tue Dec 22 15:40:10
+     3       25       17        4     Tue Dec 22 15:40:10
+     3       25       17        5     Tue Dec 22 15:40:10
+     3       25       19        5     Tue Dec 22 15:40:10
+     3       25       19        6     Tue Dec 22 15:40:10
+     3       25       22        6     Tue Dec 22 15:40:10
+     3       25       22        7     Tue Dec 22 15:40:10
+     3       25       25        7     Tue Dec 22 15:40:10
 ----------------------------------------------------------
  After2 CONMP2...
-     4        1        0        0     Tue Dec 22 08:57:18
-     4        2        0        0     Tue Dec 22 08:57:18
-     4        3        0        0     Tue Dec 22 08:57:18
-     4        4        0        0     Tue Dec 22 08:57:18
-     4        5        0        0     Tue Dec 22 08:57:18
-     4        6        0        0     Tue Dec 22 08:57:18
-     4        7        0        0     Tue Dec 22 08:57:18
-     4        8        0        0     Tue Dec 22 08:57:19
-     4        9        0        0     Tue Dec 22 08:57:19
-     4       10        0        0     Tue Dec 22 08:57:19
-     4       11        0        0     Tue Dec 22 08:57:19
-     4       12        0        0     Tue Dec 22 08:57:19
-     4       13        0        0     Tue Dec 22 08:57:19
-     4       14        0        0     Tue Dec 22 08:57:19
-     4       15        0        0     Tue Dec 22 08:57:19
-     4       16        0        0     Tue Dec 22 08:57:19
-     4       17        0        0     Tue Dec 22 08:57:19
-     4       18        0        0     Tue Dec 22 08:57:19
-     4       19        0        0     Tue Dec 22 08:57:19
-     4       20        0        0     Tue Dec 22 08:57:19
-     4       21        0        0     Tue Dec 22 08:57:19
-     4       22        0        0     Tue Dec 22 08:57:19
-     4       23        0        0     Tue Dec 22 08:57:19
-     4       24        0        0     Tue Dec 22 08:57:19
-     4       25        0        0     Tue Dec 22 08:57:19
-     4       25        0        1     Tue Dec 22 08:57:19
-     4       25        7        1     Tue Dec 22 08:57:19
-     4       25        7        2     Tue Dec 22 08:57:19
-     4       25       11        2     Tue Dec 22 08:57:19
-     4       25       11        3     Tue Dec 22 08:57:19
-     4       25       11        4     Tue Dec 22 08:57:19
-     4       25       14        4     Tue Dec 22 08:57:19
-     4       25       14        5     Tue Dec 22 08:57:19
-     4       25       17        5     Tue Dec 22 08:57:19
-     4       25       19        5     Tue Dec 22 08:57:19
-     4       25       19        6     Tue Dec 22 08:57:19
-     4       25       23        6     Tue Dec 22 08:57:19
-     4       25       23        7     Tue Dec 22 08:57:19
-     4       25       25        7     Tue Dec 22 08:57:19
+     4        1        0        0     Tue Dec 22 15:40:10
+     4        2        0        0     Tue Dec 22 15:40:10
+     4        3        0        0     Tue Dec 22 15:40:10
+     4        4        0        0     Tue Dec 22 15:40:10
+     4        5        0        0     Tue Dec 22 15:40:10
+     4        6        0        0     Tue Dec 22 15:40:10
+     4        7        0        0     Tue Dec 22 15:40:10
+     4        8        0        0     Tue Dec 22 15:40:11
+     4        9        0        0     Tue Dec 22 15:40:11
+     4       10        0        0     Tue Dec 22 15:40:11
+     4       11        0        0     Tue Dec 22 15:40:11
+     4       12        0        0     Tue Dec 22 15:40:11
+     4       13        0        0     Tue Dec 22 15:40:11
+     4       14        0        0     Tue Dec 22 15:40:11
+     4       15        0        0     Tue Dec 22 15:40:11
+     4       16        0        0     Tue Dec 22 15:40:11
+     4       17        0        0     Tue Dec 22 15:40:11
+     4       18        0        0     Tue Dec 22 15:40:11
+     4       19        0        0     Tue Dec 22 15:40:11
+     4       20        0        0     Tue Dec 22 15:40:11
+     4       21        0        0     Tue Dec 22 15:40:11
+     4       22        0        0     Tue Dec 22 15:40:11
+     4       23        0        0     Tue Dec 22 15:40:11
+     4       24        0        0     Tue Dec 22 15:40:11
+     4       25        0        0     Tue Dec 22 15:40:11
+     4       25        0        1     Tue Dec 22 15:40:11
+     4       25        7        1     Tue Dec 22 15:40:11
+     4       25        7        2     Tue Dec 22 15:40:11
+     4       25       10        2     Tue Dec 22 15:40:11
+     4       25       10        3     Tue Dec 22 15:40:11
+     4       25       10        4     Tue Dec 22 15:40:11
+     4       25       14        4     Tue Dec 22 15:40:11
+     4       25       17        4     Tue Dec 22 15:40:11
+     4       25       17        5     Tue Dec 22 15:40:11
+     4       25       19        5     Tue Dec 22 15:40:11
+     4       25       19        6     Tue Dec 22 15:40:11
+     4       25       22        6     Tue Dec 22 15:40:11
+     4       25       22        7     Tue Dec 22 15:40:11
+     4       25       25        7     Tue Dec 22 15:40:11
 ----------------------------------------------------------
  After2 CONMP2...
-     5        1        0        0     Tue Dec 22 08:57:19
-     5        2        0        0     Tue Dec 22 08:57:19
-     5        3        0        0     Tue Dec 22 08:57:19
-     5        4        0        0     Tue Dec 22 08:57:19
-     5        5        0        0     Tue Dec 22 08:57:19
-     5        6        0        0     Tue Dec 22 08:57:19
-     5        7        0        0     Tue Dec 22 08:57:19
-     5        8        0        0     Tue Dec 22 08:57:20
-     5        9        0        0     Tue Dec 22 08:57:20
-     5       10        0        0     Tue Dec 22 08:57:20
-     5       11        0        0     Tue Dec 22 08:57:20
-     5       12        0        0     Tue Dec 22 08:57:20
-     5       13        0        0     Tue Dec 22 08:57:20
-     5       14        0        0     Tue Dec 22 08:57:20
-     5       15        0        0     Tue Dec 22 08:57:20
-     5       16        0        0     Tue Dec 22 08:57:20
-     5       17        0        0     Tue Dec 22 08:57:20
-     5       18        0        0     Tue Dec 22 08:57:20
-     5       19        0        0     Tue Dec 22 08:57:20
-     5       20        0        0     Tue Dec 22 08:57:20
-     5       21        0        0     Tue Dec 22 08:57:20
-     5       22        0        0     Tue Dec 22 08:57:20
-     5       23        0        0     Tue Dec 22 08:57:20
-     5       24        0        0     Tue Dec 22 08:57:20
-     5       25        0        0     Tue Dec 22 08:57:20
-     5       25        0        1     Tue Dec 22 08:57:20
-     5       25        0        2     Tue Dec 22 08:57:20
-     5       25        0        3     Tue Dec 22 08:57:20
-     5       25        2        3     Tue Dec 22 08:57:20
-     5       25        6        3     Tue Dec 22 08:57:20
-     5       25        6        4     Tue Dec 22 08:57:20
-     5       25       10        4     Tue Dec 22 08:57:20
-     5       25       14        4     Tue Dec 22 08:57:20
-     5       25       14        5     Tue Dec 22 08:57:20
-     5       25       20        5     Tue Dec 22 08:57:20
-     5       25       20        6     Tue Dec 22 08:57:20
-     5       25       23        6     Tue Dec 22 08:57:20
-     5       25       23        7     Tue Dec 22 08:57:20
-     5       25       25        7     Tue Dec 22 08:57:20
+     5        1        0        0     Tue Dec 22 15:40:11
+     5        2        0        0     Tue Dec 22 15:40:11
+     5        3        0        0     Tue Dec 22 15:40:11
+     5        4        0        0     Tue Dec 22 15:40:11
+     5        5        0        0     Tue Dec 22 15:40:11
+     5        6        0        0     Tue Dec 22 15:40:11
+     5        7        0        0     Tue Dec 22 15:40:11
+     5        8        0        0     Tue Dec 22 15:40:11
+     5        9        0        0     Tue Dec 22 15:40:12
+     5       10        0        0     Tue Dec 22 15:40:12
+     5       11        0        0     Tue Dec 22 15:40:12
+     5       12        0        0     Tue Dec 22 15:40:12
+     5       13        0        0     Tue Dec 22 15:40:12
+     5       14        0        0     Tue Dec 22 15:40:12
+     5       15        0        0     Tue Dec 22 15:40:12
+     5       16        0        0     Tue Dec 22 15:40:12
+     5       17        0        0     Tue Dec 22 15:40:12
+     5       18        0        0     Tue Dec 22 15:40:12
+     5       19        0        0     Tue Dec 22 15:40:12
+     5       20        0        0     Tue Dec 22 15:40:12
+     5       21        0        0     Tue Dec 22 15:40:12
+     5       22        0        0     Tue Dec 22 15:40:12
+     5       23        0        0     Tue Dec 22 15:40:12
+     5       24        0        0     Tue Dec 22 15:40:12
+     5       25        0        0     Tue Dec 22 15:40:12
+     5       25        0        1     Tue Dec 22 15:40:12
+     5       25        3        1     Tue Dec 22 15:40:12
+     5       25        3        2     Tue Dec 22 15:40:12
+     5       25        3        3     Tue Dec 22 15:40:12
+     5       25        7        3     Tue Dec 22 15:40:12
+     5       25       10        3     Tue Dec 22 15:40:12
+     5       25       10        4     Tue Dec 22 15:40:12
+     5       25       14        4     Tue Dec 22 15:40:12
+     5       25       14        5     Tue Dec 22 15:40:12
+     5       25       20        5     Tue Dec 22 15:40:12
+     5       25       20        6     Tue Dec 22 15:40:12
+     5       25       20        7     Tue Dec 22 15:40:12
+     5       25       23        7     Tue Dec 22 15:40:12
+     5       25       25        7     Tue Dec 22 15:40:12
 ----------------------------------------------------------
  After2 CONMP2...
-     6        1        0        0     Tue Dec 22 08:57:20
-     6        2        0        0     Tue Dec 22 08:57:20
-     6        3        0        0     Tue Dec 22 08:57:20
-     6        4        0        0     Tue Dec 22 08:57:20
-     6        5        0        0     Tue Dec 22 08:57:20
-     6        6        0        0     Tue Dec 22 08:57:20
-     6        7        0        0     Tue Dec 22 08:57:20
-     6        8        0        0     Tue Dec 22 08:57:20
-     6        9        0        0     Tue Dec 22 08:57:21
-     6       10        0        0     Tue Dec 22 08:57:21
-     6       11        0        0     Tue Dec 22 08:57:21
-     6       12        0        0     Tue Dec 22 08:57:21
-     6       13        0        0     Tue Dec 22 08:57:21
-     6       14        0        0     Tue Dec 22 08:57:21
-     6       15        0        0     Tue Dec 22 08:57:21
-     6       16        0        0     Tue Dec 22 08:57:21
-     6       17        0        0     Tue Dec 22 08:57:21
-     6       18        0        0     Tue Dec 22 08:57:21
-     6       19        0        0     Tue Dec 22 08:57:21
-     6       20        0        0     Tue Dec 22 08:57:21
-     6       21        0        0     Tue Dec 22 08:57:21
-     6       22        0        0     Tue Dec 22 08:57:21
-     6       23        0        0     Tue Dec 22 08:57:21
-     6       24        0        0     Tue Dec 22 08:57:21
-     6       25        0        0     Tue Dec 22 08:57:21
-     6       25        0        1     Tue Dec 22 08:57:21
-     6       25        7        1     Tue Dec 22 08:57:21
-     6       25        7        2     Tue Dec 22 08:57:21
-     6       25       10        2     Tue Dec 22 08:57:21
-     6       25       10        3     Tue Dec 22 08:57:21
-     6       25       10        4     Tue Dec 22 08:57:21
-     6       25       13        4     Tue Dec 22 08:57:21
-     6       25       17        4     Tue Dec 22 08:57:21
-     6       25       17        5     Tue Dec 22 08:57:21
-     6       25       19        5     Tue Dec 22 08:57:21
-     6       25       19        6     Tue Dec 22 08:57:21
-     6       25       19        7     Tue Dec 22 08:57:21
-     6       25       22        7     Tue Dec 22 08:57:21
-     6       25       25        7     Tue Dec 22 08:57:21
+     6        1        0        0     Tue Dec 22 15:40:12
+     6        2        0        0     Tue Dec 22 15:40:12
+     6        3        0        0     Tue Dec 22 15:40:12
+     6        4        0        0     Tue Dec 22 15:40:12
+     6        5        0        0     Tue Dec 22 15:40:12
+     6        6        0        0     Tue Dec 22 15:40:12
+     6        7        0        0     Tue Dec 22 15:40:12
+     6        8        0        0     Tue Dec 22 15:40:12
+     6        9        0        0     Tue Dec 22 15:40:12
+     6       10        0        0     Tue Dec 22 15:40:12
+     6       11        0        0     Tue Dec 22 15:40:12
+     6       12        0        0     Tue Dec 22 15:40:13
+     6       13        0        0     Tue Dec 22 15:40:13
+     6       14        0        0     Tue Dec 22 15:40:13
+     6       15        0        0     Tue Dec 22 15:40:13
+     6       16        0        0     Tue Dec 22 15:40:13
+     6       17        0        0     Tue Dec 22 15:40:13
+     6       18        0        0     Tue Dec 22 15:40:13
+     6       19        0        0     Tue Dec 22 15:40:13
+     6       20        0        0     Tue Dec 22 15:40:13
+     6       21        0        0     Tue Dec 22 15:40:13
+     6       22        0        0     Tue Dec 22 15:40:13
+     6       23        0        0     Tue Dec 22 15:40:13
+     6       24        0        0     Tue Dec 22 15:40:13
+     6       25        0        0     Tue Dec 22 15:40:13
+     6       25        0        1     Tue Dec 22 15:40:13
+     6       25        3        1     Tue Dec 22 15:40:13
+     6       25        3        2     Tue Dec 22 15:40:13
+     6       25        6        2     Tue Dec 22 15:40:13
+     6       25        6        3     Tue Dec 22 15:40:13
+     6       25       10        3     Tue Dec 22 15:40:13
+     6       25       10        4     Tue Dec 22 15:40:13
+     6       25       13        4     Tue Dec 22 15:40:13
+     6       25       13        5     Tue Dec 22 15:40:13
+     6       25       19        5     Tue Dec 22 15:40:13
+     6       25       19        6     Tue Dec 22 15:40:13
+     6       25       22        6     Tue Dec 22 15:40:13
+     6       25       22        7     Tue Dec 22 15:40:13
+     6       25       25        7     Tue Dec 22 15:40:13
 ----------------------------------------------------------
  After2 CONMP2...
-     7        1        0        0     Tue Dec 22 08:57:21
-     7        2        0        0     Tue Dec 22 08:57:21
-     7        3        0        0     Tue Dec 22 08:57:21
-     7        4        0        0     Tue Dec 22 08:57:21
-     7        5        0        0     Tue Dec 22 08:57:21
-     7        6        0        0     Tue Dec 22 08:57:21
-     7        7        0        0     Tue Dec 22 08:57:21
-     7        8        0        0     Tue Dec 22 08:57:21
-     7        9        0        0     Tue Dec 22 08:57:21
-     7       10        0        0     Tue Dec 22 08:57:21
-     7       11        0        0     Tue Dec 22 08:57:21
-     7       12        0        0     Tue Dec 22 08:57:22
-     7       13        0        0     Tue Dec 22 08:57:22
-     7       14        0        0     Tue Dec 22 08:57:22
-     7       15        0        0     Tue Dec 22 08:57:22
-     7       16        0        0     Tue Dec 22 08:57:22
-     7       17        0        0     Tue Dec 22 08:57:22
-     7       18        0        0     Tue Dec 22 08:57:22
-     7       19        0        0     Tue Dec 22 08:57:22
-     7       20        0        0     Tue Dec 22 08:57:22
-     7       21        0        0     Tue Dec 22 08:57:22
-     7       22        0        0     Tue Dec 22 08:57:22
-     7       23        0        0     Tue Dec 22 08:57:22
-     7       24        0        0     Tue Dec 22 08:57:22
-     7       25        0        0     Tue Dec 22 08:57:22
-     7       25        0        1     Tue Dec 22 08:57:22
-     7       25        3        1     Tue Dec 22 08:57:22
-     7       25        3        2     Tue Dec 22 08:57:22
-     7       25        7        2     Tue Dec 22 08:57:22
-     7       25        7        3     Tue Dec 22 08:57:22
-     7       25       10        3     Tue Dec 22 08:57:22
-     7       25       10        4     Tue Dec 22 08:57:22
-     7       25       10        5     Tue Dec 22 08:57:22
-     7       25       16        5     Tue Dec 22 08:57:22
-     7       25       19        5     Tue Dec 22 08:57:22
-     7       25       19        6     Tue Dec 22 08:57:22
-     7       25       19        7     Tue Dec 22 08:57:22
-     7       25       22        7     Tue Dec 22 08:57:22
-     7       25       25        7     Tue Dec 22 08:57:22
+     7        1        0        0     Tue Dec 22 15:40:13
+     7        2        0        0     Tue Dec 22 15:40:13
+     7        3        0        0     Tue Dec 22 15:40:13
+     7        4        0        0     Tue Dec 22 15:40:13
+     7        5        0        0     Tue Dec 22 15:40:13
+     7        6        0        0     Tue Dec 22 15:40:13
+     7        7        0        0     Tue Dec 22 15:40:13
+     7        8        0        0     Tue Dec 22 15:40:13
+     7        9        0        0     Tue Dec 22 15:40:13
+     7       10        0        0     Tue Dec 22 15:40:13
+     7       11        0        0     Tue Dec 22 15:40:13
+     7       12        0        0     Tue Dec 22 15:40:13
+     7       13        0        0     Tue Dec 22 15:40:13
+     7       14        0        0     Tue Dec 22 15:40:13
+     7       15        0        0     Tue Dec 22 15:40:13
+     7       16        0        0     Tue Dec 22 15:40:14
+     7       17        0        0     Tue Dec 22 15:40:14
+     7       18        0        0     Tue Dec 22 15:40:14
+     7       19        0        0     Tue Dec 22 15:40:14
+     7       20        0        0     Tue Dec 22 15:40:14
+     7       21        0        0     Tue Dec 22 15:40:14
+     7       22        0        0     Tue Dec 22 15:40:14
+     7       23        0        0     Tue Dec 22 15:40:14
+     7       24        0        0     Tue Dec 22 15:40:14
+     7       25        0        0     Tue Dec 22 15:40:14
+     7       25        0        1     Tue Dec 22 15:40:14
+     7       25        7        1     Tue Dec 22 15:40:14
+     7       25        7        2     Tue Dec 22 15:40:14
+     7       25       10        2     Tue Dec 22 15:40:14
+     7       25       10        3     Tue Dec 22 15:40:14
+     7       25       14        3     Tue Dec 22 15:40:14
+     7       25       14        4     Tue Dec 22 15:40:14
+     7       25       14        5     Tue Dec 22 15:40:14
+     7       25       16        5     Tue Dec 22 15:40:14
+     7       25       19        5     Tue Dec 22 15:40:14
+     7       25       19        6     Tue Dec 22 15:40:14
+     7       25       22        6     Tue Dec 22 15:40:14
+     7       25       22        7     Tue Dec 22 15:40:14
+     7       25       25        7     Tue Dec 22 15:40:14
 ----------------------------------------------------------
  After2 CONMP2...
-     8        1        0        0     Tue Dec 22 08:57:22
-     8        2        0        0     Tue Dec 22 08:57:22
-     8        3        0        0     Tue Dec 22 08:57:22
-     8        4        0        0     Tue Dec 22 08:57:22
-     8        5        0        0     Tue Dec 22 08:57:22
-     8        6        0        0     Tue Dec 22 08:57:22
-     8        7        0        0     Tue Dec 22 08:57:22
-     8        8        0        0     Tue Dec 22 08:57:22
-     8        9        0        0     Tue Dec 22 08:57:22
-     8       10        0        0     Tue Dec 22 08:57:22
-     8       11        0        0     Tue Dec 22 08:57:22
-     8       12        0        0     Tue Dec 22 08:57:22
-     8       13        0        0     Tue Dec 22 08:57:23
-     8       14        0        0     Tue Dec 22 08:57:23
-     8       15        0        0     Tue Dec 22 08:57:23
-     8       16        0        0     Tue Dec 22 08:57:23
-     8       17        0        0     Tue Dec 22 08:57:23
-     8       18        0        0     Tue Dec 22 08:57:23
-     8       19        0        0     Tue Dec 22 08:57:23
-     8       20        0        0     Tue Dec 22 08:57:23
-     8       21        0        0     Tue Dec 22 08:57:23
-     8       22        0        0     Tue Dec 22 08:57:23
-     8       23        0        0     Tue Dec 22 08:57:23
-     8       24        0        0     Tue Dec 22 08:57:23
-     8       25        0        0     Tue Dec 22 08:57:23
-     8       25        0        1     Tue Dec 22 08:57:23
-     8       25        7        1     Tue Dec 22 08:57:23
-     8       25        7        2     Tue Dec 22 08:57:23
-     8       25       10        2     Tue Dec 22 08:57:23
-     8       25       10        3     Tue Dec 22 08:57:23
-     8       25       14        3     Tue Dec 22 08:57:23
-     8       25       14        4     Tue Dec 22 08:57:23
-     8       25       14        5     Tue Dec 22 08:57:23
-     8       25       17        5     Tue Dec 22 08:57:23
-     8       25       19        5     Tue Dec 22 08:57:23
-     8       25       19        6     Tue Dec 22 08:57:23
-     8       25       22        6     Tue Dec 22 08:57:23
-     8       25       22        7     Tue Dec 22 08:57:23
-     8       25       25        7     Tue Dec 22 08:57:23
+     8        1        0        0     Tue Dec 22 15:40:14
+     8        2        0        0     Tue Dec 22 15:40:14
+     8        3        0        0     Tue Dec 22 15:40:14
+     8        4        0        0     Tue Dec 22 15:40:14
+     8        5        0        0     Tue Dec 22 15:40:14
+     8        6        0        0     Tue Dec 22 15:40:14
+     8        7        0        0     Tue Dec 22 15:40:14
+     8        8        0        0     Tue Dec 22 15:40:14
+     8        9        0        0     Tue Dec 22 15:40:14
+     8       10        0        0     Tue Dec 22 15:40:14
+     8       11        0        0     Tue Dec 22 15:40:14
+     8       12        0        0     Tue Dec 22 15:40:14
+     8       13        0        0     Tue Dec 22 15:40:14
+     8       14        0        0     Tue Dec 22 15:40:14
+     8       15        0        0     Tue Dec 22 15:40:14
+     8       16        0        0     Tue Dec 22 15:40:14
+     8       17        0        0     Tue Dec 22 15:40:14
+     8       18        0        0     Tue Dec 22 15:40:14
+     8       19        0        0     Tue Dec 22 15:40:14
+     8       20        0        0     Tue Dec 22 15:40:14
+     8       21        0        0     Tue Dec 22 15:40:14
+     8       22        0        0     Tue Dec 22 15:40:14
+     8       23        0        0     Tue Dec 22 15:40:14
+     8       24        0        0     Tue Dec 22 15:40:14
+     8       25        0        0     Tue Dec 22 15:40:14
+     8       25        0        1     Tue Dec 22 15:40:14
+     8       25        7        1     Tue Dec 22 15:40:14
+     8       25        7        2     Tue Dec 22 15:40:14
+     8       25       10        2     Tue Dec 22 15:40:14
+     8       25       10        3     Tue Dec 22 15:40:14
+     8       25       14        3     Tue Dec 22 15:40:14
+     8       25       14        4     Tue Dec 22 15:40:14
+     8       25       14        5     Tue Dec 22 15:40:14
+     8       25       17        5     Tue Dec 22 15:40:14
+     8       25       19        5     Tue Dec 22 15:40:14
+     8       25       19        6     Tue Dec 22 15:40:15
+     8       25       22        6     Tue Dec 22 15:40:15
+     8       25       22        7     Tue Dec 22 15:40:15
+     8       25       25        7     Tue Dec 22 15:40:15
 ----------------------------------------------------------
  After2 CONMP2...
-     9        1        0        0     Tue Dec 22 08:57:23
-     9        2        0        0     Tue Dec 22 08:57:23
-     9        3        0        0     Tue Dec 22 08:57:23
-     9        4        0        0     Tue Dec 22 08:57:23
-     9        5        0        0     Tue Dec 22 08:57:23
-     9        6        0        0     Tue Dec 22 08:57:23
-     9        7        0        0     Tue Dec 22 08:57:23
-     9        8        0        0     Tue Dec 22 08:57:23
-     9        9        0        0     Tue Dec 22 08:57:23
-     9       10        0        0     Tue Dec 22 08:57:23
-     9       11        0        0     Tue Dec 22 08:57:23
-     9       12        0        0     Tue Dec 22 08:57:23
-     9       13        0        0     Tue Dec 22 08:57:23
-     9       14        0        0     Tue Dec 22 08:57:23
-     9       15        0        0     Tue Dec 22 08:57:23
-     9       16        0        0     Tue Dec 22 08:57:23
-     9       17        0        0     Tue Dec 22 08:57:23
-     9       18        0        0     Tue Dec 22 08:57:23
-     9       19        0        0     Tue Dec 22 08:57:23
-     9       20        0        0     Tue Dec 22 08:57:23
-     9       21        0        0     Tue Dec 22 08:57:24
-     9       22        0        0     Tue Dec 22 08:57:24
-     9       23        0        0     Tue Dec 22 08:57:24
-     9       24        0        0     Tue Dec 22 08:57:24
-     9       25        0        0     Tue Dec 22 08:57:24
-     9       25        0        1     Tue Dec 22 08:57:24
-     9       25        7        1     Tue Dec 22 08:57:24
-     9       25        7        2     Tue Dec 22 08:57:24
-     9       25       10        2     Tue Dec 22 08:57:24
-     9       25       10        3     Tue Dec 22 08:57:24
-     9       25       14        3     Tue Dec 22 08:57:24
-     9       25       14        4     Tue Dec 22 08:57:24
-     9       25       14        5     Tue Dec 22 08:57:24
-     9       25       17        5     Tue Dec 22 08:57:24
-     9       25       19        5     Tue Dec 22 08:57:24
-     9       25       19        6     Tue Dec 22 08:57:24
-     9       25       19        7     Tue Dec 22 08:57:24
-     9       25       22        7     Tue Dec 22 08:57:24
-     9       25       25        7     Tue Dec 22 08:57:24
+     9        1        0        0     Tue Dec 22 15:40:15
+     9        2        0        0     Tue Dec 22 15:40:15
+     9        3        0        0     Tue Dec 22 15:40:15
+     9        4        0        0     Tue Dec 22 15:40:15
+     9        5        0        0     Tue Dec 22 15:40:15
+     9        6        0        0     Tue Dec 22 15:40:15
+     9        7        0        0     Tue Dec 22 15:40:15
+     9        8        0        0     Tue Dec 22 15:40:15
+     9        9        0        0     Tue Dec 22 15:40:15
+     9       10        0        0     Tue Dec 22 15:40:15
+     9       11        0        0     Tue Dec 22 15:40:15
+     9       12        0        0     Tue Dec 22 15:40:15
+     9       13        0        0     Tue Dec 22 15:40:15
+     9       14        0        0     Tue Dec 22 15:40:15
+     9       15        0        0     Tue Dec 22 15:40:15
+     9       16        0        0     Tue Dec 22 15:40:15
+     9       17        0        0     Tue Dec 22 15:40:15
+     9       18        0        0     Tue Dec 22 15:40:15
+     9       19        0        0     Tue Dec 22 15:40:15
+     9       20        0        0     Tue Dec 22 15:40:15
+     9       21        0        0     Tue Dec 22 15:40:15
+     9       22        0        0     Tue Dec 22 15:40:15
+     9       23        0        0     Tue Dec 22 15:40:15
+     9       24        0        0     Tue Dec 22 15:40:15
+     9       25        0        0     Tue Dec 22 15:40:15
+     9       25        0        1     Tue Dec 22 15:40:15
+     9       25        7        1     Tue Dec 22 15:40:15
+     9       25        7        2     Tue Dec 22 15:40:15
+     9       25       11        2     Tue Dec 22 15:40:15
+     9       25       11        3     Tue Dec 22 15:40:15
+     9       25       14        3     Tue Dec 22 15:40:15
+     9       25       14        4     Tue Dec 22 15:40:15
+     9       25       16        4     Tue Dec 22 15:40:15
+     9       25       16        5     Tue Dec 22 15:40:15
+     9       25       19        5     Tue Dec 22 15:40:15
+     9       25       19        6     Tue Dec 22 15:40:15
+     9       25       22        6     Tue Dec 22 15:40:15
+     9       25       22        7     Tue Dec 22 15:40:15
+     9       25       25        7     Tue Dec 22 15:40:15
 ----------------------------------------------------------
  After2 CONMP2...
-    10        1        0        0     Tue Dec 22 08:57:24
-    10        2        0        0     Tue Dec 22 08:57:24
-    10        3        0        0     Tue Dec 22 08:57:24
-    10        4        0        0     Tue Dec 22 08:57:24
-    10        5        0        0     Tue Dec 22 08:57:24
-    10        6        0        0     Tue Dec 22 08:57:24
-    10        7        0        0     Tue Dec 22 08:57:24
-    10        8        0        0     Tue Dec 22 08:57:24
-    10        9        0        0     Tue Dec 22 08:57:24
-    10       10        0        0     Tue Dec 22 08:57:24
-    10       11        0        0     Tue Dec 22 08:57:24
-    10       12        0        0     Tue Dec 22 08:57:24
-    10       13        0        0     Tue Dec 22 08:57:24
-    10       14        0        0     Tue Dec 22 08:57:24
-    10       15        0        0     Tue Dec 22 08:57:24
-    10       16        0        0     Tue Dec 22 08:57:24
-    10       17        0        0     Tue Dec 22 08:57:24
-    10       18        0        0     Tue Dec 22 08:57:24
-    10       19        0        0     Tue Dec 22 08:57:24
-    10       20        0        0     Tue Dec 22 08:57:24
-    10       21        0        0     Tue Dec 22 08:57:24
-    10       22        0        0     Tue Dec 22 08:57:24
-    10       23        0        0     Tue Dec 22 08:57:24
-    10       24        0        0     Tue Dec 22 08:57:24
-    10       25        0        0     Tue Dec 22 08:57:24
-    10       25        0        1     Tue Dec 22 08:57:24
-    10       25        7        1     Tue Dec 22 08:57:24
-    10       25        7        2     Tue Dec 22 08:57:24
-    10       25        7        3     Tue Dec 22 08:57:24
-    10       25       10        3     Tue Dec 22 08:57:24
-    10       25       14        3     Tue Dec 22 08:57:24
-    10       25       14        4     Tue Dec 22 08:57:24
-    10       25       14        5     Tue Dec 22 08:57:24
-    10       25       17        5     Tue Dec 22 08:57:24
-    10       25       19        5     Tue Dec 22 08:57:24
-    10       25       19        6     Tue Dec 22 08:57:24
-    10       25       22        6     Tue Dec 22 08:57:24
-    10       25       22        7     Tue Dec 22 08:57:24
-    10       25       25        7     Tue Dec 22 08:57:24
+    10        1        0        0     Tue Dec 22 15:40:15
+    10        2        0        0     Tue Dec 22 15:40:15
+    10        3        0        0     Tue Dec 22 15:40:15
+    10        4        0        0     Tue Dec 22 15:40:15
+    10        5        0        0     Tue Dec 22 15:40:15
+    10        6        0        0     Tue Dec 22 15:40:15
+    10        7        0        0     Tue Dec 22 15:40:15
+    10        8        0        0     Tue Dec 22 15:40:16
+    10        9        0        0     Tue Dec 22 15:40:16
+    10       10        0        0     Tue Dec 22 15:40:16
+    10       11        0        0     Tue Dec 22 15:40:16
+    10       12        0        0     Tue Dec 22 15:40:16
+    10       13        0        0     Tue Dec 22 15:40:16
+    10       14        0        0     Tue Dec 22 15:40:16
+    10       15        0        0     Tue Dec 22 15:40:16
+    10       16        0        0     Tue Dec 22 15:40:16
+    10       17        0        0     Tue Dec 22 15:40:16
+    10       18        0        0     Tue Dec 22 15:40:16
+    10       19        0        0     Tue Dec 22 15:40:16
+    10       20        0        0     Tue Dec 22 15:40:16
+    10       21        0        0     Tue Dec 22 15:40:16
+    10       22        0        0     Tue Dec 22 15:40:16
+    10       23        0        0     Tue Dec 22 15:40:16
+    10       24        0        0     Tue Dec 22 15:40:16
+    10       25        0        0     Tue Dec 22 15:40:16
+    10       25        0        1     Tue Dec 22 15:40:16
+    10       25        0        2     Tue Dec 22 15:40:16
+    10       25        2        2     Tue Dec 22 15:40:16
+    10       25        7        2     Tue Dec 22 15:40:16
+    10       25        7        3     Tue Dec 22 15:40:16
+    10       25       10        3     Tue Dec 22 15:40:16
+    10       25       10        4     Tue Dec 22 15:40:16
+    10       25       10        5     Tue Dec 22 15:40:16
+    10       25       13        5     Tue Dec 22 15:40:16
+    10       25       19        5     Tue Dec 22 15:40:16
+    10       25       19        6     Tue Dec 22 15:40:16
+    10       25       22        6     Tue Dec 22 15:40:16
+    10       25       22        7     Tue Dec 22 15:40:16
+    10       25       25        7     Tue Dec 22 15:40:16
 ----------------------------------------------------------
  After2 CONMP2...
-    11        1        0        0     Tue Dec 22 08:57:24
-    11        2        0        0     Tue Dec 22 08:57:24
-    11        3        0        0     Tue Dec 22 08:57:24
-    11        4        0        0     Tue Dec 22 08:57:24
-    11        5        0        0     Tue Dec 22 08:57:24
-    11        6        0        0     Tue Dec 22 08:57:24
-    11        7        0        0     Tue Dec 22 08:57:24
-    11        8        0        0     Tue Dec 22 08:57:25
-    11        9        0        0     Tue Dec 22 08:57:25
-    11       10        0        0     Tue Dec 22 08:57:25
-    11       11        0        0     Tue Dec 22 08:57:25
-    11       12        0        0     Tue Dec 22 08:57:25
-    11       13        0        0     Tue Dec 22 08:57:25
-    11       14        0        0     Tue Dec 22 08:57:25
-    11       15        0        0     Tue Dec 22 08:57:25
-    11       16        0        0     Tue Dec 22 08:57:25
-    11       17        0        0     Tue Dec 22 08:57:25
-    11       18        0        0     Tue Dec 22 08:57:25
-    11       19        0        0     Tue Dec 22 08:57:25
-    11       20        0        0     Tue Dec 22 08:57:25
-    11       21        0        0     Tue Dec 22 08:57:25
-    11       22        0        0     Tue Dec 22 08:57:25
-    11       23        0        0     Tue Dec 22 08:57:25
-    11       24        0        0     Tue Dec 22 08:57:25
-    11       25        0        0     Tue Dec 22 08:57:25
-    11       25        0        1     Tue Dec 22 08:57:25
-    11       25        0        2     Tue Dec 22 08:57:25
-    11       25        7        2     Tue Dec 22 08:57:25
-    11       25       10        2     Tue Dec 22 08:57:25
-    11       25       10        3     Tue Dec 22 08:57:25
-    11       25       14        3     Tue Dec 22 08:57:25
-    11       25       14        4     Tue Dec 22 08:57:25
-    11       25       14        5     Tue Dec 22 08:57:25
-    11       25       16        5     Tue Dec 22 08:57:25
-    11       25       19        5     Tue Dec 22 08:57:25
-    11       25       19        6     Tue Dec 22 08:57:25
-    11       25       22        6     Tue Dec 22 08:57:25
-    11       25       22        7     Tue Dec 22 08:57:25
-    11       25       25        7     Tue Dec 22 08:57:25
+    11        1        0        0     Tue Dec 22 15:40:16
+    11        2        0        0     Tue Dec 22 15:40:16
+    11        3        0        0     Tue Dec 22 15:40:16
+    11        4        0        0     Tue Dec 22 15:40:16
+    11        5        0        0     Tue Dec 22 15:40:16
+    11        6        0        0     Tue Dec 22 15:40:16
+    11        7        0        0     Tue Dec 22 15:40:16
+    11        8        0        0     Tue Dec 22 15:40:16
+    11        9        0        0     Tue Dec 22 15:40:17
+    11       10        0        0     Tue Dec 22 15:40:17
+    11       11        0        0     Tue Dec 22 15:40:17
+    11       12        0        0     Tue Dec 22 15:40:17
+    11       13        0        0     Tue Dec 22 15:40:17
+    11       14        0        0     Tue Dec 22 15:40:17
+    11       15        0        0     Tue Dec 22 15:40:17
+    11       16        0        0     Tue Dec 22 15:40:17
+    11       17        0        0     Tue Dec 22 15:40:17
+    11       18        0        0     Tue Dec 22 15:40:17
+    11       19        0        0     Tue Dec 22 15:40:17
+    11       20        0        0     Tue Dec 22 15:40:17
+    11       21        0        0     Tue Dec 22 15:40:17
+    11       22        0        0     Tue Dec 22 15:40:17
+    11       23        0        0     Tue Dec 22 15:40:17
+    11       24        0        0     Tue Dec 22 15:40:17
+    11       25        0        0     Tue Dec 22 15:40:17
+    11       25        0        1     Tue Dec 22 15:40:17
+    11       25        7        1     Tue Dec 22 15:40:17
+    11       25        7        2     Tue Dec 22 15:40:17
+    11       25        7        3     Tue Dec 22 15:40:17
+    11       25       10        3     Tue Dec 22 15:40:17
+    11       25       14        3     Tue Dec 22 15:40:17
+    11       25       14        4     Tue Dec 22 15:40:17
+    11       25       16        4     Tue Dec 22 15:40:17
+    11       25       16        5     Tue Dec 22 15:40:17
+    11       25       19        5     Tue Dec 22 15:40:17
+    11       25       19        6     Tue Dec 22 15:40:17
+    11       25       19        7     Tue Dec 22 15:40:17
+    11       25       22        7     Tue Dec 22 15:40:17
+    11       25       25        7     Tue Dec 22 15:40:17
 ----------------------------------------------------------
  After2 CONMP2...
-    12        1        0        0     Tue Dec 22 08:57:25
-    12        2        0        0     Tue Dec 22 08:57:25
-    12        3        0        0     Tue Dec 22 08:57:25
-    12        4        0        0     Tue Dec 22 08:57:25
-    12        5        0        0     Tue Dec 22 08:57:25
-    12        6        0        0     Tue Dec 22 08:57:25
-    12        7        0        0     Tue Dec 22 08:57:25
-    12        8        0        0     Tue Dec 22 08:57:26
-    12        9        0        0     Tue Dec 22 08:57:26
-    12       10        0        0     Tue Dec 22 08:57:26
-    12       11        0        0     Tue Dec 22 08:57:26
-    12       12        0        0     Tue Dec 22 08:57:26
-    12       13        0        0     Tue Dec 22 08:57:26
-    12       14        0        0     Tue Dec 22 08:57:26
-    12       15        0        0     Tue Dec 22 08:57:26
-    12       16        0        0     Tue Dec 22 08:57:26
-    12       17        0        0     Tue Dec 22 08:57:26
-    12       18        0        0     Tue Dec 22 08:57:26
-    12       19        0        0     Tue Dec 22 08:57:26
-    12       20        0        0     Tue Dec 22 08:57:26
-    12       21        0        0     Tue Dec 22 08:57:26
-    12       22        0        0     Tue Dec 22 08:57:26
-    12       23        0        0     Tue Dec 22 08:57:26
-    12       24        0        0     Tue Dec 22 08:57:26
-    12       25        0        0     Tue Dec 22 08:57:26
-    12       25        0        1     Tue Dec 22 08:57:26
-    12       25        7        1     Tue Dec 22 08:57:26
-    12       25        7        2     Tue Dec 22 08:57:26
-    12       25       10        2     Tue Dec 22 08:57:26
-    12       25       10        3     Tue Dec 22 08:57:26
-    12       25       10        4     Tue Dec 22 08:57:26
-    12       25       14        4     Tue Dec 22 08:57:26
-    12       25       18        4     Tue Dec 22 08:57:26
-    12       25       18        5     Tue Dec 22 08:57:26
-    12       25       20        5     Tue Dec 22 08:57:26
-    12       25       20        6     Tue Dec 22 08:57:26
-    12       25       22        6     Tue Dec 22 08:57:26
-    12       25       22        7     Tue Dec 22 08:57:26
-    12       25       25        7     Tue Dec 22 08:57:26
+    12        1        0        0     Tue Dec 22 15:40:17
+    12        2        0        0     Tue Dec 22 15:40:17
+    12        3        0        0     Tue Dec 22 15:40:17
+    12        4        0        0     Tue Dec 22 15:40:17
+    12        5        0        0     Tue Dec 22 15:40:17
+    12        6        0        0     Tue Dec 22 15:40:17
+    12        7        0        0     Tue Dec 22 15:40:17
+    12        8        0        0     Tue Dec 22 15:40:17
+    12        9        0        0     Tue Dec 22 15:40:17
+    12       10        0        0     Tue Dec 22 15:40:18
+    12       11        0        0     Tue Dec 22 15:40:18
+    12       12        0        0     Tue Dec 22 15:40:18
+    12       13        0        0     Tue Dec 22 15:40:18
+    12       14        0        0     Tue Dec 22 15:40:18
+    12       15        0        0     Tue Dec 22 15:40:18
+    12       16        0        0     Tue Dec 22 15:40:18
+    12       17        0        0     Tue Dec 22 15:40:18
+    12       18        0        0     Tue Dec 22 15:40:18
+    12       19        0        0     Tue Dec 22 15:40:18
+    12       20        0        0     Tue Dec 22 15:40:18
+    12       21        0        0     Tue Dec 22 15:40:18
+    12       22        0        0     Tue Dec 22 15:40:18
+    12       23        0        0     Tue Dec 22 15:40:18
+    12       24        0        0     Tue Dec 22 15:40:18
+    12       25        0        0     Tue Dec 22 15:40:18
+    12       25        0        1     Tue Dec 22 15:40:18
+    12       25        3        1     Tue Dec 22 15:40:18
+    12       25        3        2     Tue Dec 22 15:40:18
+    12       25        3        3     Tue Dec 22 15:40:18
+    12       25        3        4     Tue Dec 22 15:40:18
+    12       25        6        4     Tue Dec 22 15:40:18
+    12       25       10        4     Tue Dec 22 15:40:18
+    12       25       14        4     Tue Dec 22 15:40:18
+    12       25       14        5     Tue Dec 22 15:40:18
+    12       25       20        5     Tue Dec 22 15:40:18
+    12       25       20        6     Tue Dec 22 15:40:18
+    12       25       23        6     Tue Dec 22 15:40:18
+    12       25       23        7     Tue Dec 22 15:40:18
+    12       25       25        7     Tue Dec 22 15:40:18
 ----------------------------------------------------------
  After2 CONMP2...
-    13        1        0        0     Tue Dec 22 08:57:26
-    13        2        0        0     Tue Dec 22 08:57:26
-    13        3        0        0     Tue Dec 22 08:57:26
-    13        4        0        0     Tue Dec 22 08:57:26
-    13        5        0        0     Tue Dec 22 08:57:26
-    13        6        0        0     Tue Dec 22 08:57:26
-    13        7        0        0     Tue Dec 22 08:57:26
-    13        8        0        0     Tue Dec 22 08:57:26
-    13        9        0        0     Tue Dec 22 08:57:27
-    13       10        0        0     Tue Dec 22 08:57:27
-    13       11        0        0     Tue Dec 22 08:57:27
-    13       12        0        0     Tue Dec 22 08:57:27
-    13       13        0        0     Tue Dec 22 08:57:27
-    13       14        0        0     Tue Dec 22 08:57:27
-    13       15        0        0     Tue Dec 22 08:57:27
-    13       16        0        0     Tue Dec 22 08:57:27
-    13       17        0        0     Tue Dec 22 08:57:27
-    13       18        0        0     Tue Dec 22 08:57:27
-    13       19        0        0     Tue Dec 22 08:57:27
-    13       20        0        0     Tue Dec 22 08:57:27
-    13       21        0        0     Tue Dec 22 08:57:27
-    13       22        0        0     Tue Dec 22 08:57:27
-    13       23        0        0     Tue Dec 22 08:57:27
-    13       24        0        0     Tue Dec 22 08:57:27
-    13       25        0        0     Tue Dec 22 08:57:27
-    13       25        0        1     Tue Dec 22 08:57:27
-    13       25        7        1     Tue Dec 22 08:57:27
-    13       25        7        2     Tue Dec 22 08:57:27
-    13       25       10        2     Tue Dec 22 08:57:27
-    13       25       10        3     Tue Dec 22 08:57:27
-    13       25       14        3     Tue Dec 22 08:57:27
-    13       25       14        4     Tue Dec 22 08:57:27
-    13       25       14        5     Tue Dec 22 08:57:27
-    13       25       16        5     Tue Dec 22 08:57:27
-    13       25       19        5     Tue Dec 22 08:57:27
-    13       25       19        6     Tue Dec 22 08:57:27
-    13       25       19        7     Tue Dec 22 08:57:27
-    13       25       22        7     Tue Dec 22 08:57:27
-    13       25       25        7     Tue Dec 22 08:57:27
+    13        1        0        0     Tue Dec 22 15:40:18
+    13        2        0        0     Tue Dec 22 15:40:18
+    13        3        0        0     Tue Dec 22 15:40:18
+    13        4        0        0     Tue Dec 22 15:40:18
+    13        5        0        0     Tue Dec 22 15:40:18
+    13        6        0        0     Tue Dec 22 15:40:18
+    13        7        0        0     Tue Dec 22 15:40:18
+    13        8        0        0     Tue Dec 22 15:40:18
+    13        9        0        0     Tue Dec 22 15:40:18
+    13       10        0        0     Tue Dec 22 15:40:18
+    13       11        0        0     Tue Dec 22 15:40:18
+    13       12        0        0     Tue Dec 22 15:40:18
+    13       13        0        0     Tue Dec 22 15:40:19
+    13       14        0        0     Tue Dec 22 15:40:19
+    13       15        0        0     Tue Dec 22 15:40:19
+    13       16        0        0     Tue Dec 22 15:40:19
+    13       17        0        0     Tue Dec 22 15:40:19
+    13       18        0        0     Tue Dec 22 15:40:19
+    13       19        0        0     Tue Dec 22 15:40:19
+    13       20        0        0     Tue Dec 22 15:40:19
+    13       21        0        0     Tue Dec 22 15:40:19
+    13       22        0        0     Tue Dec 22 15:40:19
+    13       23        0        0     Tue Dec 22 15:40:19
+    13       24        0        0     Tue Dec 22 15:40:19
+    13       25        0        0     Tue Dec 22 15:40:19
+    13       25        0        1     Tue Dec 22 15:40:19
+    13       25        3        1     Tue Dec 22 15:40:19
+    13       25        3        2     Tue Dec 22 15:40:19
+    13       25        6        2     Tue Dec 22 15:40:19
+    13       25        6        3     Tue Dec 22 15:40:19
+    13       25       10        3     Tue Dec 22 15:40:19
+    13       25       10        4     Tue Dec 22 15:40:19
+    13       25       10        5     Tue Dec 22 15:40:19
+    13       25       13        5     Tue Dec 22 15:40:19
+    13       25       19        5     Tue Dec 22 15:40:19
+    13       25       19        6     Tue Dec 22 15:40:19
+    13       25       22        6     Tue Dec 22 15:40:19
+    13       25       22        7     Tue Dec 22 15:40:19
+    13       25       25        7     Tue Dec 22 15:40:19
 ----------------------------------------------------------
  After2 CONMP2...
-    14        1        0        0     Tue Dec 22 08:57:27
-    14        2        0        0     Tue Dec 22 08:57:27
-    14        3        0        0     Tue Dec 22 08:57:27
-    14        4        0        0     Tue Dec 22 08:57:27
-    14        5        0        0     Tue Dec 22 08:57:27
-    14        6        0        0     Tue Dec 22 08:57:27
-    14        7        0        0     Tue Dec 22 08:57:27
-    14        8        0        0     Tue Dec 22 08:57:27
-    14        9        0        0     Tue Dec 22 08:57:27
-    14       10        0        0     Tue Dec 22 08:57:27
-    14       11        0        0     Tue Dec 22 08:57:27
-    14       12        0        0     Tue Dec 22 08:57:28
-    14       13        0        0     Tue Dec 22 08:57:28
-    14       14        0        0     Tue Dec 22 08:57:28
-    14       15        0        0     Tue Dec 22 08:57:28
-    14       16        0        0     Tue Dec 22 08:57:28
-    14       17        0        0     Tue Dec 22 08:57:28
-    14       18        0        0     Tue Dec 22 08:57:28
-    14       19        0        0     Tue Dec 22 08:57:28
-    14       20        0        0     Tue Dec 22 08:57:28
-    14       21        0        0     Tue Dec 22 08:57:28
-    14       22        0        0     Tue Dec 22 08:57:28
-    14       23        0        0     Tue Dec 22 08:57:28
-    14       24        0        0     Tue Dec 22 08:57:28
-    14       25        0        0     Tue Dec 22 08:57:28
-    14       25        0        1     Tue Dec 22 08:57:28
-    14       25        0        2     Tue Dec 22 08:57:28
-    14       25        7        2     Tue Dec 22 08:57:28
-    14       25       12        2     Tue Dec 22 08:57:28
-    14       25       12        3     Tue Dec 22 08:57:28
-    14       25       15        3     Tue Dec 22 08:57:28
-    14       25       15        4     Tue Dec 22 08:57:28
-    14       25       15        5     Tue Dec 22 08:57:28
-    14       25       18        5     Tue Dec 22 08:57:28
-    14       25       20        5     Tue Dec 22 08:57:28
-    14       25       20        6     Tue Dec 22 08:57:28
-    14       25       23        6     Tue Dec 22 08:57:28
-    14       25       23        7     Tue Dec 22 08:57:28
-    14       25       25        7     Tue Dec 22 08:57:28
+    14        1        0        0     Tue Dec 22 15:40:19
+    14        2        0        0     Tue Dec 22 15:40:19
+    14        3        0        0     Tue Dec 22 15:40:19
+    14        4        0        0     Tue Dec 22 15:40:19
+    14        5        0        0     Tue Dec 22 15:40:19
+    14        6        0        0     Tue Dec 22 15:40:19
+    14        7        0        0     Tue Dec 22 15:40:19
+    14        8        0        0     Tue Dec 22 15:40:19
+    14        9        0        0     Tue Dec 22 15:40:19
+    14       10        0        0     Tue Dec 22 15:40:19
+    14       11        0        0     Tue Dec 22 15:40:19
+    14       12        0        0     Tue Dec 22 15:40:19
+    14       13        0        0     Tue Dec 22 15:40:19
+    14       14        0        0     Tue Dec 22 15:40:19
+    14       15        0        0     Tue Dec 22 15:40:19
+    14       16        0        0     Tue Dec 22 15:40:19
+    14       17        0        0     Tue Dec 22 15:40:19
+    14       18        0        0     Tue Dec 22 15:40:20
+    14       19        0        0     Tue Dec 22 15:40:20
+    14       20        0        0     Tue Dec 22 15:40:20
+    14       21        0        0     Tue Dec 22 15:40:20
+    14       22        0        0     Tue Dec 22 15:40:20
+    14       23        0        0     Tue Dec 22 15:40:20
+    14       24        0        0     Tue Dec 22 15:40:20
+    14       25        0        0     Tue Dec 22 15:40:20
+    14       25        0        1     Tue Dec 22 15:40:20
+    14       25        7        1     Tue Dec 22 15:40:20
+    14       25        7        2     Tue Dec 22 15:40:20
+    14       25       10        2     Tue Dec 22 15:40:20
+    14       25       10        3     Tue Dec 22 15:40:20
+    14       25       10        4     Tue Dec 22 15:40:20
+    14       25       14        4     Tue Dec 22 15:40:20
+    14       25       18        4     Tue Dec 22 15:40:20
+    14       25       18        5     Tue Dec 22 15:40:20
+    14       25       20        5     Tue Dec 22 15:40:20
+    14       25       20        6     Tue Dec 22 15:40:20
+    14       25       23        6     Tue Dec 22 15:40:20
+    14       25       23        7     Tue Dec 22 15:40:20
+    14       25       25        7     Tue Dec 22 15:40:20
 ----------------------------------------------------------
  After2 CONMP2...
-    15        1        0        0     Tue Dec 22 08:57:28
-    15        2        0        0     Tue Dec 22 08:57:28
-    15        3        0        0     Tue Dec 22 08:57:28
-    15        4        0        0     Tue Dec 22 08:57:28
-    15        5        0        0     Tue Dec 22 08:57:28
-    15        6        0        0     Tue Dec 22 08:57:28
-    15        7        0        0     Tue Dec 22 08:57:28
-    15        8        0        0     Tue Dec 22 08:57:28
-    15        9        0        0     Tue Dec 22 08:57:28
-    15       10        0        0     Tue Dec 22 08:57:28
-    15       11        0        0     Tue Dec 22 08:57:28
-    15       12        0        0     Tue Dec 22 08:57:28
-    15       13        0        0     Tue Dec 22 08:57:28
-    15       14        0        0     Tue Dec 22 08:57:28
-    15       15        0        0     Tue Dec 22 08:57:28
-    15       16        0        0     Tue Dec 22 08:57:29
-    15       17        0        0     Tue Dec 22 08:57:29
-    15       18        0        0     Tue Dec 22 08:57:29
-    15       19        0        0     Tue Dec 22 08:57:29
-    15       20        0        0     Tue Dec 22 08:57:29
-    15       21        0        0     Tue Dec 22 08:57:29
-    15       22        0        0     Tue Dec 22 08:57:29
-    15       23        0        0     Tue Dec 22 08:57:29
-    15       24        0        0     Tue Dec 22 08:57:29
-    15       25        0        0     Tue Dec 22 08:57:29
-    15       25        0        1     Tue Dec 22 08:57:29
-    15       25        0        2     Tue Dec 22 08:57:29
-    15       25        7        2     Tue Dec 22 08:57:29
-    15       25       10        2     Tue Dec 22 08:57:29
-    15       25       10        3     Tue Dec 22 08:57:29
-    15       25       14        3     Tue Dec 22 08:57:29
-    15       25       14        4     Tue Dec 22 08:57:29
-    15       25       17        4     Tue Dec 22 08:57:29
-    15       25       17        5     Tue Dec 22 08:57:29
-    15       25       19        5     Tue Dec 22 08:57:29
-    15       25       19        6     Tue Dec 22 08:57:29
-    15       25       19        7     Tue Dec 22 08:57:29
-    15       25       22        7     Tue Dec 22 08:57:29
-    15       25       25        7     Tue Dec 22 08:57:29
+    15        1        0        0     Tue Dec 22 15:40:20
+    15        2        0        0     Tue Dec 22 15:40:20
+    15        3        0        0     Tue Dec 22 15:40:20
+    15        4        0        0     Tue Dec 22 15:40:20
+    15        5        0        0     Tue Dec 22 15:40:20
+    15        6        0        0     Tue Dec 22 15:40:20
+    15        7        0        0     Tue Dec 22 15:40:20
+    15        8        0        0     Tue Dec 22 15:40:20
+    15        9        0        0     Tue Dec 22 15:40:20
+    15       10        0        0     Tue Dec 22 15:40:20
+    15       11        0        0     Tue Dec 22 15:40:20
+    15       12        0        0     Tue Dec 22 15:40:20
+    15       13        0        0     Tue Dec 22 15:40:20
+    15       14        0        0     Tue Dec 22 15:40:20
+    15       15        0        0     Tue Dec 22 15:40:20
+    15       16        0        0     Tue Dec 22 15:40:20
+    15       17        0        0     Tue Dec 22 15:40:20
+    15       18        0        0     Tue Dec 22 15:40:20
+    15       19        0        0     Tue Dec 22 15:40:20
+    15       20        0        0     Tue Dec 22 15:40:20
+    15       21        0        0     Tue Dec 22 15:40:20
+    15       22        0        0     Tue Dec 22 15:40:20
+    15       23        0        0     Tue Dec 22 15:40:20
+    15       24        0        0     Tue Dec 22 15:40:20
+    15       25        0        0     Tue Dec 22 15:40:20
+    15       25        0        1     Tue Dec 22 15:40:20
+    15       25        7        1     Tue Dec 22 15:40:20
+    15       25        7        2     Tue Dec 22 15:40:20
+    15       25       11        2     Tue Dec 22 15:40:20
+    15       25       11        3     Tue Dec 22 15:40:20
+    15       25       11        4     Tue Dec 22 15:40:20
+    15       25       14        4     Tue Dec 22 15:40:20
+    15       25       16        4     Tue Dec 22 15:40:20
+    15       25       16        5     Tue Dec 22 15:40:20
+    15       25       19        5     Tue Dec 22 15:40:20
+    15       25       19        6     Tue Dec 22 15:40:20
+    15       25       22        6     Tue Dec 22 15:40:20
+    15       25       22        7     Tue Dec 22 15:40:20
+    15       25       25        7     Tue Dec 22 15:40:20
 ----------------------------------------------------------
  After2 CONMP2...
-    16        1        0        0     Tue Dec 22 08:57:29
-    16        2        0        0     Tue Dec 22 08:57:29
-    16        3        0        0     Tue Dec 22 08:57:29
-    16        4        0        0     Tue Dec 22 08:57:29
-    16        5        0        0     Tue Dec 22 08:57:29
-    16        6        0        0     Tue Dec 22 08:57:29
-    16        7        0        0     Tue Dec 22 08:57:29
-    16        8        0        0     Tue Dec 22 08:57:29
-    16        9        0        0     Tue Dec 22 08:57:29
-    16       10        0        0     Tue Dec 22 08:57:29
-    16       11        0        0     Tue Dec 22 08:57:29
-    16       12        0        0     Tue Dec 22 08:57:29
-    16       13        0        0     Tue Dec 22 08:57:29
-    16       14        0        0     Tue Dec 22 08:57:29
-    16       15        0        0     Tue Dec 22 08:57:29
-    16       16        0        0     Tue Dec 22 08:57:29
-    16       17        0        0     Tue Dec 22 08:57:29
-    16       18        0        0     Tue Dec 22 08:57:29
-    16       19        0        0     Tue Dec 22 08:57:29
-    16       20        0        0     Tue Dec 22 08:57:29
-    16       21        0        0     Tue Dec 22 08:57:29
-    16       22        0        0     Tue Dec 22 08:57:29
-    16       23        0        0     Tue Dec 22 08:57:29
-    16       24        0        0     Tue Dec 22 08:57:29
-    16       25        0        0     Tue Dec 22 08:57:29
-    16       25        0        1     Tue Dec 22 08:57:29
-    16       25        7        1     Tue Dec 22 08:57:29
-    16       25        7        2     Tue Dec 22 08:57:29
-    16       25       10        2     Tue Dec 22 08:57:29
-    16       25       10        3     Tue Dec 22 08:57:30
-    16       25       10        4     Tue Dec 22 08:57:30
-    16       25       14        4     Tue Dec 22 08:57:30
-    16       25       14        5     Tue Dec 22 08:57:30
-    16       25       16        5     Tue Dec 22 08:57:30
-    16       25       19        5     Tue Dec 22 08:57:30
-    16       25       19        6     Tue Dec 22 08:57:30
-    16       25       22        6     Tue Dec 22 08:57:30
-    16       25       22        7     Tue Dec 22 08:57:30
-    16       25       25        7     Tue Dec 22 08:57:30
+    16        1        0        0     Tue Dec 22 15:40:20
+    16        2        0        0     Tue Dec 22 15:40:20
+    16        3        0        0     Tue Dec 22 15:40:20
+    16        4        0        0     Tue Dec 22 15:40:20
+    16        5        0        0     Tue Dec 22 15:40:20
+    16        6        0        0     Tue Dec 22 15:40:20
+    16        7        0        0     Tue Dec 22 15:40:20
+    16        8        0        0     Tue Dec 22 15:40:21
+    16        9        0        0     Tue Dec 22 15:40:21
+    16       10        0        0     Tue Dec 22 15:40:21
+    16       11        0        0     Tue Dec 22 15:40:21
+    16       12        0        0     Tue Dec 22 15:40:21
+    16       13        0        0     Tue Dec 22 15:40:21
+    16       14        0        0     Tue Dec 22 15:40:21
+    16       15        0        0     Tue Dec 22 15:40:21
+    16       16        0        0     Tue Dec 22 15:40:21
+    16       17        0        0     Tue Dec 22 15:40:21
+    16       18        0        0     Tue Dec 22 15:40:21
+    16       19        0        0     Tue Dec 22 15:40:21
+    16       20        0        0     Tue Dec 22 15:40:21
+    16       21        0        0     Tue Dec 22 15:40:21
+    16       22        0        0     Tue Dec 22 15:40:21
+    16       23        0        0     Tue Dec 22 15:40:21
+    16       24        0        0     Tue Dec 22 15:40:21
+    16       25        0        0     Tue Dec 22 15:40:21
+    16       25        0        1     Tue Dec 22 15:40:21
+    16       25        7        1     Tue Dec 22 15:40:21
+    16       25        7        2     Tue Dec 22 15:40:21
+    16       25        7        3     Tue Dec 22 15:40:21
+    16       25       10        3     Tue Dec 22 15:40:21
+    16       25       14        3     Tue Dec 22 15:40:21
+    16       25       14        4     Tue Dec 22 15:40:21
+    16       25       14        5     Tue Dec 22 15:40:21
+    16       25       17        5     Tue Dec 22 15:40:21
+    16       25       19        5     Tue Dec 22 15:40:21
+    16       25       19        6     Tue Dec 22 15:40:21
+    16       25       22        6     Tue Dec 22 15:40:21
+    16       25       22        7     Tue Dec 22 15:40:21
+    16       25       25        7     Tue Dec 22 15:40:21
 ----------------------------------------------------------
  After2 CONMP2...
-    17        1        0        0     Tue Dec 22 08:57:30
-    17        2        0        0     Tue Dec 22 08:57:30
-    17        3        0        0     Tue Dec 22 08:57:30
-    17        4        0        0     Tue Dec 22 08:57:30
-    17        5        0        0     Tue Dec 22 08:57:30
-    17        6        0        0     Tue Dec 22 08:57:30
-    17        7        0        0     Tue Dec 22 08:57:30
-    17        8        0        0     Tue Dec 22 08:57:30
-    17        9        0        0     Tue Dec 22 08:57:30
-    17       10        0        0     Tue Dec 22 08:57:30
-    17       11        0        0     Tue Dec 22 08:57:30
-    17       12        0        0     Tue Dec 22 08:57:30
-    17       13        0        0     Tue Dec 22 08:57:30
-    17       14        0        0     Tue Dec 22 08:57:30
-    17       15        0        0     Tue Dec 22 08:57:30
-    17       16        0        0     Tue Dec 22 08:57:30
-    17       17        0        0     Tue Dec 22 08:57:30
-    17       18        0        0     Tue Dec 22 08:57:30
-    17       19        0        0     Tue Dec 22 08:57:30
-    17       20        0        0     Tue Dec 22 08:57:30
-    17       21        0        0     Tue Dec 22 08:57:30
-    17       22        0        0     Tue Dec 22 08:57:30
-    17       23        0        0     Tue Dec 22 08:57:30
-    17       24        0        0     Tue Dec 22 08:57:30
-    17       25        0        0     Tue Dec 22 08:57:30
-    17       25        0        1     Tue Dec 22 08:57:30
-    17       25        7        1     Tue Dec 22 08:57:30
-    17       25        7        2     Tue Dec 22 08:57:30
-    17       25       10        2     Tue Dec 22 08:57:30
-    17       25       10        3     Tue Dec 22 08:57:30
-    17       25       10        4     Tue Dec 22 08:57:30
-    17       25       14        4     Tue Dec 22 08:57:30
-    17       25       17        4     Tue Dec 22 08:57:30
-    17       25       17        5     Tue Dec 22 08:57:30
-    17       25       19        5     Tue Dec 22 08:57:30
-    17       25       19        6     Tue Dec 22 08:57:30
-    17       25       19        7     Tue Dec 22 08:57:30
-    17       25       22        7     Tue Dec 22 08:57:30
-    17       25       25        7     Tue Dec 22 08:57:30
+    17        1        0        0     Tue Dec 22 15:40:21
+    17        2        0        0     Tue Dec 22 15:40:21
+    17        3        0        0     Tue Dec 22 15:40:21
+    17        4        0        0     Tue Dec 22 15:40:21
+    17        5        0        0     Tue Dec 22 15:40:21
+    17        6        0        0     Tue Dec 22 15:40:21
+    17        7        0        0     Tue Dec 22 15:40:21
+    17        8        0        0     Tue Dec 22 15:40:22
+    17        9        0        0     Tue Dec 22 15:40:22
+    17       10        0        0     Tue Dec 22 15:40:22
+    17       11        0        0     Tue Dec 22 15:40:22
+    17       12        0        0     Tue Dec 22 15:40:22
+    17       13        0        0     Tue Dec 22 15:40:22
+    17       14        0        0     Tue Dec 22 15:40:22
+    17       15        0        0     Tue Dec 22 15:40:22
+    17       16        0        0     Tue Dec 22 15:40:22
+    17       17        0        0     Tue Dec 22 15:40:22
+    17       18        0        0     Tue Dec 22 15:40:22
+    17       19        0        0     Tue Dec 22 15:40:22
+    17       20        0        0     Tue Dec 22 15:40:22
+    17       21        0        0     Tue Dec 22 15:40:22
+    17       22        0        0     Tue Dec 22 15:40:22
+    17       23        0        0     Tue Dec 22 15:40:22
+    17       24        0        0     Tue Dec 22 15:40:22
+    17       25        0        0     Tue Dec 22 15:40:22
+    17       25        0        1     Tue Dec 22 15:40:22
+    17       25        7        1     Tue Dec 22 15:40:22
+    17       25        7        2     Tue Dec 22 15:40:22
+    17       25       11        2     Tue Dec 22 15:40:22
+    17       25       11        3     Tue Dec 22 15:40:22
+    17       25       11        4     Tue Dec 22 15:40:22
+    17       25       14        4     Tue Dec 22 15:40:22
+    17       25       16        4     Tue Dec 22 15:40:22
+    17       25       16        5     Tue Dec 22 15:40:22
+    17       25       19        5     Tue Dec 22 15:40:22
+    17       25       19        6     Tue Dec 22 15:40:22
+    17       25       22        6     Tue Dec 22 15:40:22
+    17       25       22        7     Tue Dec 22 15:40:22
+    17       25       25        7     Tue Dec 22 15:40:22
 ----------------------------------------------------------
  After2 CONMP2...
-    18        1        0        0     Tue Dec 22 08:57:30
-    18        2        0        0     Tue Dec 22 08:57:30
-    18        3        0        0     Tue Dec 22 08:57:30
-    18        4        0        0     Tue Dec 22 08:57:30
-    18        5        0        0     Tue Dec 22 08:57:30
-    18        6        0        0     Tue Dec 22 08:57:30
-    18        7        0        0     Tue Dec 22 08:57:30
-    18        8        0        0     Tue Dec 22 08:57:31
-    18        9        0        0     Tue Dec 22 08:57:31
-    18       10        0        0     Tue Dec 22 08:57:31
-    18       11        0        0     Tue Dec 22 08:57:31
-    18       12        0        0     Tue Dec 22 08:57:31
-    18       13        0        0     Tue Dec 22 08:57:31
-    18       14        0        0     Tue Dec 22 08:57:31
-    18       15        0        0     Tue Dec 22 08:57:31
-    18       16        0        0     Tue Dec 22 08:57:31
-    18       17        0        0     Tue Dec 22 08:57:31
-    18       18        0        0     Tue Dec 22 08:57:31
-    18       19        0        0     Tue Dec 22 08:57:31
-    18       20        0        0     Tue Dec 22 08:57:31
-    18       21        0        0     Tue Dec 22 08:57:31
-    18       22        0        0     Tue Dec 22 08:57:31
-    18       23        0        0     Tue Dec 22 08:57:31
-    18       24        0        0     Tue Dec 22 08:57:31
-    18       25        0        0     Tue Dec 22 08:57:31
-    18       25        0        1     Tue Dec 22 08:57:31
-    18       25        7        1     Tue Dec 22 08:57:31
-    18       25        7        2     Tue Dec 22 08:57:31
-    18       25       11        2     Tue Dec 22 08:57:31
-    18       25       11        3     Tue Dec 22 08:57:31
-    18       25       11        4     Tue Dec 22 08:57:31
-    18       25       14        4     Tue Dec 22 08:57:31
-    18       25       16        4     Tue Dec 22 08:57:31
-    18       25       16        5     Tue Dec 22 08:57:31
-    18       25       19        5     Tue Dec 22 08:57:31
-    18       25       19        6     Tue Dec 22 08:57:31
-    18       25       22        6     Tue Dec 22 08:57:31
-    18       25       22        7     Tue Dec 22 08:57:31
-    18       25       25        7     Tue Dec 22 08:57:31
+    18        1        0        0     Tue Dec 22 15:40:22
+    18        2        0        0     Tue Dec 22 15:40:22
+    18        3        0        0     Tue Dec 22 15:40:22
+    18        4        0        0     Tue Dec 22 15:40:22
+    18        5        0        0     Tue Dec 22 15:40:22
+    18        6        0        0     Tue Dec 22 15:40:22
+    18        7        0        0     Tue Dec 22 15:40:22
+    18        8        0        0     Tue Dec 22 15:40:22
+    18        9        0        0     Tue Dec 22 15:40:23
+    18       10        0        0     Tue Dec 22 15:40:23
+    18       11        0        0     Tue Dec 22 15:40:23
+    18       12        0        0     Tue Dec 22 15:40:23
+    18       13        0        0     Tue Dec 22 15:40:23
+    18       14        0        0     Tue Dec 22 15:40:23
+    18       15        0        0     Tue Dec 22 15:40:23
+    18       16        0        0     Tue Dec 22 15:40:23
+    18       17        0        0     Tue Dec 22 15:40:23
+    18       18        0        0     Tue Dec 22 15:40:23
+    18       19        0        0     Tue Dec 22 15:40:23
+    18       20        0        0     Tue Dec 22 15:40:23
+    18       21        0        0     Tue Dec 22 15:40:23
+    18       22        0        0     Tue Dec 22 15:40:23
+    18       23        0        0     Tue Dec 22 15:40:23
+    18       24        0        0     Tue Dec 22 15:40:23
+    18       25        0        0     Tue Dec 22 15:40:23
+    18       25        0        1     Tue Dec 22 15:40:23
+    18       25        0        2     Tue Dec 22 15:40:23
+    18       25        7        2     Tue Dec 22 15:40:23
+    18       25       10        2     Tue Dec 22 15:40:23
+    18       25       10        3     Tue Dec 22 15:40:23
+    18       25       10        4     Tue Dec 22 15:40:23
+    18       25       14        4     Tue Dec 22 15:40:23
+    18       25       18        4     Tue Dec 22 15:40:23
+    18       25       18        5     Tue Dec 22 15:40:23
+    18       25       20        5     Tue Dec 22 15:40:23
+    18       25       20        6     Tue Dec 22 15:40:23
+    18       25       23        6     Tue Dec 22 15:40:23
+    18       25       23        7     Tue Dec 22 15:40:23
+    18       25       25        7     Tue Dec 22 15:40:23
 ----------------------------------------------------------
  After2 CONMP2...
-    19        1        0        0     Tue Dec 22 08:57:31
-    19        2        0        0     Tue Dec 22 08:57:31
-    19        3        0        0     Tue Dec 22 08:57:31
-    19        4        0        0     Tue Dec 22 08:57:31
-    19        5        0        0     Tue Dec 22 08:57:31
-    19        6        0        0     Tue Dec 22 08:57:31
-    19        7        0        0     Tue Dec 22 08:57:31
-    19        8        0        0     Tue Dec 22 08:57:32
-    19        9        0        0     Tue Dec 22 08:57:32
-    19       10        0        0     Tue Dec 22 08:57:32
-    19       11        0        0     Tue Dec 22 08:57:32
-    19       12        0        0     Tue Dec 22 08:57:32
-    19       13        0        0     Tue Dec 22 08:57:32
-    19       14        0        0     Tue Dec 22 08:57:32
-    19       15        0        0     Tue Dec 22 08:57:32
-    19       16        0        0     Tue Dec 22 08:57:32
-    19       17        0        0     Tue Dec 22 08:57:32
-    19       18        0        0     Tue Dec 22 08:57:32
-    19       19        0        0     Tue Dec 22 08:57:32
-    19       20        0        0     Tue Dec 22 08:57:32
-    19       21        0        0     Tue Dec 22 08:57:32
-    19       22        0        0     Tue Dec 22 08:57:32
-    19       23        0        0     Tue Dec 22 08:57:32
-    19       24        0        0     Tue Dec 22 08:57:32
-    19       25        0        0     Tue Dec 22 08:57:32
-    19       25        0        1     Tue Dec 22 08:57:32
-    19       25        7        1     Tue Dec 22 08:57:32
-    19       25        7        2     Tue Dec 22 08:57:32
-    19       25       10        2     Tue Dec 22 08:57:32
-    19       25       10        3     Tue Dec 22 08:57:32
-    19       25       14        3     Tue Dec 22 08:57:32
-    19       25       14        4     Tue Dec 22 08:57:32
-    19       25       14        5     Tue Dec 22 08:57:32
-    19       25       16        5     Tue Dec 22 08:57:32
-    19       25       19        5     Tue Dec 22 08:57:32
-    19       25       19        6     Tue Dec 22 08:57:32
-    19       25       19        7     Tue Dec 22 08:57:32
-    19       25       22        7     Tue Dec 22 08:57:32
-    19       25       25        7     Tue Dec 22 08:57:32
+    19        1        0        0     Tue Dec 22 15:40:23
+    19        2        0        0     Tue Dec 22 15:40:23
+    19        3        0        0     Tue Dec 22 15:40:23
+    19        4        0        0     Tue Dec 22 15:40:23
+    19        5        0        0     Tue Dec 22 15:40:23
+    19        6        0        0     Tue Dec 22 15:40:23
+    19        7        0        0     Tue Dec 22 15:40:23
+    19        8        0        0     Tue Dec 22 15:40:23
+    19        9        0        0     Tue Dec 22 15:40:23
+    19       10        0        0     Tue Dec 22 15:40:23
+    19       11        0        0     Tue Dec 22 15:40:23
+    19       12        0        0     Tue Dec 22 15:40:24
+    19       13        0        0     Tue Dec 22 15:40:24
+    19       14        0        0     Tue Dec 22 15:40:24
+    19       15        0        0     Tue Dec 22 15:40:24
+    19       16        0        0     Tue Dec 22 15:40:24
+    19       17        0        0     Tue Dec 22 15:40:24
+    19       18        0        0     Tue Dec 22 15:40:24
+    19       19        0        0     Tue Dec 22 15:40:24
+    19       20        0        0     Tue Dec 22 15:40:24
+    19       21        0        0     Tue Dec 22 15:40:24
+    19       22        0        0     Tue Dec 22 15:40:24
+    19       23        0        0     Tue Dec 22 15:40:24
+    19       24        0        0     Tue Dec 22 15:40:24
+    19       25        0        0     Tue Dec 22 15:40:24
+    19       25        0        1     Tue Dec 22 15:40:24
+    19       25        0        2     Tue Dec 22 15:40:24
+    19       25        7        2     Tue Dec 22 15:40:24
+    19       25       10        2     Tue Dec 22 15:40:24
+    19       25       10        3     Tue Dec 22 15:40:24
+    19       25       14        3     Tue Dec 22 15:40:24
+    19       25       14        4     Tue Dec 22 15:40:24
+    19       25       17        4     Tue Dec 22 15:40:24
+    19       25       17        5     Tue Dec 22 15:40:24
+    19       25       19        5     Tue Dec 22 15:40:24
+    19       25       19        6     Tue Dec 22 15:40:24
+    19       25       22        6     Tue Dec 22 15:40:24
+    19       25       22        7     Tue Dec 22 15:40:24
+    19       25       25        7     Tue Dec 22 15:40:24
 ----------------------------------------------------------
  After2 CONMP2...
-    20        1        0        0     Tue Dec 22 08:57:32
-    20        2        0        0     Tue Dec 22 08:57:32
-    20        3        0        0     Tue Dec 22 08:57:32
-    20        4        0        0     Tue Dec 22 08:57:32
-    20        5        0        0     Tue Dec 22 08:57:32
-    20        6        0        0     Tue Dec 22 08:57:32
-    20        7        0        0     Tue Dec 22 08:57:32
-    20        8        0        0     Tue Dec 22 08:57:32
-    20        9        0        0     Tue Dec 22 08:57:32
-    20       10        0        0     Tue Dec 22 08:57:33
-    20       11        0        0     Tue Dec 22 08:57:33
-    20       12        0        0     Tue Dec 22 08:57:33
-    20       13        0        0     Tue Dec 22 08:57:33
-    20       14        0        0     Tue Dec 22 08:57:33
-    20       15        0        0     Tue Dec 22 08:57:33
-    20       16        0        0     Tue Dec 22 08:57:33
-    20       17        0        0     Tue Dec 22 08:57:33
-    20       18        0        0     Tue Dec 22 08:57:33
-    20       19        0        0     Tue Dec 22 08:57:33
-    20       20        0        0     Tue Dec 22 08:57:33
-    20       21        0        0     Tue Dec 22 08:57:33
-    20       22        0        0     Tue Dec 22 08:57:33
-    20       23        0        0     Tue Dec 22 08:57:33
-    20       24        0        0     Tue Dec 22 08:57:33
-    20       25        0        0     Tue Dec 22 08:57:33
-    20       25        0        1     Tue Dec 22 08:57:33
-    20       25        7        1     Tue Dec 22 08:57:33
-    20       25        7        2     Tue Dec 22 08:57:33
-    20       25       10        2     Tue Dec 22 08:57:33
-    20       25       10        3     Tue Dec 22 08:57:33
-    20       25       14        3     Tue Dec 22 08:57:33
-    20       25       14        4     Tue Dec 22 08:57:33
-    20       25       14        5     Tue Dec 22 08:57:33
-    20       25       16        5     Tue Dec 22 08:57:33
-    20       25       19        5     Tue Dec 22 08:57:33
-    20       25       19        6     Tue Dec 22 08:57:33
-    20       25       19        7     Tue Dec 22 08:57:33
-    20       25       22        7     Tue Dec 22 08:57:33
-    20       25       25        7     Tue Dec 22 08:57:33
+    20        1        0        0     Tue Dec 22 15:40:24
+    20        2        0        0     Tue Dec 22 15:40:24
+    20        3        0        0     Tue Dec 22 15:40:24
+    20        4        0        0     Tue Dec 22 15:40:24
+    20        5        0        0     Tue Dec 22 15:40:24
+    20        6        0        0     Tue Dec 22 15:40:24
+    20        7        0        0     Tue Dec 22 15:40:24
+    20        8        0        0     Tue Dec 22 15:40:24
+    20        9        0        0     Tue Dec 22 15:40:24
+    20       10        0        0     Tue Dec 22 15:40:24
+    20       11        0        0     Tue Dec 22 15:40:24
+    20       12        0        0     Tue Dec 22 15:40:24
+    20       13        0        0     Tue Dec 22 15:40:25
+    20       14        0        0     Tue Dec 22 15:40:25
+    20       15        0        0     Tue Dec 22 15:40:25
+    20       16        0        0     Tue Dec 22 15:40:25
+    20       17        0        0     Tue Dec 22 15:40:25
+    20       18        0        0     Tue Dec 22 15:40:25
+    20       19        0        0     Tue Dec 22 15:40:25
+    20       20        0        0     Tue Dec 22 15:40:25
+    20       21        0        0     Tue Dec 22 15:40:25
+    20       22        0        0     Tue Dec 22 15:40:25
+    20       23        0        0     Tue Dec 22 15:40:25
+    20       24        0        0     Tue Dec 22 15:40:25
+    20       25        0        0     Tue Dec 22 15:40:25
+    20       25        0        1     Tue Dec 22 15:40:25
+    20       25        7        1     Tue Dec 22 15:40:25
+    20       25        7        2     Tue Dec 22 15:40:25
+    20       25       10        2     Tue Dec 22 15:40:25
+    20       25       10        3     Tue Dec 22 15:40:25
+    20       25       14        3     Tue Dec 22 15:40:25
+    20       25       14        4     Tue Dec 22 15:40:25
+    20       25       14        5     Tue Dec 22 15:40:25
+    20       25       16        5     Tue Dec 22 15:40:25
+    20       25       19        5     Tue Dec 22 15:40:25
+    20       25       19        6     Tue Dec 22 15:40:25
+    20       25       19        7     Tue Dec 22 15:40:25
+    20       25       22        7     Tue Dec 22 15:40:25
+    20       25       25        7     Tue Dec 22 15:40:25
 ----------------------------------------------------------
  After2 CONMP2...
-    21        1        0        0     Tue Dec 22 08:57:33
-    21        2        0        0     Tue Dec 22 08:57:33
-    21        3        0        0     Tue Dec 22 08:57:33
-    21        4        0        0     Tue Dec 22 08:57:33
-    21        5        0        0     Tue Dec 22 08:57:33
-    21        6        0        0     Tue Dec 22 08:57:33
-    21        7        0        0     Tue Dec 22 08:57:33
-    21        8        0        0     Tue Dec 22 08:57:33
-    21        9        0        0     Tue Dec 22 08:57:33
-    21       10        0        0     Tue Dec 22 08:57:33
-    21       11        0        0     Tue Dec 22 08:57:33
-    21       12        0        0     Tue Dec 22 08:57:33
-    21       13        0        0     Tue Dec 22 08:57:34
-    21       14        0        0     Tue Dec 22 08:57:34
-    21       15        0        0     Tue Dec 22 08:57:34
-    21       16        0        0     Tue Dec 22 08:57:34
-    21       17        0        0     Tue Dec 22 08:57:34
-    21       18        0        0     Tue Dec 22 08:57:34
-    21       19        0        0     Tue Dec 22 08:57:34
-    21       20        0        0     Tue Dec 22 08:57:34
-    21       21        0        0     Tue Dec 22 08:57:34
-    21       22        0        0     Tue Dec 22 08:57:34
-    21       23        0        0     Tue Dec 22 08:57:34
-    21       24        0        0     Tue Dec 22 08:57:34
-    21       25        0        0     Tue Dec 22 08:57:34
-    21       25        0        1     Tue Dec 22 08:57:34
-    21       25        7        1     Tue Dec 22 08:57:34
-    21       25        7        2     Tue Dec 22 08:57:34
-    21       25       11        2     Tue Dec 22 08:57:34
-    21       25       11        3     Tue Dec 22 08:57:34
-    21       25       14        3     Tue Dec 22 08:57:34
-    21       25       14        4     Tue Dec 22 08:57:34
-    21       25       14        5     Tue Dec 22 08:57:34
-    21       25       16        5     Tue Dec 22 08:57:34
-    21       25       19        5     Tue Dec 22 08:57:34
-    21       25       19        6     Tue Dec 22 08:57:34
-    21       25       19        7     Tue Dec 22 08:57:34
-    21       25       22        7     Tue Dec 22 08:57:34
-    21       25       25        7     Tue Dec 22 08:57:34
+    21        1        0        0     Tue Dec 22 15:40:25
+    21        2        0        0     Tue Dec 22 15:40:25
+    21        3        0        0     Tue Dec 22 15:40:25
+    21        4        0        0     Tue Dec 22 15:40:25
+    21        5        0        0     Tue Dec 22 15:40:25
+    21        6        0        0     Tue Dec 22 15:40:25
+    21        7        0        0     Tue Dec 22 15:40:25
+    21        8        0        0     Tue Dec 22 15:40:25
+    21        9        0        0     Tue Dec 22 15:40:25
+    21       10        0        0     Tue Dec 22 15:40:25
+    21       11        0        0     Tue Dec 22 15:40:25
+    21       12        0        0     Tue Dec 22 15:40:25
+    21       13        0        0     Tue Dec 22 15:40:25
+    21       14        0        0     Tue Dec 22 15:40:25
+    21       15        0        0     Tue Dec 22 15:40:25
+    21       16        0        0     Tue Dec 22 15:40:25
+    21       17        0        0     Tue Dec 22 15:40:25
+    21       18        0        0     Tue Dec 22 15:40:25
+    21       19        0        0     Tue Dec 22 15:40:25
+    21       20        0        0     Tue Dec 22 15:40:25
+    21       21        0        0     Tue Dec 22 15:40:26
+    21       22        0        0     Tue Dec 22 15:40:26
+    21       23        0        0     Tue Dec 22 15:40:26
+    21       24        0        0     Tue Dec 22 15:40:26
+    21       25        0        0     Tue Dec 22 15:40:26
+    21       25        0        1     Tue Dec 22 15:40:26
+    21       25        0        2     Tue Dec 22 15:40:26
+    21       25        3        2     Tue Dec 22 15:40:26
+    21       25        6        2     Tue Dec 22 15:40:26
+    21       25        6        3     Tue Dec 22 15:40:26
+    21       25       10        3     Tue Dec 22 15:40:26
+    21       25       10        4     Tue Dec 22 15:40:26
+    21       25       10        5     Tue Dec 22 15:40:26
+    21       25       13        5     Tue Dec 22 15:40:26
+    21       25       19        5     Tue Dec 22 15:40:26
+    21       25       19        6     Tue Dec 22 15:40:26
+    21       25       19        7     Tue Dec 22 15:40:26
+    21       25       22        7     Tue Dec 22 15:40:26
+    21       25       25        7     Tue Dec 22 15:40:26
 ----------------------------------------------------------
  After2 CONMP2...
-    22        1        0        0     Tue Dec 22 08:57:34
-    22        2        0        0     Tue Dec 22 08:57:34
-    22        3        0        0     Tue Dec 22 08:57:34
-    22        4        0        0     Tue Dec 22 08:57:34
-    22        5        0        0     Tue Dec 22 08:57:34
-    22        6        0        0     Tue Dec 22 08:57:34
-    22        7        0        0     Tue Dec 22 08:57:34
-    22        8        0        0     Tue Dec 22 08:57:34
-    22        9        0        0     Tue Dec 22 08:57:34
-    22       10        0        0     Tue Dec 22 08:57:34
-    22       11        0        0     Tue Dec 22 08:57:34
-    22       12        0        0     Tue Dec 22 08:57:34
-    22       13        0        0     Tue Dec 22 08:57:34
-    22       14        0        0     Tue Dec 22 08:57:34
-    22       15        0        0     Tue Dec 22 08:57:34
-    22       16        0        0     Tue Dec 22 08:57:34
-    22       17        0        0     Tue Dec 22 08:57:34
-    22       18        0        0     Tue Dec 22 08:57:35
-    22       19        0        0     Tue Dec 22 08:57:35
-    22       20        0        0     Tue Dec 22 08:57:35
-    22       21        0        0     Tue Dec 22 08:57:35
-    22       22        0        0     Tue Dec 22 08:57:35
-    22       23        0        0     Tue Dec 22 08:57:35
-    22       24        0        0     Tue Dec 22 08:57:35
-    22       25        0        0     Tue Dec 22 08:57:35
-    22       25        0        1     Tue Dec 22 08:57:35
-    22       25        0        2     Tue Dec 22 08:57:35
-    22       25        3        2     Tue Dec 22 08:57:35
-    22       25        6        2     Tue Dec 22 08:57:35
-    22       25        6        3     Tue Dec 22 08:57:35
-    22       25       10        3     Tue Dec 22 08:57:35
-    22       25       10        4     Tue Dec 22 08:57:35
-    22       25       16        4     Tue Dec 22 08:57:35
-    22       25       16        5     Tue Dec 22 08:57:35
-    22       25       19        5     Tue Dec 22 08:57:35
-    22       25       19        6     Tue Dec 22 08:57:35
-    22       25       22        6     Tue Dec 22 08:57:35
-    22       25       22        7     Tue Dec 22 08:57:35
-    22       25       25        7     Tue Dec 22 08:57:35
+    22        1        0        0     Tue Dec 22 15:40:26
+    22        2        0        0     Tue Dec 22 15:40:26
+    22        3        0        0     Tue Dec 22 15:40:26
+    22        4        0        0     Tue Dec 22 15:40:26
+    22        5        0        0     Tue Dec 22 15:40:26
+    22        6        0        0     Tue Dec 22 15:40:26
+    22        7        0        0     Tue Dec 22 15:40:26
+    22        8        0        0     Tue Dec 22 15:40:26
+    22        9        0        0     Tue Dec 22 15:40:26
+    22       10        0        0     Tue Dec 22 15:40:26
+    22       11        0        0     Tue Dec 22 15:40:26
+    22       12        0        0     Tue Dec 22 15:40:26
+    22       13        0        0     Tue Dec 22 15:40:26
+    22       14        0        0     Tue Dec 22 15:40:26
+    22       15        0        0     Tue Dec 22 15:40:26
+    22       16        0        0     Tue Dec 22 15:40:26
+    22       17        0        0     Tue Dec 22 15:40:26
+    22       18        0        0     Tue Dec 22 15:40:26
+    22       19        0        0     Tue Dec 22 15:40:26
+    22       20        0        0     Tue Dec 22 15:40:26
+    22       21        0        0     Tue Dec 22 15:40:26
+    22       22        0        0     Tue Dec 22 15:40:26
+    22       23        0        0     Tue Dec 22 15:40:26
+    22       24        0        0     Tue Dec 22 15:40:26
+    22       25        0        0     Tue Dec 22 15:40:26
+    22       25        0        1     Tue Dec 22 15:40:26
+    22       25        7        1     Tue Dec 22 15:40:26
+    22       25        7        2     Tue Dec 22 15:40:26
+    22       25       10        2     Tue Dec 22 15:40:26
+    22       25       10        3     Tue Dec 22 15:40:26
+    22       25       14        3     Tue Dec 22 15:40:26
+    22       25       14        4     Tue Dec 22 15:40:26
+    22       25       16        4     Tue Dec 22 15:40:26
+    22       25       16        5     Tue Dec 22 15:40:26
+    22       25       19        5     Tue Dec 22 15:40:26
+    22       25       19        6     Tue Dec 22 15:40:26
+    22       25       22        6     Tue Dec 22 15:40:26
+    22       25       22        7     Tue Dec 22 15:40:26
+    22       25       25        7     Tue Dec 22 15:40:26
 ----------------------------------------------------------
  After2 CONMP2...
-    23        1        0        0     Tue Dec 22 08:57:35
-    23        2        0        0     Tue Dec 22 08:57:35
-    23        3        0        0     Tue Dec 22 08:57:35
-    23        4        0        0     Tue Dec 22 08:57:35
-    23        5        0        0     Tue Dec 22 08:57:35
-    23        6        0        0     Tue Dec 22 08:57:35
-    23        7        0        0     Tue Dec 22 08:57:35
-    23        8        0        0     Tue Dec 22 08:57:35
-    23        9        0        0     Tue Dec 22 08:57:35
-    23       10        0        0     Tue Dec 22 08:57:35
-    23       11        0        0     Tue Dec 22 08:57:35
-    23       12        0        0     Tue Dec 22 08:57:35
-    23       13        0        0     Tue Dec 22 08:57:35
-    23       14        0        0     Tue Dec 22 08:57:35
-    23       15        0        0     Tue Dec 22 08:57:35
-    23       16        0        0     Tue Dec 22 08:57:35
-    23       17        0        0     Tue Dec 22 08:57:35
-    23       18        0        0     Tue Dec 22 08:57:35
-    23       19        0        0     Tue Dec 22 08:57:35
-    23       20        0        0     Tue Dec 22 08:57:35
-    23       21        0        0     Tue Dec 22 08:57:35
-    23       22        0        0     Tue Dec 22 08:57:35
-    23       23        0        0     Tue Dec 22 08:57:35
-    23       24        0        0     Tue Dec 22 08:57:35
-    23       25        0        0     Tue Dec 22 08:57:35
-    23       25        0        1     Tue Dec 22 08:57:35
-    23       25        7        1     Tue Dec 22 08:57:35
-    23       25        7        2     Tue Dec 22 08:57:35
-    23       25       11        2     Tue Dec 22 08:57:35
-    23       25       11        3     Tue Dec 22 08:57:35
-    23       25       14        3     Tue Dec 22 08:57:35
-    23       25       14        4     Tue Dec 22 08:57:35
-    23       25       14        5     Tue Dec 22 08:57:35
-    23       25       17        5     Tue Dec 22 08:57:35
-    23       25       19        5     Tue Dec 22 08:57:35
-    23       25       19        6     Tue Dec 22 08:57:35
-    23       25       22        6     Tue Dec 22 08:57:35
-    23       25       22        7     Tue Dec 22 08:57:35
-    23       25       25        7     Tue Dec 22 08:57:35
+    23        1        0        0     Tue Dec 22 15:40:26
+    23        2        0        0     Tue Dec 22 15:40:26
+    23        3        0        0     Tue Dec 22 15:40:26
+    23        4        0        0     Tue Dec 22 15:40:26
+    23        5        0        0     Tue Dec 22 15:40:26
+    23        6        0        0     Tue Dec 22 15:40:26
+    23        7        0        0     Tue Dec 22 15:40:26
+    23        8        0        0     Tue Dec 22 15:40:27
+    23        9        0        0     Tue Dec 22 15:40:27
+    23       10        0        0     Tue Dec 22 15:40:27
+    23       11        0        0     Tue Dec 22 15:40:27
+    23       12        0        0     Tue Dec 22 15:40:27
+    23       13        0        0     Tue Dec 22 15:40:27
+    23       14        0        0     Tue Dec 22 15:40:27
+    23       15        0        0     Tue Dec 22 15:40:27
+    23       16        0        0     Tue Dec 22 15:40:27
+    23       17        0        0     Tue Dec 22 15:40:27
+    23       18        0        0     Tue Dec 22 15:40:27
+    23       19        0        0     Tue Dec 22 15:40:27
+    23       20        0        0     Tue Dec 22 15:40:27
+    23       21        0        0     Tue Dec 22 15:40:27
+    23       22        0        0     Tue Dec 22 15:40:27
+    23       23        0        0     Tue Dec 22 15:40:27
+    23       24        0        0     Tue Dec 22 15:40:27
+    23       25        0        0     Tue Dec 22 15:40:27
+    23       25        0        1     Tue Dec 22 15:40:27
+    23       25        7        1     Tue Dec 22 15:40:27
+    23       25        7        2     Tue Dec 22 15:40:27
+    23       25       10        2     Tue Dec 22 15:40:27
+    23       25       10        3     Tue Dec 22 15:40:27
+    23       25       14        3     Tue Dec 22 15:40:27
+    23       25       14        4     Tue Dec 22 15:40:27
+    23       25       14        5     Tue Dec 22 15:40:27
+    23       25       16        5     Tue Dec 22 15:40:27
+    23       25       19        5     Tue Dec 22 15:40:27
+    23       25       19        6     Tue Dec 22 15:40:27
+    23       25       22        6     Tue Dec 22 15:40:27
+    23       25       22        7     Tue Dec 22 15:40:27
+    23       25       25        7     Tue Dec 22 15:40:27
 ----------------------------------------------------------
  After2 CONMP2...
-    24        1        0        0     Tue Dec 22 08:57:35
-    24        2        0        0     Tue Dec 22 08:57:35
-    24        3        0        0     Tue Dec 22 08:57:35
-    24        4        0        0     Tue Dec 22 08:57:35
-    24        5        0        0     Tue Dec 22 08:57:35
-    24        6        0        0     Tue Dec 22 08:57:35
-    24        7        0        0     Tue Dec 22 08:57:35
-    24        8        0        0     Tue Dec 22 08:57:36
-    24        9        0        0     Tue Dec 22 08:57:36
-    24       10        0        0     Tue Dec 22 08:57:36
-    24       11        0        0     Tue Dec 22 08:57:36
-    24       12        0        0     Tue Dec 22 08:57:36
-    24       13        0        0     Tue Dec 22 08:57:36
-    24       14        0        0     Tue Dec 22 08:57:36
-    24       15        0        0     Tue Dec 22 08:57:36
-    24       16        0        0     Tue Dec 22 08:57:36
-    24       17        0        0     Tue Dec 22 08:57:36
-    24       18        0        0     Tue Dec 22 08:57:36
-    24       19        0        0     Tue Dec 22 08:57:36
-    24       20        0        0     Tue Dec 22 08:57:36
-    24       21        0        0     Tue Dec 22 08:57:36
-    24       22        0        0     Tue Dec 22 08:57:36
-    24       23        0        0     Tue Dec 22 08:57:36
-    24       24        0        0     Tue Dec 22 08:57:36
-    24       25        0        0     Tue Dec 22 08:57:36
-    24       25        0        1     Tue Dec 22 08:57:36
-    24       25        7        1     Tue Dec 22 08:57:36
-    24       25        7        2     Tue Dec 22 08:57:36
-    24       25       11        2     Tue Dec 22 08:57:36
-    24       25       11        3     Tue Dec 22 08:57:36
-    24       25       15        3     Tue Dec 22 08:57:36
-    24       25       15        4     Tue Dec 22 08:57:36
-    24       25       15        5     Tue Dec 22 08:57:36
-    24       25       18        5     Tue Dec 22 08:57:36
-    24       25       20        5     Tue Dec 22 08:57:36
-    24       25       20        6     Tue Dec 22 08:57:36
-    24       25       23        6     Tue Dec 22 08:57:36
-    24       25       23        7     Tue Dec 22 08:57:36
-    24       25       25        7     Tue Dec 22 08:57:36
+    24        1        0        0     Tue Dec 22 15:40:27
+    24        2        0        0     Tue Dec 22 15:40:27
+    24        3        0        0     Tue Dec 22 15:40:27
+    24        4        0        0     Tue Dec 22 15:40:27
+    24        5        0        0     Tue Dec 22 15:40:27
+    24        6        0        0     Tue Dec 22 15:40:27
+    24        7        0        0     Tue Dec 22 15:40:27
+    24        8        0        0     Tue Dec 22 15:40:28
+    24        9        0        0     Tue Dec 22 15:40:28
+    24       10        0        0     Tue Dec 22 15:40:28
+    24       11        0        0     Tue Dec 22 15:40:28
+    24       12        0        0     Tue Dec 22 15:40:28
+    24       13        0        0     Tue Dec 22 15:40:28
+    24       14        0        0     Tue Dec 22 15:40:28
+    24       15        0        0     Tue Dec 22 15:40:28
+    24       16        0        0     Tue Dec 22 15:40:28
+    24       17        0        0     Tue Dec 22 15:40:28
+    24       18        0        0     Tue Dec 22 15:40:28
+    24       19        0        0     Tue Dec 22 15:40:28
+    24       20        0        0     Tue Dec 22 15:40:28
+    24       21        0        0     Tue Dec 22 15:40:28
+    24       22        0        0     Tue Dec 22 15:40:28
+    24       23        0        0     Tue Dec 22 15:40:28
+    24       24        0        0     Tue Dec 22 15:40:28
+    24       25        0        0     Tue Dec 22 15:40:28
+    24       25        0        1     Tue Dec 22 15:40:28
+    24       25        7        1     Tue Dec 22 15:40:28
+    24       25        7        2     Tue Dec 22 15:40:28
+    24       25       11        2     Tue Dec 22 15:40:28
+    24       25       11        3     Tue Dec 22 15:40:28
+    24       25       14        3     Tue Dec 22 15:40:28
+    24       25       14        4     Tue Dec 22 15:40:28
+    24       25       14        5     Tue Dec 22 15:40:28
+    24       25       17        5     Tue Dec 22 15:40:28
+    24       25       19        5     Tue Dec 22 15:40:28
+    24       25       19        6     Tue Dec 22 15:40:28
+    24       25       22        6     Tue Dec 22 15:40:28
+    24       25       22        7     Tue Dec 22 15:40:28
+    24       25       25        7     Tue Dec 22 15:40:28
 ----------------------------------------------------------
  After2 CONMP2...
-    25        1        0        0     Tue Dec 22 08:57:36
-    25        2        0        0     Tue Dec 22 08:57:36
-    25        3        0        0     Tue Dec 22 08:57:36
-    25        4        0        0     Tue Dec 22 08:57:36
-    25        5        0        0     Tue Dec 22 08:57:36
-    25        6        0        0     Tue Dec 22 08:57:36
-    25        7        0        0     Tue Dec 22 08:57:36
-    25        8        0        0     Tue Dec 22 08:57:37
-    25        9        0        0     Tue Dec 22 08:57:37
-    25       10        0        0     Tue Dec 22 08:57:37
-    25       11        0        0     Tue Dec 22 08:57:37
-    25       12        0        0     Tue Dec 22 08:57:37
-    25       13        0        0     Tue Dec 22 08:57:37
-    25       14        0        0     Tue Dec 22 08:57:37
-    25       15        0        0     Tue Dec 22 08:57:37
-    25       16        0        0     Tue Dec 22 08:57:37
-    25       17        0        0     Tue Dec 22 08:57:37
-    25       18        0        0     Tue Dec 22 08:57:37
-    25       19        0        0     Tue Dec 22 08:57:37
-    25       20        0        0     Tue Dec 22 08:57:37
-    25       21        0        0     Tue Dec 22 08:57:37
-    25       22        0        0     Tue Dec 22 08:57:37
-    25       23        0        0     Tue Dec 22 08:57:37
-    25       24        0        0     Tue Dec 22 08:57:37
-    25       25        0        0     Tue Dec 22 08:57:37
-    25       25        0        1     Tue Dec 22 08:57:37
-    25       25        7        1     Tue Dec 22 08:57:37
-    25       25        7        2     Tue Dec 22 08:57:37
-    25       25       11        2     Tue Dec 22 08:57:37
-    25       25       11        3     Tue Dec 22 08:57:37
-    25       25       14        3     Tue Dec 22 08:57:37
-    25       25       14        4     Tue Dec 22 08:57:37
-    25       25       14        5     Tue Dec 22 08:57:37
-    25       25       17        5     Tue Dec 22 08:57:37
-    25       25       19        5     Tue Dec 22 08:57:37
-    25       25       19        6     Tue Dec 22 08:57:37
-    25       25       22        6     Tue Dec 22 08:57:37
-    25       25       22        7     Tue Dec 22 08:57:37
-    25       25       25        7     Tue Dec 22 08:57:37
+    25        1        0        0     Tue Dec 22 15:40:28
+    25        2        0        0     Tue Dec 22 15:40:28
+    25        3        0        0     Tue Dec 22 15:40:28
+    25        4        0        0     Tue Dec 22 15:40:28
+    25        5        0        0     Tue Dec 22 15:40:28
+    25        6        0        0     Tue Dec 22 15:40:28
+    25        7        0        0     Tue Dec 22 15:40:28
+    25        8        0        0     Tue Dec 22 15:40:28
+    25        9        0        0     Tue Dec 22 15:40:28
+    25       10        0        0     Tue Dec 22 15:40:29
+    25       11        0        0     Tue Dec 22 15:40:29
+    25       12        0        0     Tue Dec 22 15:40:29
+    25       13        0        0     Tue Dec 22 15:40:29
+    25       14        0        0     Tue Dec 22 15:40:29
+    25       15        0        0     Tue Dec 22 15:40:29
+    25       16        0        0     Tue Dec 22 15:40:29
+    25       17        0        0     Tue Dec 22 15:40:29
+    25       18        0        0     Tue Dec 22 15:40:29
+    25       19        0        0     Tue Dec 22 15:40:29
+    25       20        0        0     Tue Dec 22 15:40:29
+    25       21        0        0     Tue Dec 22 15:40:29
+    25       22        0        0     Tue Dec 22 15:40:29
+    25       23        0        0     Tue Dec 22 15:40:29
+    25       24        0        0     Tue Dec 22 15:40:29
+    25       25        0        0     Tue Dec 22 15:40:29
+    25       25        0        1     Tue Dec 22 15:40:29
+    25       25        7        1     Tue Dec 22 15:40:29
+    25       25        7        2     Tue Dec 22 15:40:29
+    25       25       10        2     Tue Dec 22 15:40:29
+    25       25       10        3     Tue Dec 22 15:40:29
+    25       25       14        3     Tue Dec 22 15:40:29
+    25       25       14        4     Tue Dec 22 15:40:29
+    25       25       14        5     Tue Dec 22 15:40:29
+    25       25       17        5     Tue Dec 22 15:40:29
+    25       25       19        5     Tue Dec 22 15:40:29
+    25       25       19        6     Tue Dec 22 15:40:29
+    25       25       19        7     Tue Dec 22 15:40:29
+    25       25       22        7     Tue Dec 22 15:40:29
+    25       25       25        7     Tue Dec 22 15:40:29
 ----------------------------------------------------------
  After2 CONMP2...
-    26        1        0        0     Tue Dec 22 08:57:37
-    26        2        0        0     Tue Dec 22 08:57:37
-    26        3        0        0     Tue Dec 22 08:57:37
-    26        4        0        0     Tue Dec 22 08:57:37
-    26        5        0        0     Tue Dec 22 08:57:37
-    26        6        0        0     Tue Dec 22 08:57:37
-    26        7        0        0     Tue Dec 22 08:57:37
-    26        8        0        0     Tue Dec 22 08:57:37
-    26        9        0        0     Tue Dec 22 08:57:38
-    26       10        0        0     Tue Dec 22 08:57:38
-    26       11        0        0     Tue Dec 22 08:57:38
-    26       12        0        0     Tue Dec 22 08:57:38
-    26       13        0        0     Tue Dec 22 08:57:38
-    26       14        0        0     Tue Dec 22 08:57:38
-    26       15        0        0     Tue Dec 22 08:57:38
-    26       16        0        0     Tue Dec 22 08:57:38
-    26       17        0        0     Tue Dec 22 08:57:38
-    26       18        0        0     Tue Dec 22 08:57:38
-    26       19        0        0     Tue Dec 22 08:57:38
-    26       20        0        0     Tue Dec 22 08:57:38
-    26       21        0        0     Tue Dec 22 08:57:38
-    26       22        0        0     Tue Dec 22 08:57:38
-    26       23        0        0     Tue Dec 22 08:57:38
-    26       24        0        0     Tue Dec 22 08:57:38
-    26       25        0        0     Tue Dec 22 08:57:38
-    26       25        0        1     Tue Dec 22 08:57:38
-    26       25        7        1     Tue Dec 22 08:57:38
-    26       25        7        2     Tue Dec 22 08:57:38
-    26       25       11        2     Tue Dec 22 08:57:38
-    26       25       11        3     Tue Dec 22 08:57:38
-    26       25       14        3     Tue Dec 22 08:57:38
-    26       25       14        4     Tue Dec 22 08:57:38
-    26       25       14        5     Tue Dec 22 08:57:38
-    26       25       17        5     Tue Dec 22 08:57:38
-    26       25       19        5     Tue Dec 22 08:57:38
-    26       25       19        6     Tue Dec 22 08:57:38
-    26       25       22        6     Tue Dec 22 08:57:38
-    26       25       22        7     Tue Dec 22 08:57:38
-    26       25       25        7     Tue Dec 22 08:57:38
+    26        1        0        0     Tue Dec 22 15:40:29
+    26        2        0        0     Tue Dec 22 15:40:29
+    26        3        0        0     Tue Dec 22 15:40:29
+    26        4        0        0     Tue Dec 22 15:40:29
+    26        5        0        0     Tue Dec 22 15:40:29
+    26        6        0        0     Tue Dec 22 15:40:29
+    26        7        0        0     Tue Dec 22 15:40:29
+    26        8        0        0     Tue Dec 22 15:40:29
+    26        9        0        0     Tue Dec 22 15:40:29
+    26       10        0        0     Tue Dec 22 15:40:29
+    26       11        0        0     Tue Dec 22 15:40:29
+    26       12        0        0     Tue Dec 22 15:40:29
+    26       13        0        0     Tue Dec 22 15:40:30
+    26       14        0        0     Tue Dec 22 15:40:30
+    26       15        0        0     Tue Dec 22 15:40:30
+    26       16        0        0     Tue Dec 22 15:40:30
+    26       17        0        0     Tue Dec 22 15:40:30
+    26       18        0        0     Tue Dec 22 15:40:30
+    26       19        0        0     Tue Dec 22 15:40:30
+    26       20        0        0     Tue Dec 22 15:40:30
+    26       21        0        0     Tue Dec 22 15:40:30
+    26       22        0        0     Tue Dec 22 15:40:30
+    26       23        0        0     Tue Dec 22 15:40:30
+    26       24        0        0     Tue Dec 22 15:40:30
+    26       25        0        0     Tue Dec 22 15:40:30
+    26       25        0        1     Tue Dec 22 15:40:30
+    26       25        0        2     Tue Dec 22 15:40:30
+    26       25        3        2     Tue Dec 22 15:40:30
+    26       25        6        2     Tue Dec 22 15:40:30
+    26       25        6        3     Tue Dec 22 15:40:30
+    26       25       10        3     Tue Dec 22 15:40:30
+    26       25       10        4     Tue Dec 22 15:40:30
+    26       25       10        5     Tue Dec 22 15:40:30
+    26       25       13        5     Tue Dec 22 15:40:30
+    26       25       19        5     Tue Dec 22 15:40:30
+    26       25       19        6     Tue Dec 22 15:40:30
+    26       25       22        6     Tue Dec 22 15:40:30
+    26       25       22        7     Tue Dec 22 15:40:30
+    26       25       25        7     Tue Dec 22 15:40:30
 ----------------------------------------------------------
  After2 CONMP2...
-    27        1        0        0     Tue Dec 22 08:57:38
-    27        2        0        0     Tue Dec 22 08:57:38
-    27        3        0        0     Tue Dec 22 08:57:38
-    27        4        0        0     Tue Dec 22 08:57:38
-    27        5        0        0     Tue Dec 22 08:57:38
-    27        6        0        0     Tue Dec 22 08:57:38
-    27        7        0        0     Tue Dec 22 08:57:38
-    27        8        0        0     Tue Dec 22 08:57:38
-    27        9        0        0     Tue Dec 22 08:57:38
-    27       10        0        0     Tue Dec 22 08:57:38
-    27       11        0        0     Tue Dec 22 08:57:38
-    27       12        0        0     Tue Dec 22 08:57:39
-    27       13        0        0     Tue Dec 22 08:57:39
-    27       14        0        0     Tue Dec 22 08:57:39
-    27       15        0        0     Tue Dec 22 08:57:39
-    27       16        0        0     Tue Dec 22 08:57:39
-    27       17        0        0     Tue Dec 22 08:57:39
-    27       18        0        0     Tue Dec 22 08:57:39
-    27       19        0        0     Tue Dec 22 08:57:39
-    27       20        0        0     Tue Dec 22 08:57:39
-    27       21        0        0     Tue Dec 22 08:57:39
-    27       22        0        0     Tue Dec 22 08:57:39
-    27       23        0        0     Tue Dec 22 08:57:39
-    27       24        0        0     Tue Dec 22 08:57:39
-    27       25        0        0     Tue Dec 22 08:57:39
-    27       25        0        1     Tue Dec 22 08:57:39
-    27       25        7        1     Tue Dec 22 08:57:39
-    27       25        7        2     Tue Dec 22 08:57:39
-    27       25       11        2     Tue Dec 22 08:57:39
-    27       25       11        3     Tue Dec 22 08:57:39
-    27       25       11        4     Tue Dec 22 08:57:39
-    27       25       14        4     Tue Dec 22 08:57:39
-    27       25       17        4     Tue Dec 22 08:57:39
-    27       25       17        5     Tue Dec 22 08:57:39
-    27       25       19        5     Tue Dec 22 08:57:39
-    27       25       19        6     Tue Dec 22 08:57:39
-    27       25       22        6     Tue Dec 22 08:57:39
-    27       25       22        7     Tue Dec 22 08:57:39
-    27       25       25        7     Tue Dec 22 08:57:39
+    27        1        0        0     Tue Dec 22 15:40:30
+    27        2        0        0     Tue Dec 22 15:40:30
+    27        3        0        0     Tue Dec 22 15:40:30
+    27        4        0        0     Tue Dec 22 15:40:30
+    27        5        0        0     Tue Dec 22 15:40:30
+    27        6        0        0     Tue Dec 22 15:40:30
+    27        7        0        0     Tue Dec 22 15:40:30
+    27        8        0        0     Tue Dec 22 15:40:30
+    27        9        0        0     Tue Dec 22 15:40:30
+    27       10        0        0     Tue Dec 22 15:40:30
+    27       11        0        0     Tue Dec 22 15:40:30
+    27       12        0        0     Tue Dec 22 15:40:30
+    27       13        0        0     Tue Dec 22 15:40:30
+    27       14        0        0     Tue Dec 22 15:40:30
+    27       15        0        0     Tue Dec 22 15:40:30
+    27       16        0        0     Tue Dec 22 15:40:30
+    27       17        0        0     Tue Dec 22 15:40:30
+    27       18        0        0     Tue Dec 22 15:40:30
+    27       19        0        0     Tue Dec 22 15:40:31
+    27       20        0        0     Tue Dec 22 15:40:31
+    27       21        0        0     Tue Dec 22 15:40:31
+    27       22        0        0     Tue Dec 22 15:40:31
+    27       23        0        0     Tue Dec 22 15:40:31
+    27       24        0        0     Tue Dec 22 15:40:31
+    27       25        0        0     Tue Dec 22 15:40:31
+    27       25        0        1     Tue Dec 22 15:40:31
+    27       25        3        1     Tue Dec 22 15:40:31
+    27       25        3        2     Tue Dec 22 15:40:31
+    27       25        6        2     Tue Dec 22 15:40:31
+    27       25        6        3     Tue Dec 22 15:40:31
+    27       25       10        3     Tue Dec 22 15:40:31
+    27       25       10        4     Tue Dec 22 15:40:31
+    27       25       16        4     Tue Dec 22 15:40:31
+    27       25       16        5     Tue Dec 22 15:40:31
+    27       25       19        5     Tue Dec 22 15:40:31
+    27       25       19        6     Tue Dec 22 15:40:31
+    27       25       22        6     Tue Dec 22 15:40:31
+    27       25       22        7     Tue Dec 22 15:40:31
+    27       25       25        7     Tue Dec 22 15:40:31
 ----------------------------------------------------------
  After2 CONMP2...
-    28        1        0        0     Tue Dec 22 08:57:39
-    28        2        0        0     Tue Dec 22 08:57:39
-    28        3        0        0     Tue Dec 22 08:57:39
-    28        4        0        0     Tue Dec 22 08:57:39
-    28        5        0        0     Tue Dec 22 08:57:39
-    28        6        0        0     Tue Dec 22 08:57:39
-    28        7        0        0     Tue Dec 22 08:57:39
-    28        8        0        0     Tue Dec 22 08:57:39
-    28        9        0        0     Tue Dec 22 08:57:39
-    28       10        0        0     Tue Dec 22 08:57:39
-    28       11        0        0     Tue Dec 22 08:57:39
-    28       12        0        0     Tue Dec 22 08:57:39
-    28       13        0        0     Tue Dec 22 08:57:39
-    28       14        0        0     Tue Dec 22 08:57:39
-    28       15        0        0     Tue Dec 22 08:57:39
-    28       16        0        0     Tue Dec 22 08:57:39
-    28       17        0        0     Tue Dec 22 08:57:40
-    28       18        0        0     Tue Dec 22 08:57:40
-    28       19        0        0     Tue Dec 22 08:57:40
-    28       20        0        0     Tue Dec 22 08:57:40
-    28       21        0        0     Tue Dec 22 08:57:40
-    28       22        0        0     Tue Dec 22 08:57:40
-    28       23        0        0     Tue Dec 22 08:57:40
-    28       24        0        0     Tue Dec 22 08:57:40
-    28       25        0        0     Tue Dec 22 08:57:40
-    28       25        0        1     Tue Dec 22 08:57:40
-    28       25        2        1     Tue Dec 22 08:57:40
-    28       25        2        2     Tue Dec 22 08:57:40
-    28       25        6        2     Tue Dec 22 08:57:40
-    28       25        6        3     Tue Dec 22 08:57:40
-    28       25        6        4     Tue Dec 22 08:57:40
-    28       25       10        4     Tue Dec 22 08:57:40
-    28       25       14        4     Tue Dec 22 08:57:40
-    28       25       14        5     Tue Dec 22 08:57:40
-    28       25       20        5     Tue Dec 22 08:57:40
-    28       25       20        6     Tue Dec 22 08:57:40
-    28       25       23        6     Tue Dec 22 08:57:40
-    28       25       23        7     Tue Dec 22 08:57:40
-    28       25       25        7     Tue Dec 22 08:57:40
+    28        1        0        0     Tue Dec 22 15:40:31
+    28        2        0        0     Tue Dec 22 15:40:31
+    28        3        0        0     Tue Dec 22 15:40:31
+    28        4        0        0     Tue Dec 22 15:40:31
+    28        5        0        0     Tue Dec 22 15:40:31
+    28        6        0        0     Tue Dec 22 15:40:31
+    28        7        0        0     Tue Dec 22 15:40:31
+    28        8        0        0     Tue Dec 22 15:40:31
+    28        9        0        0     Tue Dec 22 15:40:31
+    28       10        0        0     Tue Dec 22 15:40:31
+    28       11        0        0     Tue Dec 22 15:40:31
+    28       12        0        0     Tue Dec 22 15:40:31
+    28       13        0        0     Tue Dec 22 15:40:31
+    28       14        0        0     Tue Dec 22 15:40:31
+    28       15        0        0     Tue Dec 22 15:40:31
+    28       16        0        0     Tue Dec 22 15:40:31
+    28       17        0        0     Tue Dec 22 15:40:31
+    28       18        0        0     Tue Dec 22 15:40:31
+    28       19        0        0     Tue Dec 22 15:40:31
+    28       20        0        0     Tue Dec 22 15:40:31
+    28       21        0        0     Tue Dec 22 15:40:31
+    28       22        0        0     Tue Dec 22 15:40:31
+    28       23        0        0     Tue Dec 22 15:40:31
+    28       24        0        0     Tue Dec 22 15:40:31
+    28       25        0        0     Tue Dec 22 15:40:31
+    28       25        0        1     Tue Dec 22 15:40:31
+    28       25        3        1     Tue Dec 22 15:40:31
+    28       25        3        2     Tue Dec 22 15:40:31
+    28       25        6        2     Tue Dec 22 15:40:31
+    28       25        6        3     Tue Dec 22 15:40:31
+    28       25       10        3     Tue Dec 22 15:40:31
+    28       25       10        4     Tue Dec 22 15:40:31
+    28       25       16        4     Tue Dec 22 15:40:31
+    28       25       16        5     Tue Dec 22 15:40:31
+    28       25       19        5     Tue Dec 22 15:40:31
+    28       25       19        6     Tue Dec 22 15:40:31
+    28       25       22        6     Tue Dec 22 15:40:31
+    28       25       22        7     Tue Dec 22 15:40:31
+    28       25       25        7     Tue Dec 22 15:40:31
 ----------------------------------------------------------
  After2 CONMP2...
  After3 CONMP2...           7
@@ -2366,46 +2366,46 @@ set in input:         2
 ** Master:
  Time used in MP2CAL is:    0.02 seconds
 ** Node :   1
- Time used in CALDIS is:   50.90 seconds
- Time used in MS4IN1 is:   45.77 seconds
+ Time used in CALDIS is:   54.22 seconds
+ Time used in MS4IN1 is:   49.09 seconds
  Time used in TQTRNS is:    0.24 seconds
  Time used in LQTRNS is:    0.46 seconds
 ** Node :   2
- Time used in CALDIS is:   1 minute  12 seconds
- Time used in MS4IN1 is:   59.12 seconds
- Time used in TQTRNS is:    0.24 seconds
- Time used in LQTRNS is:    0.44 seconds
+ Time used in CALDIS is:   1 minute  11 seconds
+ Time used in MS4IN1 is:   1 minute   0 seconds
+ Time used in TQTRNS is:    0.22 seconds
+ Time used in LQTRNS is:    0.43 seconds
 ** Node :   3
- Time used in CALDIS is:   1 minute   8 seconds
- Time used in MS4IN1 is:   57.21 seconds
- Time used in TQTRNS is:    0.19 seconds
- Time used in LQTRNS is:    0.46 seconds
-** Node :   4
- Time used in CALDIS is:   50.12 seconds
- Time used in MS4IN1 is:   44.32 seconds
- Time used in TQTRNS is:    0.20 seconds
+ Time used in CALDIS is:   1 minute   3 seconds
+ Time used in MS4IN1 is:   51.69 seconds
+ Time used in TQTRNS is:    0.26 seconds
  Time used in LQTRNS is:    0.45 seconds
+** Node :   4
+ Time used in CALDIS is:   54.60 seconds
+ Time used in MS4IN1 is:   48.96 seconds
+ Time used in TQTRNS is:    0.19 seconds
+ Time used in LQTRNS is:    0.43 seconds
 ** Node :   5
- Time used in CALDIS is:   1 minute   0 seconds
- Time used in MS4IN1 is:   51.29 seconds
- Time used in TQTRNS is:    0.22 seconds
- Time used in LQTRNS is:    0.42 seconds
-** Node :   6
- Time used in CALDIS is:   1 minute   6 seconds
- Time used in MS4IN1 is:   55.65 seconds
- Time used in TQTRNS is:    0.20 seconds
+ Time used in CALDIS is:   1 minute   2 seconds
+ Time used in MS4IN1 is:   52.26 seconds
+ Time used in TQTRNS is:    0.21 seconds
  Time used in LQTRNS is:    0.44 seconds
+** Node :   6
+ Time used in CALDIS is:   56.54 seconds
+ Time used in MS4IN1 is:   48.86 seconds
+ Time used in TQTRNS is:    0.17 seconds
+ Time used in LQTRNS is:    0.42 seconds
 ** Node :   7
- Time used in CALDIS is:   57.77 seconds
- Time used in MS4IN1 is:   50.57 seconds
- Time used in TQTRNS is:    0.22 seconds
+ Time used in CALDIS is:   1 minute   2 seconds
+ Time used in MS4IN1 is:   53.19 seconds
+ Time used in TQTRNS is:    0.21 seconds
  Time used in LQTRNS is:    0.43 seconds
  After5 CONMP2...
 
  Overview of calculated energies
-@ SCF energy :                             -2704.514877034541769
-@ MP2 correlation energy :                    -0.862762559761993
-@ Total MP2 energy :                       -2705.377639594303673
+@ SCF energy :                             -2704.514877034539950
+@ MP2 correlation energy :                    -0.862762559760387
+@ Total MP2 energy :                       -2705.377639594300490
 
  * Closing HDF5 checkpoint file 
     - Checkpoint file contains all required data, can be used for restarts
@@ -2417,11 +2417,11 @@ set in input:         2
 
 
  
-     Date and time (Linux)  : Tue Dec 22 08:57:40 2026
+     Date and time (Linux)  : Tue Dec 22 15:40:31 2026
      Host name              : nn1                                     
 
->>>> Node 0, utime: 28, stime: 14, minflt: 64370, majflt: 0, nvcsw: 12032, nivcsw: 200, maxrss: 253552
->>>> Total WALL time used in DIRAC: 26s
+>>>> Node 0, utime: 28, stime: 14, minflt: 64128, majflt: 2, nvcsw: 12018, nivcsw: 242, maxrss: 235788
+>>>> Total WALL time used in DIRAC: 25s
   
   Dynamical Memory Usage Summary for Master
   

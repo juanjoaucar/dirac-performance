@@ -1,0 +1,81 @@
+Test,Description,Property,N. of Atoms,Method,Basis Functions,Extra Information,cores,time [s],peak RAM [Mb]
+1,Energy with X2C(xamfi). Molecular calculation with 250 basis functions.,Energy,2,X2C(xamfi),250,---,1,154.2,576.1
+,,,,,,,2,82.5,708.1
+,,,,,,,4,46.4,1043.7
+,,,,,,,8,31.8,1706.1
+,,,,,,,16,21.1,2972.9
+,,,,,,,32,29.8,6873.1
+,,,,,,,64,30.1,10675.8
+,,,,,,,128,20.6,25361.7
+2,Energy with X2C(xamfi)-CCSD. Molecular calculation with 252 basis functions. 184 spinors in active space.,Energy,2,X2C(xamfi)-CCSD,252,184 spinors in active space.,1,227.2,1811.9
+,,,,,,,2,168.2,2319.4
+,,,,,,,4,117.3,3679.3
+,,,,,,,8,104.5,7273.0
+,,,,,,,16,95.2,14298.1
+,,,,,,,32,100.3,28572.7
+,,,,,,,64,134.5,55818.7
+,,,,,,,128,193.9,110699.5
+3,Energy with DHF. Molecular calculation with X basis functions.,Energy,2,DHF,X,---,1,195.8,273.2
+,,,,,,,2,117.4,410.7
+,,,,,,,4,83.2,682.4
+,,,,,,,8,50.7,1224.9
+,,,,,,,16,33.8,2262.5
+,,,,,,,32,28.6,6851.0
+,,,,,,,64,29.7,12738.9
+,,,,,,,128,22.4,24629.4
+4,EFG with DHF. Molecular calculation with X basis functions.,EFG,5,DHF,X,---,1,129.1,335.0
+,,,,,,,2,84.5,463.4
+,,,,,,,4,42.2,711.2
+,,,,,,,8,23.8,1208.3
+,,,,,,,16,27.1,2160.9
+,,,,,,,32,17.4,4822.4
+,,,,,,,64,15.7,2862.5
+,,,,,,,128,21.8,19016.5
+5,EFG with CCSD. Molecular calculation with X basis functions. 152 spinors in active space.,EFG,2,CCSD,X,152 spinors in active space.,1,347.5,1598.3
+,,,,,,,2,295.4,3105.6
+,,,,,,,4,238.5,6052.0
+,,,,,,,8,268.6,12075.1
+,,,,,,,16,251.1,23878.1
+,,,,,,,32,269.9,47475.8
+,,,,,,,64,345.1,94703.1
+,,,,,,,128,619.5,177536.3
+6,Shielding with DHF. London orbitals. Molecular calculation with X basis functions.,Shielding,2,DHF,X,---,1,75.7,332.1
+,,,,,,,2,44.0,446.5
+,,,,,,,4,33.3,728.4
+,,,,,,,8,35.8,1254.2
+,,,,,,,16,17.3,2325.6
+,,,,,,,32,18.7,4124.8
+,,,,,,,64,14.5,2860.9
+,,,,,,,128,6.4,5351.2
+7,PVC to EFG with DHF. Molecular calculation with X basis functions.,PVC to EFG,4,DHF,X,---,1,204.0,254.7
+,,,,,,,2,110.6,410.7
+,,,,,,,4,61.5,698.7
+,,,,,,,8,38.7,1270.4
+,,,,,,,16,20.2,2390.4
+,,,,,,,32,21.5,4989.6
+,,,,,,,64,15.4,9325.0
+,,,,,,,128,6.2,5445.0
+8,Energy with DHF-MP2. Molecular calculation with 130 basis functions. 13 occupied spinors in active space.,Energy,2,DHF-MP2,130,"Frozen-core MP2: 13 active occupied spinors, 108 active virtuals, .IJTSK 2 (memory-limited task batching).",1,167.2,312.4
+,,,,,,,2,179.4,409.8
+,,,,,,,4,60.0,895.6
+,,,,,,,8,53.3,1855.3
+,,,,,,,16,53.5,3597.4
+,,,,,,,32,42.8,7344.9
+,,,,,,,64,35.3,12810.1
+,,,,,,,128,30.2,16961.5
+9,Energy with X2C-DFT(PBE0). Molecular calculation with 334 basis functions.,Energy,2,X2C-DFT(PBE0),334,---,1,58.5,436.6
+,,,,,,,2,34.3,455.8
+,,,,,,,4,17.4,684.8
+,,,,,,,8,11.8,1130.1
+,,,,,,,16,25.6,1995.0
+,,,,,,,32,9.1,4127.5
+,,,,,,,64,13.3,8023.0
+,,,,,,,128,10.6,15589.6
+10,"Energy with X2C, open shell. Molecular calculation with 250 basis functions. BrO radical (doublet, 1 unpaired electron).",Energy,2,X2C (open shell),250,Open-shell doublet: .CLOSED SHELL 42 / .OPEN SHELL 1 / 1/2.,1,77.4,344.8
+,,,,,,,2,53.6,472.2
+,,,,,,,4,37.0,690.7
+,,,,,,,8,15.4,1142.4
+,,,,,,,16,25.5,1966.9
+,,,,,,,32,20.1,3715.7
+,,,,,,,64,11.5,7226.8
+,,,,,,,128,23.7,14162.5

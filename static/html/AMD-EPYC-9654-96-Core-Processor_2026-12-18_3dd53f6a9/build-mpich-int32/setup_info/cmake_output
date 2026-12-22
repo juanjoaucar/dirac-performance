@@ -70,7 +70,7 @@
 -- CMake version: 4.2.1
 -- CMake generator: Unix Makefiles
 -- CMake build type: Release
--- Configuration time: 2026-12-22 09:10:48.320717+00:00
+-- Configuration time: 2026-12-22 15:55:26.426980+00:00
 -- Fortran compiler ID: GNU
 -- Fortran compiler: /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 -- Fortran compiler version: GNU 15.2.0
@@ -95,6 +95,6 @@
 -- Copied DIRAC basis set directories into the build directory
 -- Copied data schema and python utilities into the build directory
 -- Set CDash default timeout for single test set to 1500 seconds. Overwritten by test's TIMEOUT property label and, ultimatively, by pam timeout setting.
--- Configuring done (108.7s)
--- Generating done (9.7s)
+-- Configuring done (35.5s)
+-- Generating done (6.8s)
 -- Build files have been written to: /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/AMD-EPYC-9654-96-Core-Processor/build-mpich-int32

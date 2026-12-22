@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -256,7 +256,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 08:52:11 2026
+     Date and time (Linux)  : Tue Dec 22 15:34:08 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -899,18 +899,6 @@ cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-a sufficiently small number. This error typically occurs when the software that relies on
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
-cpu cores than what OpenBLAS was configured to handle.
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
@@ -924,18 +912,12 @@ OpenBLAS : Program is Terminated. Because you tried to allocate too many memory 
 This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
 with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
 a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
-This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
-with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
-a sufficiently small number. This error typically occurs when the software that relies on
-OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
-cpu cores than what OpenBLAS was configured to handle.
 OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
 cpu cores than what OpenBLAS was configured to handle.
 
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
-=   PID 3135754 RUNNING AT nn1
+=   PID 3771419 RUNNING AT nn1
 =   EXIT CODE: 139
 =   CLEANING UP REMAINING PROCESSES
 =   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
@@ -957,19 +939,7 @@ Backtrace for this error:
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
-Backtrace for this error:
-
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
-
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
-
-Backtrace for this error:
 
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
@@ -979,20 +949,20 @@ Backtrace for this error:
 
 Backtrace for this error:
 
-Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+Backtrace for this error:
 
 Backtrace for this error:
-#0  0x150c2b281d95 in ???
-#1  0x150c2b280d85 in ???
-#2  0x150c29ccacaf in ???
-#3  0x150c2cd98ab8 in ???
-#4  0x150c2b8a1e90 in ???
-#5  0x150c2b764239 in ???
+#0  0x14ab74903d95 in ???
+#1  0x14ab74902d85 in ???
+#2  0x14ab7334ecaf in ???
+#3  0x14ab76418ab8 in ???
+#4  0x14ab74f21e90 in ???
+#5  0x14ab74de4239 in ???
 #6  0x172466e in apply_wy_block
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:494
 #7  0x172466e in __fd_herm_MOD_backtr_blocks._omp_fn.0
 	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:421
-#8  0x150c29ef748d in ???
-#9  0x150c29d28df9 in ???
-#10  0x150c29dbc5cb in ???
+#8  0x14ab7357b48d in ???
+#9  0x14ab733acdf9 in ???
+#10  0x14ab734405cb in ???
 #11  0xffffffffffffffff in ???

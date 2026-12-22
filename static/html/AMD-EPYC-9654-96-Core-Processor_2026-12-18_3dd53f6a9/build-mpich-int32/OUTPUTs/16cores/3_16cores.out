@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -253,7 +253,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 06:57:33 2026
+     Date and time (Linux)  : Tue Dec 22 13:35:51 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -921,8 +921,8 @@ I      0.0000000000   0.0000000000   1.9000000000
 No. of positive energy orbitals (NESH):   295
 No. of negative energy orbitals (NPSH):   295
 Total no. of orbitals           (NORB):   590
- >>> CPU  time used in PAMSET is   1.01 seconds
- >>> WALL time used in PAMSET is   0.26 seconds
+ >>> CPU  time used in PAMSET is   1.04 seconds
+ >>> WALL time used in PAMSET is   0.27 seconds
 
 
    ****************************************************************************
@@ -936,192 +936,192 @@ Total no. of orbitals           (NORB):   590
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 06:57:33 2026
+########## START ITERATION NO.   1 ##########   Tue Dec 22 13:35:51 2026
 
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.24067  327  -0.17853
 
 => Calculating sum of orbital energies
-It.    1    -4287.116143520      0.00D+00  0.00D+00  0.00D+00               1.51244700s   Atom. scrpot   Tue Dec 22
+It.    1    -4287.116143520      0.00D+00  0.00D+00  0.00D+00               1.52315402s   Atom. scrpot   Tue Dec 22
 
-########## START ITERATION NO.   2 ##########   Tue Dec 22 06:57:34 2026
+########## START ITERATION NO.   2 ##########   Tue Dec 22 13:35:51 2026
 
 
 * GETGAB: label "GABAO1XX" not found; calling GABGEN.
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    1.55%   39.71%    0.03%    0.05%   0.19700000s
-SOfock:SL  1.00D-12    2.39%   47.08%    0.03%    0.25%   1.77000000s
- >>> CPU  time used in SO Fock is   3.35 seconds
- >>> WALL time used in SO Fock is   2.69 seconds
+SOfock:LL  1.00D-12    1.55%   39.71%    0.03%    0.05%   0.19800000s
+SOfock:SL  1.00D-12    2.39%   47.08%    0.03%    0.25%   1.76600000s
+ >>> CPU  time used in SO Fock is   3.37 seconds
+ >>> WALL time used in SO Fock is   2.72 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.36252  327  -0.01208
->>> Total wall time:  2.78700000s, and total CPU time :  3.98408389s
+>>> Total wall time:  2.81200000s, and total CPU time :  4.00472713s
 
-########## END ITERATION NO.   2 ##########   Tue Dec 22 06:57:37 2026
+########## END ITERATION NO.   2 ##########   Tue Dec 22 13:35:54 2026
 
-It.    2    -7215.332476447      2.93D+03  6.10D+01  1.42D+01               2.78700000s   LL SL          Tue Dec 22
+It.    2    -7215.332476447      2.93D+03  6.10D+01  1.42D+01               2.81200000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   3 ##########   Tue Dec 22 06:57:37 2026
+########## START ITERATION NO.   3 ##########   Tue Dec 22 13:35:54 2026
 
     3 *** Differential density matrix. DCOVLP     = 0.9903
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    1.77%   42.11%    0.02%    0.04%   0.15600000s
-SOfock:SL  1.00D-12    2.77%   49.35%    0.01%    0.26%   1.66200000s
+SOfock:SL  1.00D-12    2.77%   49.35%    0.01%    0.26%   1.66700000s
  >>> CPU  time used in SO Fock is   2.46 seconds
  >>> WALL time used in SO Fock is   1.83 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.37688  327  -0.01693
->>> Total wall time:  1.93000000s, and total CPU time :  3.13622236s
+>>> Total wall time:  1.93500000s, and total CPU time :  3.13030863s
 
-########## END ITERATION NO.   3 ##########   Tue Dec 22 06:57:39 2026
+########## END ITERATION NO.   3 ##########   Tue Dec 22 13:35:56 2026
 
-It.    3    -7215.471945868      1.39D-01 -1.21D+00  9.18D-01   DIIS   2    1.93000000s   LL SL          Tue Dec 22
+It.    3    -7215.471945868      1.39D-01 -1.21D+00  9.18D-01   DIIS   2    1.93500000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   4 ##########   Tue Dec 22 06:57:39 2026
+########## START ITERATION NO.   4 ##########   Tue Dec 22 13:35:56 2026
 
     4 *** Differential density matrix. DCOVLP     = 0.9921
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    1.85%   43.11%    0.03%    0.04%   0.15500000s
-SOfock:SL  1.00D-12    3.06%   50.38%    0.01%    0.28%   1.66100000s
- >>> CPU  time used in SO Fock is   2.47 seconds
+SOfock:LL  1.00D-12    1.85%   43.11%    0.03%    0.04%   0.15600000s
+SOfock:SL  1.00D-12    3.06%   50.38%    0.01%    0.28%   1.66000000s
+ >>> CPU  time used in SO Fock is   2.48 seconds
  >>> WALL time used in SO Fock is   1.83 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38836  327  -0.00475
->>> Total wall time:  1.93200000s, and total CPU time :  3.17734814s
+>>> Total wall time:  1.93100000s, and total CPU time :  3.17349625s
 
-########## END ITERATION NO.   4 ##########   Tue Dec 22 06:57:41 2026
+########## END ITERATION NO.   4 ##########   Tue Dec 22 13:35:58 2026
 
-It.    4    -7215.505275493      3.33D-02  8.99D-01  7.33D-01   DIIS   3    1.93200000s   LL SL          Tue Dec 22
+It.    4    -7215.505275493      3.33D-02  8.99D-01  7.33D-01   DIIS   3    1.93100000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   5 ##########   Tue Dec 22 06:57:41 2026
+########## START ITERATION NO.   5 ##########   Tue Dec 22 13:35:58 2026
 
     5 *** Differential density matrix. DCOVLP     = 1.0005
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    2.02%   44.93%    0.03%    0.05%   0.15400000s
-SOfock:SL  1.00D-12    3.49%   52.10%    0.01%    0.30%   1.64400000s
+SOfock:LL  1.00D-12    2.02%   44.93%    0.03%    0.05%   0.15500000s
+SOfock:SL  1.00D-12    3.49%   52.10%    0.01%    0.30%   1.64500000s
  >>> CPU  time used in SO Fock is   2.46 seconds
  >>> WALL time used in SO Fock is   1.81 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38883  327  -0.00191
->>> Total wall time:  1.92100000s, and total CPU time :  3.20232868s
+>>> Total wall time:  1.91800000s, and total CPU time :  3.18442154s
 
-########## END ITERATION NO.   5 ##########   Tue Dec 22 06:57:43 2026
+########## END ITERATION NO.   5 ##########   Tue Dec 22 13:36:00 2026
 
-It.    5    -7215.561447360      5.62D-02 -4.11D-01  2.43D-02   DIIS   4    1.92100000s   LL SL          Tue Dec 22
+It.    5    -7215.561447360      5.62D-02 -4.11D-01  2.43D-02   DIIS   4    1.91800000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   6 ##########   Tue Dec 22 06:57:43 2026
+########## START ITERATION NO.   6 ##########   Tue Dec 22 13:36:00 2026
 
     6 *** Differential density matrix. DCOVLP     = 0.9993
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    2.74%   49.64%    0.03%    0.04%   0.15000000s
-SOfock:SL  1.00D-12    4.65%   55.89%    0.01%    0.41%   1.60100000s
+SOfock:LL  1.00D-12    2.74%   49.64%    0.03%    0.04%   0.15200000s
+SOfock:SL  1.00D-12    4.65%   55.89%    0.01%    0.41%   1.59500000s
  >>> CPU  time used in SO Fock is   2.40 seconds
  >>> WALL time used in SO Fock is   1.76 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38867  327  -0.00106
->>> Total wall time:  1.87400000s, and total CPU time :  3.15004349s
+>>> Total wall time:  1.87000000s, and total CPU time :  3.15245247s
 
-########## END ITERATION NO.   6 ##########   Tue Dec 22 06:57:44 2026
+########## END ITERATION NO.   6 ##########   Tue Dec 22 13:36:02 2026
 
-It.    6    -7215.561694326      2.47D-04  5.68D-03  1.05D-02   DIIS   5    1.87400000s   LL SL          Tue Dec 22
+It.    6    -7215.561694326      2.47D-04  5.68D-03  1.05D-02   DIIS   5    1.87000000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   7 ##########   Tue Dec 22 06:57:44 2026
+########## START ITERATION NO.   7 ##########   Tue Dec 22 13:36:02 2026
 
     7 *** Differential density matrix. DCOVLP     = 0.9997
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    3.24%   51.16%    0.04%    0.06%   0.14900000s
-SOfock:SL  1.00D-12    5.29%   57.45%    0.01%    0.47%   1.57800000s
- >>> CPU  time used in SO Fock is   2.38 seconds
- >>> WALL time used in SO Fock is   1.74 seconds
+SOfock:SL  1.00D-12    5.29%   57.45%    0.01%    0.47%   1.58900000s
+ >>> CPU  time used in SO Fock is   2.40 seconds
+ >>> WALL time used in SO Fock is   1.75 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38860  327  -0.00107
->>> Total wall time:  1.85700000s, and total CPU time :  3.18459702s
+>>> Total wall time:  1.86300000s, and total CPU time :  3.17809677s
 
-########## END ITERATION NO.   7 ##########   Tue Dec 22 06:57:46 2026
+########## END ITERATION NO.   7 ##########   Tue Dec 22 13:36:04 2026
 
-It.    7    -7215.561757103      6.28D-05 -3.03D-03  4.90D-03   DIIS   6    1.85700000s   LL SL          Tue Dec 22
+It.    7    -7215.561757103      6.28D-05 -3.03D-03  4.90D-03   DIIS   6    1.86300000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   8 ##########   Tue Dec 22 06:57:46 2026
+########## START ITERATION NO.   8 ##########   Tue Dec 22 13:36:04 2026
 
     8 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    4.09%   53.09%    0.04%    0.06%   0.14600000s
-SOfock:SL  1.00D-12    6.26%   59.39%    0.01%    0.54%   1.54900000s
- >>> CPU  time used in SO Fock is   2.34 seconds
+SOfock:SL  1.00D-12    6.26%   59.39%    0.01%    0.54%   1.55000000s
+ >>> CPU  time used in SO Fock is   2.35 seconds
  >>> WALL time used in SO Fock is   1.71 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38854  327  -0.00102
->>> Total wall time:  1.82700000s, and total CPU time :  3.15328026s
+>>> Total wall time:  1.82400000s, and total CPU time :  3.14059830s
 
-########## END ITERATION NO.   8 ##########   Tue Dec 22 06:57:48 2026
+########## END ITERATION NO.   8 ##########   Tue Dec 22 13:36:06 2026
 
-It.    8    -7215.561784029      2.69D-05  2.14D-03  2.68D-03   DIIS   7    1.82700000s   LL SL          Tue Dec 22
+It.    8    -7215.561784029      2.69D-05  2.14D-03  2.68D-03   DIIS   7    1.82400000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.   9 ##########   Tue Dec 22 06:57:48 2026
+########## START ITERATION NO.   9 ##########   Tue Dec 22 13:36:06 2026
 
     9 *** Differential density matrix. DCOVLP     = 0.9999
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    4.25%   53.37%    0.04%    0.06%   0.14600000s
-SOfock:SL  1.00D-12    6.47%   59.67%    0.01%    0.52%   1.54600000s
- >>> CPU  time used in SO Fock is   2.35 seconds
- >>> WALL time used in SO Fock is   1.70 seconds
+SOfock:LL  1.00D-12    4.25%   53.37%    0.04%    0.06%   0.14700000s
+SOfock:SL  1.00D-12    6.47%   59.67%    0.01%    0.52%   1.53200000s
+ >>> CPU  time used in SO Fock is   2.34 seconds
+ >>> WALL time used in SO Fock is   1.69 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38850  327  -0.00104
->>> Total wall time:  1.82600000s, and total CPU time :  3.18494797s
+>>> Total wall time:  1.81000000s, and total CPU time :  3.16161346s
 
-########## END ITERATION NO.   9 ##########   Tue Dec 22 06:57:50 2026
+########## END ITERATION NO.   9 ##########   Tue Dec 22 13:36:07 2026
 
-It.    9    -7215.561802629      1.86D-05 -7.88D-04  1.41D-03   DIIS   8    1.82600000s   LL SL          Tue Dec 22
+It.    9    -7215.561802629      1.86D-05 -7.88D-04  1.41D-03   DIIS   8    1.81000000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  10 ##########   Tue Dec 22 06:57:50 2026
+########## START ITERATION NO.  10 ##########   Tue Dec 22 13:36:07 2026
 
    10 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    4.42%   54.03%    0.04%    0.06%   0.14600000s
-SOfock:SL  1.00D-12    6.88%   59.99%    0.01%    0.54%   1.53600000s
+SOfock:SL  1.00D-12    6.88%   59.99%    0.01%    0.54%   1.53700000s
  >>> CPU  time used in SO Fock is   2.34 seconds
  >>> WALL time used in SO Fock is   1.69 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38851  327  -0.00106
->>> Total wall time:  1.81500000s, and total CPU time :  3.17549515s
+>>> Total wall time:  1.81700000s, and total CPU time :  3.18804741s
 
-########## END ITERATION NO.  10 ##########   Tue Dec 22 06:57:52 2026
+########## END ITERATION NO.  10 ##########   Tue Dec 22 13:36:09 2026
 
-It.   10    -7215.561808308      5.68D-06  2.45D-04  4.17D-04   DIIS   9    1.81500000s   LL SL          Tue Dec 22
+It.   10    -7215.561808308      5.68D-06  2.45D-04  4.17D-04   DIIS   9    1.81700000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  11 ##########   Tue Dec 22 06:57:52 2026
+########## START ITERATION NO.  11 ##########   Tue Dec 22 13:36:09 2026
 
    11 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    5.81%   57.00%    0.06%    0.08%   0.14200000s
-SOfock:SL  1.00D-12    9.16%   62.06%    0.02%    0.75%   1.47900000s
- >>> CPU  time used in SO Fock is   2.28 seconds
- >>> WALL time used in SO Fock is   1.63 seconds
+SOfock:LL  1.00D-12    5.81%   57.00%    0.06%    0.08%   0.14300000s
+SOfock:SL  1.00D-12    9.16%   62.06%    0.02%    0.75%   1.49200000s
+ >>> CPU  time used in SO Fock is   2.29 seconds
+ >>> WALL time used in SO Fock is   1.65 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38851  327  -0.00106
->>> Total wall time:  1.76000000s, and total CPU time :  3.14368057s
+>>> Total wall time:  1.77000000s, and total CPU time :  3.14913559s
 
-########## END ITERATION NO.  11 ##########   Tue Dec 22 06:57:54 2026
+########## END ITERATION NO.  11 ##########   Tue Dec 22 13:36:11 2026
 
-It.   11    -7215.561808527      2.20D-07  1.07D-04  1.27D-04   DIIS   9    1.76000000s   LL SL          Tue Dec 22
+It.   11    -7215.561808527      2.19D-07  1.07D-04  1.27D-04   DIIS   9    1.77000000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  12 ##########   Tue Dec 22 06:57:54 2026
+########## START ITERATION NO.  12 ##########   Tue Dec 22 13:36:11 2026
 
    12 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-SOfock:LL  1.00D-12    7.51%   60.12%    0.08%    0.12%   0.13700000s
-SOfock:SL  1.00D-12   11.88%   63.76%    0.03%    1.17%   1.43000000s
- >>> CPU  time used in SO Fock is   2.21 seconds
+SOfock:LL  1.00D-12    7.51%   60.12%    0.08%    0.12%   0.13900000s
+SOfock:SL  1.00D-12   11.88%   63.76%    0.03%    1.17%   1.43100000s
+ >>> CPU  time used in SO Fock is   2.22 seconds
  >>> WALL time used in SO Fock is   1.58 seconds
 E_HOMO...E_LUMO, symmetry 1:                                326  -0.38851  327  -0.00106
->>> Total wall time:  1.70100000s, and total CPU time :  3.05064011s
+>>> Total wall time:  1.70300000s, and total CPU time :  3.05630493s
 
-########## END ITERATION NO.  12 ##########   Tue Dec 22 06:57:55 2026
+########## END ITERATION NO.  12 ##########   Tue Dec 22 13:36:13 2026
 
-It.   12    -7215.561808538      1.01D-08 -3.30D-05  4.73D-05   DIIS   9    1.70100000s   LL SL          Tue Dec 22
+It.   12    -7215.561808538      1.01D-08 -3.30D-05  4.73D-05   DIIS   9    1.70300000s   LL SL          Tue Dec 22
 
-########## START ITERATION NO.  13 ##########   Tue Dec 22 06:57:55 2026
+########## START ITERATION NO.  13 ##########   Tue Dec 22 13:36:13 2026
 
    13 *** Differential density matrix. DCOVLP     = 1.0000
 SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
 SOfock:LL  1.00D-12    8.82%   61.20%    0.09%    0.15%   0.13600000s
-SOfock:SL  1.00D-12   13.49%   64.23%    0.03%    1.60%   1.40000000s
- >>> CPU  time used in SO Fock is   2.20 seconds
- >>> WALL time used in SO Fock is   1.55 seconds
->>> Total wall time:  1.60200000s, and total CPU time :  2.48948288s
+SOfock:SL  1.00D-12   13.49%   64.23%    0.03%    1.60%   1.39500000s
+ >>> CPU  time used in SO Fock is   2.19 seconds
+ >>> WALL time used in SO Fock is   1.54 seconds
+>>> Total wall time:  1.59500000s, and total CPU time :  2.47766495s
 
-########## END ITERATION NO.  13 ##########   Tue Dec 22 06:57:57 2026
+########## END ITERATION NO.  13 ##########   Tue Dec 22 13:36:14 2026
 
-It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60200000s   LL SL          Tue Dec 22
+It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.59500000s   LL SL          Tue Dec 22
 
 
                                    SCF - CYCLE
@@ -1137,24 +1137,24 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
 --------------------------------------------------------------------------------------------------------------------------------
            Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
 --------------------------------------------------------------------------------------------------------------------------------
-It.    1    -4287.116143520      0.00D+00  0.00D+00  0.00D+00               1.51244700s   Atom. scrpot   Tue Dec 22
-It.    2    -7215.332476447      2.93D+03  6.10D+01  1.42D+01               2.78700000s   LL SL          Tue Dec 22
-It.    3    -7215.471945868      1.39D-01 -1.21D+00  9.18D-01   DIIS   2    1.93000000s   LL SL          Tue Dec 22
-It.    4    -7215.505275493      3.33D-02  8.99D-01  7.33D-01   DIIS   3    1.93200000s   LL SL          Tue Dec 22
-It.    5    -7215.561447360      5.62D-02 -4.11D-01  2.43D-02   DIIS   4    1.92100000s   LL SL          Tue Dec 22
-It.    6    -7215.561694326      2.47D-04  5.68D-03  1.05D-02   DIIS   5    1.87400000s   LL SL          Tue Dec 22
-It.    7    -7215.561757103      6.28D-05 -3.03D-03  4.90D-03   DIIS   6    1.85700000s   LL SL          Tue Dec 22
-It.    8    -7215.561784029      2.69D-05  2.14D-03  2.68D-03   DIIS   7    1.82700000s   LL SL          Tue Dec 22
-It.    9    -7215.561802629      1.86D-05 -7.88D-04  1.41D-03   DIIS   8    1.82600000s   LL SL          Tue Dec 22
-It.   10    -7215.561808308      5.68D-06  2.45D-04  4.17D-04   DIIS   9    1.81500000s   LL SL          Tue Dec 22
-It.   11    -7215.561808527      2.20D-07  1.07D-04  1.27D-04   DIIS   9    1.76000000s   LL SL          Tue Dec 22
-It.   12    -7215.561808538      1.01D-08 -3.30D-05  4.73D-05   DIIS   9    1.70100000s   LL SL          Tue Dec 22
-It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60200000s   LL SL          Tue Dec 22
+It.    1    -4287.116143520      0.00D+00  0.00D+00  0.00D+00               1.52315402s   Atom. scrpot   Tue Dec 22
+It.    2    -7215.332476447      2.93D+03  6.10D+01  1.42D+01               2.81200000s   LL SL          Tue Dec 22
+It.    3    -7215.471945868      1.39D-01 -1.21D+00  9.18D-01   DIIS   2    1.93500000s   LL SL          Tue Dec 22
+It.    4    -7215.505275493      3.33D-02  8.99D-01  7.33D-01   DIIS   3    1.93100000s   LL SL          Tue Dec 22
+It.    5    -7215.561447360      5.62D-02 -4.11D-01  2.43D-02   DIIS   4    1.91800000s   LL SL          Tue Dec 22
+It.    6    -7215.561694326      2.47D-04  5.68D-03  1.05D-02   DIIS   5    1.87000000s   LL SL          Tue Dec 22
+It.    7    -7215.561757103      6.28D-05 -3.03D-03  4.90D-03   DIIS   6    1.86300000s   LL SL          Tue Dec 22
+It.    8    -7215.561784029      2.69D-05  2.14D-03  2.68D-03   DIIS   7    1.82400000s   LL SL          Tue Dec 22
+It.    9    -7215.561802629      1.86D-05 -7.88D-04  1.41D-03   DIIS   8    1.81000000s   LL SL          Tue Dec 22
+It.   10    -7215.561808308      5.68D-06  2.45D-04  4.17D-04   DIIS   9    1.81700000s   LL SL          Tue Dec 22
+It.   11    -7215.561808527      2.19D-07  1.07D-04  1.27D-04   DIIS   9    1.77000000s   LL SL          Tue Dec 22
+It.   12    -7215.561808538      1.01D-08 -3.30D-05  4.73D-05   DIIS   9    1.70300000s   LL SL          Tue Dec 22
+It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.59500000s   LL SL          Tue Dec 22
 --------------------------------------------------------------------------------------------------------------------------------
 * Convergence after   13 iterations.
 * Average elapsed time per iteration: 
-      No 2-ints    :    0.52900000s
-      LL SL        :    1.90266667s
+      No 2-ints    :    0.54300000s
+      LL SL        :    1.90400000s
 
 
                                    TOTAL ENERGY
@@ -1162,14 +1162,14 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
 
    Charge of molecule : 0
 
-   Electronic energy                        :    -7348.4132770422593
+   Electronic energy                        :    -7348.4132770422621
 
    Other contributions to the total energy
    Nuclear repulsion energy                 :      132.8513312786779
    SS Coulombic correction                  :        0.0001372240061
 
    Sum of all contributions to the energy
-   Total energy                             :    -7215.5618085395754
+   Total energy                             :    -7215.5618085395781
 
 
                                    Eigenvalues
@@ -1192,13 +1192,13 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
        0.345701013  ( 2)          0.356166115  ( 2)          0.472204121  ( 2)          0.526336732  ( 2)          0.530162996  ( 2)
        0.556756195  ( 2)          0.559306068  ( 2)          0.626195165  ( 2)          0.626977823  ( 2)          0.627738924  ( 2)
        0.648360817  ( 2)          0.649639528  ( 2)          0.670976746  ( 2)          0.671365432  ( 2)          0.713532950  ( 2)
-       0.742303149  ( 2)          0.742455657  ( 2)          0.926777903  ( 2)          1.035128124  ( 2)          1.035232561  ( 2)
+       0.742303150  ( 2)          0.742455657  ( 2)          0.926777904  ( 2)          1.035128124  ( 2)          1.035232561  ( 2)
        1.074102703  ( 2)          1.228298844  ( 2)          1.252006415  ( 2)          1.271128876  ( 2)          1.276568807  ( 2)
        1.276633072  ( 2)          1.281603748  ( 2)          1.286693332  ( 2)          1.286847570  ( 2)          1.320834027  ( 2)
        1.392567020  ( 2)          1.405464101  ( 2)          1.407110800  ( 2)          1.488169525  ( 2)          1.564837657  ( 2)
        1.579140238  ( 2)          1.586645683  ( 2)          1.594666045  ( 2)          1.600185474  ( 2)          1.753611625  ( 2)
        2.080064090  ( 2)          2.081310604  ( 2)          2.531239207  ( 2)          2.532155334  ( 2)          2.561068076  ( 2)
-       2.561871099  ( 2)          2.573422598  ( 2)          2.597278258  ( 2)          2.598931774  ( 2)          2.693828450  ( 2)
+       2.561871099  ( 2)          2.573422598  ( 2)          2.597278258  ( 2)          2.598931774  ( 2)          2.693828451  ( 2)
        2.818372705  ( 2)          2.818408688  ( 2)          2.889734776  ( 2)          2.889992627  ( 2)          3.015024900  ( 2)
        3.015043338  ( 2)          3.123871853  ( 2)          3.126019102  ( 2)          3.224321638  ( 2)          3.351504458  ( 2)
        3.352130754  ( 2)          3.536765840  ( 2)          4.158209414  ( 2)          4.265279997  ( 2)          4.298412988  ( 2)
@@ -1214,7 +1214,7 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
       12.620384252  ( 2)         12.625914780  ( 2)         12.629031060  ( 2)         12.678481720  ( 2)         12.680887678  ( 2)
       12.834500924  ( 2)         13.770091291  ( 2)         13.974559362  ( 2)         14.442333396  ( 2)         14.746491722  ( 2)
       16.856299166  ( 2)         16.865905191  ( 2)         17.299908529  ( 2)         25.185491678  ( 2)         25.251491207  ( 2)
-      25.368676956  ( 2)         25.404611865  ( 2)         25.486452286  ( 2)         36.362328851  ( 2)         36.975806563  ( 2)
+      25.368676956  ( 2)         25.404611865  ( 2)         25.486452286  ( 2)         36.362328852  ( 2)         36.975806563  ( 2)
       39.881786974  ( 2)         41.321342654  ( 2)         41.528071362  ( 2)         49.504654141  ( 2)         49.544678058  ( 2)
       49.871031296  ( 2)         56.857455504  ( 2)         56.920361528  ( 2)         57.266592548  ( 2)         57.297815891  ( 2)
       57.363712584  ( 2)         89.623898107  ( 2)        103.076338222  ( 2)        106.017037073  ( 2)        109.742466214  ( 2)
@@ -1224,19 +1224,19 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
      264.658890210  ( 2)        269.764342278  ( 2)        269.813423021  ( 2)        272.002843449  ( 2)        272.026204278  ( 2)
      272.068923053  ( 2)        273.610587753  ( 2)        273.755249229  ( 2)        278.967690052  ( 2)        478.918881068  ( 2)
      583.228095702  ( 2)        583.269319737  ( 2)        588.956829956  ( 2)        588.976721411  ( 2)        589.014235296  ( 2)
-     626.777773152  ( 2)        647.914165978  ( 2)        648.035186452  ( 2)        663.315792377  ( 2)        666.332816943  ( 2)
+     626.777773152  ( 2)        647.914165978  ( 2)        648.035186452  ( 2)        663.315792377  ( 2)        666.332816944  ( 2)
      666.461343497  ( 2)        753.105054361  ( 2)       1047.509581123  ( 2)       1281.193296174  ( 2)       1281.226304708  ( 2)
     1297.088375533  ( 2)       1297.104328249  ( 2)       1297.134146076  ( 2)       1428.602142761  ( 2)       1479.837995441  ( 2)
     1479.938440037  ( 2)       2064.226125973  ( 2)       2194.614034558  ( 2)       2905.848891629  ( 2)       2905.872771079  ( 2)
     2954.495072150  ( 2)       2954.506452235  ( 2)       2954.528041398  ( 2)       3166.386817394  ( 2)       3294.623944940  ( 2)
     3294.703260803  ( 2)       4369.965255836  ( 2)       5736.678500682  ( 2)       6840.885232289  ( 2)       6939.212443758  ( 2)
-    6939.226817098  ( 2)       7105.542112650  ( 4)       7105.561730679  ( 2)       7163.473924547  ( 2)       7163.531388496  ( 2)
+    6939.226817098  ( 2)       7105.542112650  ( 4)       7105.561730679  ( 2)       7163.473924546  ( 2)       7163.531388496  ( 2)
     8248.098440611  ( 2)      14375.413962281  ( 2)      14783.400609355  ( 2)      15164.082704440  ( 2)      15164.119549247  ( 2)
    15817.526419144  ( 2)      18278.640674150  ( 4)      18991.603000163  ( 6)      25316.043957756  ( 2)      29482.339637235  ( 2)
    31337.225996596  ( 4)      41824.635853755  ( 2)      43092.055536745  ( 2)      59935.052289292  ( 2)      64208.203492588  ( 4)
    67412.079849527  ( 2)     107148.877420804  ( 2)     123918.364033297  ( 2)     127297.965602336  ( 2)     133898.523102938  ( 4)
-  169553.978217823  ( 2)     269398.685618383  ( 2)     270213.220936264  ( 2)     294849.577994197  ( 4)     433313.368975049  ( 2)
-  667591.407961722  ( 2)     713409.213021824  ( 2)     737320.387670757  ( 4)    1223137.187269022  ( 2)    2298637.453012194  ( 2)
+  169553.978217823  ( 2)     269398.685618383  ( 2)     270213.220936264  ( 2)     294849.577994197  ( 4)     433313.368975048  ( 2)
+  667591.407961721  ( 2)     713409.213021823  ( 2)     737320.387670757  ( 4)    1223137.187269018  ( 2)    2298637.453012195  ( 2)
 * HOMO - LUMO gap:
 
     E(LUMO) :    -0.00105936 au (symmetry E1 )
@@ -1255,11 +1255,11 @@ It.   13    -7215.561808540      2.04D-09 -1.02D-05  1.36D-05   DIIS   9    1.60
 
 
  
-     Date and time (Linux)  : Tue Dec 22 06:57:57 2026
+     Date and time (Linux)  : Tue Dec 22 13:36:14 2026
      Host name              : nn1                                     
 
->>>> Node 0, utime: 27, stime: 13, minflt: 28910, majflt: 25, nvcsw: 1726, nivcsw: 178, maxrss: 231792
->>>> Total WALL time used in DIRAC: 24s
+>>>> Node 0, utime: 27, stime: 13, minflt: 30431, majflt: 20, nvcsw: 2090, nivcsw: 118, maxrss: 230540
+>>>> Total WALL time used in DIRAC: 23s
   
   Dynamical Memory Usage Summary for Master
   

@@ -218,7 +218,7 @@ Operating system         | Linux-5.14.0-687.10.1.el9_8.0.1.x86_64
 CMake version            | 4.2.1
 CMake generator          | Unix Makefiles
 CMake build type         | Release
-Configuration time       | 2026-12-22 09:10:48.320717+00:00
+Configuration time       | 2026-12-22 15:55:26.426980+00:00
 Fortran compiler         | /opt/eb/software/MPICH/5.0.1-GCC-15.2.0/bin/mpifort
 Fortran compiler version | 15.2.0
 Fortran compiler flags   | -O3 -march=native -g -fcray-pointer -fbacktrace -fno-range-check -ffree-line-length-none -DVAR_GFORTRAN -DVAR_MFDS -fallow-argument-mismatch  -fopenmp -fno-lto
@@ -253,7 +253,7 @@ Execution time and host
 -----------------------
 
  
-     Date and time (Linux)  : Tue Dec 22 08:22:15 2026
+     Date and time (Linux)  : Tue Dec 22 14:59:38 2026
      Host name              : nn1                                     
 
  * Opening checkpoint file 
@@ -991,7 +991,7 @@ H1    -0.9017000085  -1.2451331376   1.6364287147
    L   A"    * Deleted:          2(Proj:          2, Lindep:          0) Smin: 0.36E-02
    S   A'    * Deleted:         64(Proj:         64, Lindep:          0) Smin: 0.24E-06
    S   A"    * Deleted:         18(Proj:         18, Lindep:          0) Smin: 0.24E-06
- >>> CPU  time used in Lwdn_a is   0.22 seconds
+ >>> CPU  time used in Lwdn_a is   0.20 seconds
  >>> WALL time used in Lwdn_a is   0.03 seconds
 
 
@@ -1002,8 +1002,8 @@ H1    -0.9017000085  -1.2451331376   1.6364287147
 No. of positive energy orbitals (NESH):   219
 No. of negative energy orbitals (NPSH):   491
 Total no. of orbitals           (NORB):   710
- >>> CPU  time used in PAMSET is   0.68 seconds
- >>> WALL time used in PAMSET is   0.38 seconds
+ >>> CPU  time used in PAMSET is   0.67 seconds
+ >>> WALL time used in PAMSET is   0.39 seconds
 
 
    ****************************************************************************
@@ -1017,573 +1017,36 @@ Total no. of orbitals           (NORB):   710
  Reference: S. Lehtola, L. Visscher, E. Engel,  J. Chem. Phys. 152 (2020) 144105. (small GRASP fit)
 
 
-########## START ITERATION NO.   1 ##########   Tue Dec 22 08:22:15 2026
-
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36105  527  -0.31234
-
-=> Calculating sum of orbital energies
-It.    1    -4235.109019502      0.00D+00  0.00D+00  0.00D+00               8.99683022s   Atom. scrpot   Tue Dec 22
-
-########## START ITERATION NO.   2 ##########   Tue Dec 22 08:22:16 2026
-
-
-* GETGAB: label "GABAO1XX" not found; calling GABGEN.
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.32%   64.36%    0.00%    0.05%   0.15000000s
-AOfock:SL  1.00D-12    1.35%   68.62%    0.00%    0.04%   0.40200000s
- >>> CPU  time used in AO Fock is   1.45 seconds
- >>> WALL time used in AO Fock is   0.86 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526   0.09827  527   0.12304
->>> Total wall time:  1.48800000s, and total CPU time : 10.31036377s
-
-########## END ITERATION NO.   2 ##########   Tue Dec 22 08:22:17 2026
-
-It.    2    -7251.892725347      3.02D+03  3.13D+01  1.45D+01               1.48800000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   3 ##########   Tue Dec 22 08:22:17 2026
-
-    3 *** Differential density matrix. DCOVLP     = 0.9837
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.38%   64.43%    0.00%    0.04%   0.10900000s
-AOfock:SL  1.00D-12    1.39%   68.86%    0.00%    0.03%   0.37900000s
- >>> CPU  time used in AO Fock is   1.07 seconds
- >>> WALL time used in AO Fock is   0.51 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.31177  527  -0.23588
->>> Total wall time:  1.20800000s, and total CPU time :  9.49812317s
-
-########## END ITERATION NO.   3 ##########   Tue Dec 22 08:22:19 2026
-
-It.    3    -7252.177452503      2.85D-01 -2.46D+00  3.32D+00   DIIS   2    1.20800000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   4 ##########   Tue Dec 22 08:22:19 2026
-
-    4 *** Differential density matrix. DCOVLP     = 0.7803
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.36%   64.39%    0.00%    0.05%   0.10900000s
-AOfock:SL  1.00D-12    1.35%   68.56%    0.00%    0.03%   0.39800000s
- >>> CPU  time used in AO Fock is   1.12 seconds
- >>> WALL time used in AO Fock is   0.53 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.32931  527  -0.01073
->>> Total wall time:  1.22600000s, and total CPU time : 10.02990723s
-
-########## END ITERATION NO.   4 ##########   Tue Dec 22 08:22:20 2026
-
-It.    4    -7250.897796430     -1.28D+00  2.61D+00  4.05D+00   DIIS   3    1.22600000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   5 ##########   Tue Dec 22 08:22:20 2026
-
-    5 *** Differential density matrix. DCOVLP     = 0.9535
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.37%   65.34%    0.00%    0.05%   0.10900000s
-AOfock:SL  1.00D-12    1.41%   69.37%    0.00%    0.03%   0.38800000s
- >>> CPU  time used in AO Fock is   1.12 seconds
- >>> WALL time used in AO Fock is   0.52 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.34287  527   0.08151
->>> Total wall time:  1.23500000s, and total CPU time : 10.30279922s
-
-########## END ITERATION NO.   5 ##########   Tue Dec 22 08:22:21 2026
-
-It.    5    -7254.552817119      3.66D+00 -1.64D+00  4.03D-01   DIIS   4    1.23500000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   6 ##########   Tue Dec 22 08:22:21 2026
-
-    6 *** Differential density matrix. DCOVLP     = 0.9816
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.51%   67.69%    0.00%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    1.71%   71.67%    0.00%    0.06%   0.37400000s
- >>> CPU  time used in AO Fock is   1.09 seconds
- >>> WALL time used in AO Fock is   0.51 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.35998  527   0.09036
->>> Total wall time:  1.23000000s, and total CPU time :  9.91531372s
-
-########## END ITERATION NO.   6 ##########   Tue Dec 22 08:22:22 2026
-
-It.    6    -7254.609268673      5.65D-02  1.50D-01  1.71D-01   DIIS   5    1.23000000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   7 ##########   Tue Dec 22 08:22:22 2026
-
-    7 *** Differential density matrix. DCOVLP     = 1.0001
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.67%   69.88%    0.00%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    2.02%   73.66%    0.00%    0.07%   0.35200000s
- >>> CPU  time used in AO Fock is   1.07 seconds
- >>> WALL time used in AO Fock is   0.48 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36168  527   0.09071
->>> Total wall time:  1.22800000s, and total CPU time : 10.87061691s
-
-########## END ITERATION NO.   7 ##########   Tue Dec 22 08:22:24 2026
-
-It.    7    -7254.613885278      4.62D-03  3.65D-02  3.86D-02   DIIS   6    1.22800000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   8 ##########   Tue Dec 22 08:22:24 2026
-
-    8 *** Differential density matrix. DCOVLP     = 0.9993
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.80%   71.06%    0.00%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    2.27%   74.81%    0.00%    0.07%   0.33200000s
- >>> CPU  time used in AO Fock is   1.05 seconds
- >>> WALL time used in AO Fock is   0.46 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36207  527   0.09028
->>> Total wall time:  1.22100000s, and total CPU time : 11.44254303s
-
-########## END ITERATION NO.   8 ##########   Tue Dec 22 08:22:25 2026
-
-It.    8    -7254.614472839      5.88D-04 -1.08D-02  1.44D-02   DIIS   7    1.22100000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.   9 ##########   Tue Dec 22 08:22:25 2026
-
-    9 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    0.94%   72.48%    0.00%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    2.62%   75.97%    0.00%    0.08%   0.32400000s
- >>> CPU  time used in AO Fock is   1.03 seconds
- >>> WALL time used in AO Fock is   0.46 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36202  527   0.09082
->>> Total wall time:  1.22800000s, and total CPU time : 10.20166016s
-
-########## END ITERATION NO.   9 ##########   Tue Dec 22 08:22:26 2026
-
-It.    9    -7254.614552699      7.99D-05  3.10D-03  4.26D-03   DIIS   8    1.22800000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  10 ##########   Tue Dec 22 08:22:26 2026
-
-   10 *** Differential density matrix. DCOVLP     = 1.0001
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    1.25%   74.11%    0.00%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    3.11%   77.31%    0.00%    0.09%   0.30400000s
- >>> CPU  time used in AO Fock is   1.03 seconds
- >>> WALL time used in AO Fock is   0.44 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36223  527   0.09082
->>> Total wall time:  1.20600000s, and total CPU time : 10.28648376s
-
-########## END ITERATION NO.  10 ##########   Tue Dec 22 08:22:27 2026
-
-It.   10    -7254.614563784      1.11D-05 -6.25D-04  1.55D-03   DIIS   9    1.20600000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  11 ##########   Tue Dec 22 08:22:27 2026
-
-   11 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    1.55%   75.39%    0.01%    0.06%   0.10700000s
-AOfock:SL  1.00D-12    3.74%   78.13%    0.00%    0.11%   0.30400000s
- >>> CPU  time used in AO Fock is   1.04 seconds
- >>> WALL time used in AO Fock is   0.43 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36230  527   0.09086
->>> Total wall time:  1.20900000s, and total CPU time : 11.23861694s
-
-########## END ITERATION NO.  11 ##########   Tue Dec 22 08:22:28 2026
-
-It.   11    -7254.614565327      1.54D-06 -4.40D-04  6.66D-04   DIIS   9    1.20900000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  12 ##########   Tue Dec 22 08:22:28 2026
-
-   12 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    2.00%   76.67%    0.01%    0.06%   0.10600000s
-AOfock:SL  1.00D-12    4.49%   79.04%    0.00%    0.12%   0.29800000s
- >>> CPU  time used in AO Fock is   1.00 seconds
- >>> WALL time used in AO Fock is   0.43 seconds
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36230  527   0.09086
->>> Total wall time:  1.20700000s, and total CPU time : 10.20493317s
-
-########## END ITERATION NO.  12 ##########   Tue Dec 22 08:22:30 2026
-
-It.   12    -7254.614565562      2.34D-07  1.84D-04  1.45D-04   DIIS   9    1.20700000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  13 ##########   Tue Dec 22 08:22:30 2026
-
-   13 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    3.00%   78.53%    0.01%    0.05%   0.10600000s
-AOfock:SL  1.00D-12    6.32%   79.96%    0.00%    0.13%   0.26600000s
- >>> CPU  time used in AO Fock is   1.00 seconds
- >>> WALL time used in AO Fock is   0.40 seconds
-BLAS : Bad memory unallocation! :  562  0x146770000000
-BLAS : Bad memory unallocation! :  562  0x146730000000
-E_HOMO...E_LUMO, symmetry 1:                                526  -0.36231  527   0.09086
->>> Total wall time:  1.17600000s, and total CPU time : 10.17998505s
-
-########## END ITERATION NO.  13 ##########   Tue Dec 22 08:22:31 2026
-
-It.   13    -7254.614565579      1.75D-08 -7.57D-05  4.84D-05   DIIS   9    1.17600000s   LL SL          Tue Dec 22
-
-########## START ITERATION NO.  14 ##########   Tue Dec 22 08:22:31 2026
-
-   14 *** Differential density matrix. DCOVLP     = 1.0000
-SCR        scr.thr.    Step1    Step2  Coulomb  Exchange   WALL-time
-AOfock:LL  1.00D-12    3.95%   79.74%    0.02%    0.05%   0.10600000s
-AOfock:SL  1.00D-12    8.20%   80.18%    0.00%    0.16%   0.26700000s
- >>> CPU  time used in AO Fock is   0.99 seconds
- >>> WALL time used in AO Fock is   0.40 seconds
->>> Total wall time:  0.49000000s, and total CPU time :  1.56782532s
-
-########## END ITERATION NO.  14 ##########   Tue Dec 22 08:22:31 2026
-
-It.   14    -7254.614565582      2.60D-09 -8.79D-05  2.19D-05   DIIS   9    0.49000000s   LL SL          Tue Dec 22
-
-
-                                   SCF - CYCLE
-                                   -----------
-
-* Convergence on total energy.
-  Desired convergence :5.000D-09
-  Allowed convergence:5.000D-09
-
-* ERGVAL - convergence in total energy
-* FCKVAL - convergence in maximum change in total Fock matrix
-* EVCVAL - convergence in error vector (gradient)
---------------------------------------------------------------------------------------------------------------------------------
-           Energy               ERGVAL    FCKVAL    EVCVAL      Conv.acc    CPU          Integrals   Time stamp
---------------------------------------------------------------------------------------------------------------------------------
-It.    1    -4235.109019502      0.00D+00  0.00D+00  0.00D+00               8.99683022s   Atom. scrpot   Tue Dec 22
-It.    2    -7251.892725347      3.02D+03  3.13D+01  1.45D+01               1.48800000s   LL SL          Tue Dec 22
-It.    3    -7252.177452503      2.85D-01 -2.46D+00  3.32D+00   DIIS   2    1.20800000s   LL SL          Tue Dec 22
-It.    4    -7250.897796430     -1.28D+00  2.61D+00  4.05D+00   DIIS   3    1.22600000s   LL SL          Tue Dec 22
-It.    5    -7254.552817119      3.66D+00 -1.64D+00  4.03D-01   DIIS   4    1.23500000s   LL SL          Tue Dec 22
-It.    6    -7254.609268673      5.65D-02  1.50D-01  1.71D-01   DIIS   5    1.23000000s   LL SL          Tue Dec 22
-It.    7    -7254.613885278      4.62D-03  3.65D-02  3.86D-02   DIIS   6    1.22800000s   LL SL          Tue Dec 22
-It.    8    -7254.614472839      5.88D-04 -1.08D-02  1.44D-02   DIIS   7    1.22100000s   LL SL          Tue Dec 22
-It.    9    -7254.614552699      7.99D-05  3.10D-03  4.26D-03   DIIS   8    1.22800000s   LL SL          Tue Dec 22
-It.   10    -7254.614563784      1.11D-05 -6.25D-04  1.55D-03   DIIS   9    1.20600000s   LL SL          Tue Dec 22
-It.   11    -7254.614565327      1.54D-06 -4.40D-04  6.66D-04   DIIS   9    1.20900000s   LL SL          Tue Dec 22
-It.   12    -7254.614565562      2.34D-07  1.84D-04  1.45D-04   DIIS   9    1.20700000s   LL SL          Tue Dec 22
-It.   13    -7254.614565579      1.75D-08 -7.57D-05  4.84D-05   DIIS   9    1.17600000s   LL SL          Tue Dec 22
-It.   14    -7254.614565582      2.60D-09 -8.79D-05  2.19D-05   DIIS   9    0.49000000s   LL SL          Tue Dec 22
---------------------------------------------------------------------------------------------------------------------------------
-* Convergence after   14 iterations.
-* Average elapsed time per iteration: 
-      No 2-ints    :    0.93100000s
-      LL SL        :    1.18092308s
-
-
-                                   TOTAL ENERGY
-                                   ------------
-
-   Charge of molecule : 0
-
-   Electronic energy                        :    -7473.2077496027869
-
-   Other contributions to the total energy
-   Nuclear repulsion energy                 :      218.5930454039023
-   SS Coulombic correction                  :        0.0001386172019
-
-   Sum of all contributions to the energy
-   Total energy                             :    -7254.6145655816827
-
-
-                                   Eigenvalues
-                                   -----------
-
-
-* Fermion symmetry E1 
-  * Closed shell, f = 1.0000
-   -1226.068910790  ( 2)       -193.021799952  ( 2)       -180.586117839  ( 2)       -169.553302112  ( 2)       -169.552841291  ( 2)
-     -40.506857397  ( 2)        -35.325541532  ( 2)        -33.194063066  ( 2)        -33.191868933  ( 2)        -26.338515863  ( 2)
-     -24.173567206  ( 2)        -24.170252523  ( 2)        -23.730902888  ( 2)        -23.729416837  ( 2)        -23.726616508  ( 2)
-     -11.380179077  ( 2)         -7.739348950  ( 2)         -5.849387645  ( 2)         -5.432795097  ( 2)         -5.427296089  ( 2)
-      -2.327512301  ( 2)         -2.317311353  ( 2)         -2.260737889  ( 2)         -2.255401121  ( 2)         -2.247195772  ( 2)
-      -1.632873330  ( 2)         -1.005202084  ( 2)         -0.863748002  ( 2)         -0.741949259  ( 2)         -0.723713312  ( 2)
-      -0.683157084  ( 2)         -0.574620113  ( 2)         -0.467761032  ( 2)         -0.387864465  ( 2)         -0.362306852  ( 2)
-  * Virtual eigenvalues, f = 0.0000
-       0.090855940  ( 2)          0.157131857  ( 2)          0.171870177  ( 2)          0.202364330  ( 2)          0.276225409  ( 2)
-       0.317782665  ( 2)          0.461409551  ( 2)          0.480430052  ( 2)          0.506513506  ( 2)          0.549202463  ( 2)
-       0.560542846  ( 2)          0.578048023  ( 2)          0.586115388  ( 2)          0.590647781  ( 2)          0.619887883  ( 2)
-       0.624762349  ( 2)          0.650968223  ( 2)          0.659880683  ( 2)          0.737282353  ( 2)          0.867463885  ( 2)
-       0.890028645  ( 2)          0.983295572  ( 2)          1.051380411  ( 2)          1.162733486  ( 2)          1.214234969  ( 2)
-       1.315266275  ( 2)          1.354059236  ( 2)          1.404881935  ( 2)          1.478867907  ( 2)          1.500854505  ( 2)
-       1.567156475  ( 2)          1.674829040  ( 2)          1.727568294  ( 2)          1.775970311  ( 2)          1.857160751  ( 2)
-       1.976435854  ( 2)          2.019103073  ( 2)          2.021405258  ( 2)          2.029389293  ( 2)          2.030737617  ( 2)
-       2.043428749  ( 2)          2.065189011  ( 2)          2.066718942  ( 2)          2.308481751  ( 2)          2.454156826  ( 2)
-       2.633277603  ( 2)          2.898556257  ( 2)          2.929801781  ( 2)          2.943155625  ( 2)          2.985653330  ( 2)
-       3.016360176  ( 2)          3.135839232  ( 2)          3.396085212  ( 2)          3.429949094  ( 2)          3.461898896  ( 2)
-       3.941900972  ( 2)          3.947623548  ( 2)          4.158700367  ( 2)          4.217306136  ( 2)          4.430482116  ( 2)
-       4.568471064  ( 2)          4.827099145  ( 2)          4.945379817  ( 2)          5.073111510  ( 2)          5.234065389  ( 2)
-       5.361670658  ( 2)          5.632229134  ( 2)          6.006362895  ( 2)          6.011983413  ( 2)          6.020058462  ( 2)
-       6.025372108  ( 2)          6.030666101  ( 2)          6.041397108  ( 2)          6.182327101  ( 2)          6.188502015  ( 2)
-       6.244183129  ( 2)          6.632461743  ( 2)         10.104781640  ( 2)         10.182898748  ( 2)         10.204970440  ( 2)
-      10.259763987  ( 2)         10.350776090  ( 2)         11.738174184  ( 2)         11.772346474  ( 2)         11.868853685  ( 2)
-      11.967554244  ( 2)         18.199162630  ( 2)         18.303905921  ( 2)         18.373081297  ( 2)         22.756796132  ( 2)
-      23.948568593  ( 2)         24.045344369  ( 2)         26.041461365  ( 2)         26.098350925  ( 2)         28.343113669  ( 2)
-      28.917348193  ( 2)         30.220529127  ( 2)         30.291295667  ( 2)         30.498461902  ( 2)         30.539235743  ( 2)
-      30.608165548  ( 2)         42.904584382  ( 2)         42.952975360  ( 2)         43.031924826  ( 2)         46.839758357  ( 2)
-      82.236806863  ( 2)         82.342497108  ( 2)         82.392942802  ( 2)         82.997615201  ( 2)         83.054159501  ( 2)
-      83.752741371  ( 2)         83.784061702  ( 2)         83.832544105  ( 2)         84.724314233  ( 2)         88.620780976  ( 2)
-      88.694123701  ( 2)        111.416623024  ( 2)        117.700440007  ( 2)        156.872071090  ( 2)        156.912701219  ( 2)
-     168.265896462  ( 2)        193.938955349  ( 2)        194.484198083  ( 2)        194.534770580  ( 2)        217.722633675  ( 2)
-     217.767262102  ( 2)        219.888646667  ( 2)        219.913016741  ( 2)        219.950217623  ( 2)        268.429676610  ( 2)
-     279.767412203  ( 2)        279.825077418  ( 2)        385.962630182  ( 2)        399.889311113  ( 2)        570.083974011  ( 2)
-     570.117675465  ( 2)        577.092840752  ( 2)        577.111238743  ( 2)        577.139007129  ( 2)        617.858875935  ( 2)
-     772.344839871  ( 2)        804.851426570  ( 2)        804.896651223  ( 2)       1112.349656260  ( 2)       1449.022312003  ( 2)
-    1564.632006194  ( 2)       1564.655006443  ( 2)       1591.395166179  ( 2)       1591.407664299  ( 2)       1591.426577082  ( 2)
-    2103.603674154  ( 2)       2202.428323029  ( 2)       2202.462231632  ( 2)       2515.974252006  ( 2)       2888.656561312  ( 2)
-    4881.424297673  ( 2)       4881.436064953  ( 2)       5027.050416498  ( 2)       5027.056647566  ( 2)       5027.066318538  ( 2)
-    5562.799561211  ( 2)       5598.122678093  ( 2)       5881.061032844  ( 2)       5881.083713325  ( 2)       6760.478368373  ( 2)
-   12069.996959353  ( 2)      14434.235825077  ( 2)      14436.922475292  ( 2)      15479.442914041  ( 4)      23519.808627025  ( 2)
-   28646.871141665  ( 2)      37674.911578825  ( 2)      41124.137960440  ( 4)      54142.751114924  ( 2)     100008.105876118  ( 2)
-  107585.028886718  ( 2)     120605.320536383  ( 4)     184984.254158624  ( 2)     350885.647266990  ( 2)     701453.325586080  ( 2)
- 1573450.959108353  ( 2)
-* HOMO - LUMO gap:
-
-    E(LUMO) :     0.09085594 au (symmetry E1 )
-  - E(HOMO) :    -0.36230685 au (symmetry E1 )
-  ------------------------------------------
-    gap     :     0.45316279 au
-
-
-
-       *******************************************************************
-       ************************* Property module *************************
-       *******************************************************************
-
-
-
-   This is output from the Dirac property module:
-
-   * HF & DFT first order properties
-      Trond Saue
-
-   * First-order ESR properties
-      Hans Joergen Aa. Jensen et al.
-
-   * MP2 first order properties:
-      J. N. P. van Stralen, L. Visscher, C. V. Larsen and H. J. Aa Jensen, Chem. Phys. 311 (2005) 81.
-
-   * KR-RPA second-order properties
-      Hans Joergen Aa. Jensen and Trond Saue
-
-   * KR-QR third order properties
-      Patrick Norman and Hans Joergen Aa. Jensen
-
-   * Oscillator strengths beyond the electric dipole approximation
-      N.H. List, T.R.L Melin, M. van Horn, T. Saue, J. Chem. Phys. 152 (2020) 184110
-
-   * Molecular gradient
-      Joern Thyssen
-
-   * Additional contributions from:
-      Thomas Enevoldsen, Miroslav Ilias (London orbitals)
-
-   * First-order exp. val. contribution from:
-      Chima Chibueze (KU DHF and KU CCSD)
-
-
-
-
-              ******************************************************
-              ********** Properties for DHF wave function **********
-              ******************************************************
-
-
-
-    **************************************************************************
-    *************************** Expectation values ***************************
-    **************************************************************************
-
-    EFG: XX011       :     0.587036743519 a.u.      s0 = F   t0 = F
-    EFG: XY011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: XZ011       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY011       :     0.316866606653 a.u.      s0 = F   t0 = F
-    EFG: YZ011       :     0.194892422654 a.u.      s0 = F   t0 = F
-    EFG: ZZ011       :    -0.903903350172 a.u.      s0 = F   t0 = F
-    EFG: XX021       :    -6.136577692939 a.u.      s0 = F   t0 = F
-    EFG: XY021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: XZ021       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY021       :    -3.861747013395 a.u.      s0 = F   t0 = F
-    EFG: YZ021       :    -5.307635241026 a.u.      s0 = F   t0 = F
-    EFG: ZZ021       :     9.998324706291 a.u.      s0 = F   t0 = F
-    EFG: XX031       :    -1.012368387881 a.u.      s0 = F   t0 = F
-    EFG: XY031       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: XZ031       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY031       :     1.187413123079 a.u.      s0 = F   t0 = F
-    EFG: YZ031       :     1.664703764472 a.u.      s0 = F   t0 = F
-    EFG: ZZ031       :    -0.175044735198 a.u.      s0 = F   t0 = F
-    EFG: XX041       :    -0.593901444180 a.u.      s0 = F   t0 = F
-    EFG: XX042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: XY041       :     2.222494537035 a.u.      s0 = F   t0 = F
-    EFG: XY042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: XZ041       :    -0.857649801058 a.u.      s0 = F   t0 = F
-    EFG: XZ042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YY041       :     0.121006871465 a.u.      s0 = F   t0 = F
-    EFG: YY042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: YZ041       :     0.913694956747 a.u.      s0 = F   t0 = F
-    EFG: YZ042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    EFG: ZZ041       :     0.472894572715 a.u.      s0 = F   t0 = F
-    EFG: ZZ042       :     0.00000000E+00 a.u.      s0 = T   t0 = F
-    ---------------------------------------------------------------------------
-    s0 = T : Expectation value zero by point group symmetry.
-    t0 = T : Expectation value zero by time reversal symmetry.
-----------------------------------------------------------------------------
-----------------------------------------------------------------------------
-* Electric field gradients :
-
-  ------------------------------------------------------------------------
-            Individual (non-zero) components
-
-            Electronic             Nuclear                Total       
-            contribution           contribution           contribution
-  ------------------------------------------------------------------------
-
-  Nucleus: C   
-
-  qxx       0.5870367435 au       -1.0869421040 au       -0.4999053605 au 
-  qyy       0.3168666067 au       -0.1665470983 au        0.1503195084 au 
-  qyz       0.1948924227 au        0.0014933768 au        0.1963857994 au 
-  qzy       0.1948924227 au        0.0014933768 au        0.1963857994 au 
-  qzz      -0.9039033502 au        1.2534892023 au        0.3495858521 au 
-
-  Nucleus: I   
-
-  qxx      -6.1365776929 au       -0.1558011786 au       -6.2923788715 au 
-  qyy      -3.8617470134 au       -0.1198702811 au       -3.9816172945 au 
-  qyz      -5.3076352410 au       -0.0808967227 au       -5.3885319637 au 
-  qzy      -5.3076352410 au       -0.0808967227 au       -5.3885319637 au 
-  qzz       9.9983247063 au        0.2756714597 au       10.2739961660 au 
-
-  Nucleus: F   
-
-  qxx      -1.0123683879 au       -0.6878746720 au       -1.7002430598 au 
-  qyy       1.1874131231 au        0.0136315293 au        1.2010446524 au 
-  qyz       1.6647037645 au        0.6738199173 au        2.3385236818 au 
-  qzy       1.6647037645 au        0.6738199173 au        2.3385236818 au 
-  qzz      -0.1750447352 au        0.6742431426 au        0.4991984075 au 
-
-  Nucleus: H1  
-
-  qxx      -0.2969507221 au        0.4650222144 au        0.1680714923 au 
-  qxy       1.1112472685 au       -1.3270774905 au       -0.2158302219 au 
-  qxz      -0.4288249005 au        0.4799096616 au        0.0510847611 au 
-  qyx       1.1112472685 au       -1.3270774905 au       -0.2158302219 au 
-  qyy       0.0605034357 au       -0.0790859848 au       -0.0185825491 au 
-  qyz       0.4568474784 au       -0.4776440802 au       -0.0207966019 au 
-  qzx      -0.4288249005 au        0.4799096616 au        0.0510847611 au 
-  qzy       0.4568474784 au       -0.4776440802 au       -0.0207966019 au 
-  qzz       0.2364472864 au       -0.3859362296 au       -0.1494889432 au 
-
-  Nucleus: H1  
-
-  qxx      -0.2969507221 au        0.4650222144 au        0.1680714923 au 
-  qxy      -1.1112472685 au        1.3270774905 au        0.2158302219 au 
-  qxz       0.4288249005 au       -0.4799096616 au       -0.0510847611 au 
-  qyx      -1.1112472685 au        1.3270774905 au        0.2158302219 au 
-  qyy       0.0605034357 au       -0.0790859848 au       -0.0185825491 au 
-  qyz       0.4568474784 au       -0.4776440802 au       -0.0207966019 au 
-  qzx       0.4288249005 au       -0.4799096616 au       -0.0510847611 au 
-  qzy       0.4568474784 au       -0.4776440802 au       -0.0207966019 au 
-  qzz       0.2364472864 au       -0.3859362296 au       -0.1494889432 au 
-
-  
-  ------------------------------------------------------------------------
-            Total contribution to principal components 
-  ------------------------------------------------------------------------
-
-  Nucleus: C   
-
-  qxx   -.4999053605E+00 au 
-  qyy   0.2973880431E-01 au 
-  qzz   0.4701665562E+00 au 
-
-  Nucleus: I   
-
-  qxx   -.6292378872E+01 au 
-  qyy   -.5789240353E+01 au 
-  qzz   0.1208161922E+02 au 
-
-  Nucleus: F   
-
-  qxx   -.1700243060E+01 au 
-  qyy   0.3214828710E+01 au 
-  qzz   -.1514585650E+01 au 
-
-  Nucleus: H1  
-
-  qxx   0.3161798016E+00 au 
-  qyy   -.1689401031E+00 au 
-  qzz   -.1472396984E+00 au 
-
-  Nucleus: H1  
-
-  qxx   0.3161798016E+00 au 
-  qyy   -.1689401031E+00 au 
-  qzz   -.1472396984E+00 au 
-  ------------------------------------------------------------------------
-
-  1 a.u. =  9.71736E+21 V*m**-2
-
-----------------------------------------------------------------------------
-* Nuclear quadrupole coupling constants (principal components):
-
-              Total contribution
-  ------------------------------------------------------------------------
-
-  Nucleus: I    Proton charge: 53   Mass: 127   Spin:  2.5   Quadrupole moment (b):   -0.7100000
-
-  Xxx          1049.7258951236 MHz
-  Xyy           965.7898285579 MHz
-  Xzz         -2015.5157236742 MHz
-  Eta               0.04164496
-
-  Nucleus: H1   Proton charge:  1   Mass:   2   Spin:  1.0   Quadrupole moment (b):    0.0028600
-
-  Xxx             0.2124725615 MHz
-  Xyy            -0.1135276076 MHz
-  Xzz            -0.0989449539 MHz
-  Eta               0.06863312
-
-  Nucleus: H1   Proton charge:  1   Mass:   2   Spin:  1.0   Quadrupole moment (b):    0.0028600
-
-  Xxx             0.2713659684 MHz
-  Xyy            -0.1687240941 MHz
-  Xzz            -0.1026418743 MHz
-  Eta               0.24351698
-  ------------------------------------------------------------------------
-
-  1 a.u. = 234.96474170 MHz
-
- * Closing HDF5 checkpoint file 
-    - Checkpoint file contains all required data, can be used for restarts
-    - Checkpoint file closed
-
-*****************************************************
-********** E N D   of   D I R A C  output  **********
-*****************************************************
-
-
- 
-     Date and time (Linux)  : Tue Dec 22 08:22:31 2026
-     Host name              : nn1                                     
-
->>>> Node 0, utime: 85, stime: 51, minflt: 133405, majflt: 35, nvcsw: 5983018, nivcsw: 1391, maxrss: 1275180
->>>> Total WALL time used in DIRAC: 16s
-  
-  Dynamical Memory Usage Summary for Master
-  
-  Mean allocation size (Mb) :        77.53
-  
-  Largest          10  allocations
-  
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMPRP_1                          
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PSISCF                            
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMSET - 2                        
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in GMOTRA                            
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for WORK in PAMSET - 1                        
-      244.14 Mb at subroutine __allocator_track_if_MOD_allocator_registe for test allocation of work array in DIRAC mai
-        5.02 Mb at subroutine __allocator_track_if_MOD_allocator_registe for buf in butobs                             
-        2.51 Mb at subroutine __allocator_track_if_MOD_allocator_registe for unnamed variable                          
-        0.76 Mb at subroutine __allocator_track_if_MOD_allocator_registe for PAMINP WORK array                         
-        0.02 Mb at subroutine __allocator_track_if_MOD_allocator_registe for INTREP in XPLDEF                          
-  
-  Peak memory usage:       249.16 MB
-  Peak memory usage:        0.243 GB
-       reached at subroutine : __allocator_track_if_MOD_allocator_registe
-              for variable   : buf in butobs                             
-  
- MEMGET high-water mark:    0.00 MB
-
-*****************************************************
+########## START ITERATION NO.   1 ##########   Tue Dec 22 14:59:39 2026
+
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
+OpenBLAS : Program is Terminated. Because you tried to allocate too many memory regions.
+This library was built to support a maximum of 50 threads - either rebuild OpenBLAS
+with a larger NUM_THREADS value or set the environment variable OPENBLAS_NUM_THREADS to
+a sufficiently small number. This error typically occurs when the software that relies on
+OpenBLAS calls BLAS functions from many threads in parallel, or when your computer has more
+cpu cores than what OpenBLAS was configured to handle.
 
 ===================================================================================
 =   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
-=   PID 2998857 RUNNING AT nn1
+=   PID 3635854 RUNNING AT nn1
 =   EXIT CODE: 139
 =   CLEANING UP REMAINING PROCESSES
 =   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
@@ -1602,7 +1065,29 @@ or set the environment variable OPENBLAS_NUM_THREADS to 8 or lower
 Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
 
 Backtrace for this error:
-#0  0x147ad5c03d95 in ???
-#1  0x147ad5c02d85 in ???
-#2  0x147ad464ecaf in ???
-#3  0x147a00000000 in ???
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+
+Backtrace for this error:
+#0  0x15540ebf3d95 in ???
+#1  0x15540ebf2d85 in ???
+#2  0x15540d641caf in ???
+#3  0x155410709fb5 in ???
+#4  0x15540f211e90 in ???
+#5  0x15540f0d4239 in ???
+#6  0x17246e7 in apply_wy_block
+	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:494
+#7  0x17246e7 in __fd_herm_MOD_backtr_blocks._omp_fn.0
+	at /homeu/juanau/dirac-performance/.dirac-perf-src/3dd53f6a9/src/gp/qdiag/fd_herm.f90:421
+#8  0x15540d86e48d in ???
+#9  0x15540d69fdf9 in ???
+#10  0x15540d7335cb in ???
+#11  0xffffffffffffffff in ???
